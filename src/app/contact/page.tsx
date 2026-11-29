@@ -10,6 +10,7 @@ import MobileActionBar from '@/components/MobileActionBar';
 import ContactForm from '@/components/ContactForm';
 import ScrollAnimator from '@/components/ScrollAnimator';
 import PhoneLink from '@/components/PhoneLink';
+import MapFacade from '@/components/MapFacade';
 
 const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://prodraincleaning.ca';
 
@@ -210,16 +211,9 @@ export default function ContactPage() {
                       }
                     `}</style>
                     <div className="map-crop-contact" style={{ overflow: 'hidden', height: '400px', position: 'relative' }}>
-                      <iframe
-                        loading="lazy"
+                      <MapFacade
                         title="Pro Drain Cleaning service area — Winnipeg, Manitoba"
-                        src="https://www.google.com/maps/d/embed?mid=1WTMIUI_cNbAJVJeoTI-UZldqFW0dTZ8&ehbc=2E312F&noprof=1"
-                        width="100%"
-                        height="480"
-                        style={{ border: 0, marginTop: '-80px', display: 'block' }}
-                        allowFullScreen
-                        referrerPolicy="no-referrer-when-downgrade"
-                        aria-label="Google map showing Winnipeg and 100km service area" />
+                        src="https://www.google.com/maps/d/embed?mid=1WTMIUI_cNbAJVJeoTI-UZldqFW0dTZ8&ehbc=2E312F&noprof=1" />
                       
                     </div>
                   </div>

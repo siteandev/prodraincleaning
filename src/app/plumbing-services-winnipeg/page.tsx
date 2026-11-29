@@ -223,8 +223,8 @@ export default function PlumbingServicesWinnipegPage() {
       <link
         rel="preload"
         as="image"
-        href="/assets/images/jobs/job-water-heater-480.webp"
-        imageSrcSet="/assets/images/jobs/job-water-heater-480.webp 480w, /assets/images/jobs/job-water-heater-768.webp 768w, /assets/images/jobs/job-water-heater-1200.webp 1200w"
+        href="/assets/images/jobs/job-water-heater-bg-480.webp"
+        imageSrcSet="/assets/images/jobs/job-water-heater-bg-480.webp 480w, /assets/images/jobs/job-water-heater-bg-768.webp 768w, /assets/images/jobs/job-water-heater-bg-1200.webp 1200w"
         imageSizes="100vw"
         fetchPriority="high"
       />
@@ -275,11 +275,11 @@ export default function PlumbingServicesWinnipegPage() {
           >
             <source
               type="image/webp"
-              srcSet="/assets/images/jobs/job-water-heater-480.webp 480w, /assets/images/jobs/job-water-heater-768.webp 768w, /assets/images/jobs/job-water-heater-1200.webp 1200w"
+              srcSet="/assets/images/jobs/job-water-heater-bg-480.webp 480w, /assets/images/jobs/job-water-heater-bg-768.webp 768w, /assets/images/jobs/job-water-heater-bg-1200.webp 1200w"
               sizes="100vw"
             />
             <img
-              src="/assets/images/jobs/job-water-heater-1200.webp"
+              src="/assets/images/jobs/job-water-heater-bg-1200.webp"
               alt=""
               width={1280}
               height={720}
