@@ -107,8 +107,8 @@ export default function CommercialDrainCleaningPage() {
       <link
         rel="preload"
         as="image"
-        href="/assets/images/jobs/commercial-kitchen-bg-480.webp"
-        imageSrcSet="/assets/images/jobs/commercial-kitchen-bg-480.webp 480w, /assets/images/jobs/commercial-kitchen-bg-768.webp 768w, /assets/images/jobs/commercial-kitchen-bg-1200.webp 1200w"
+        href="/assets/images/jobs/commercial-kitchen-bg-tiny.webp"
+        imageSrcSet="/assets/images/jobs/commercial-kitchen-bg-tiny.webp 96w"
         imageSizes="100vw"
         fetchPriority="high"
       />
@@ -138,11 +138,11 @@ export default function CommercialDrainCleaningPage() {
           <picture className="absolute inset-0 z-0 opacity-20" aria-hidden="true">
             <source
               type="image/webp"
-              srcSet="/assets/images/jobs/commercial-kitchen-bg-480.webp 480w, /assets/images/jobs/commercial-kitchen-bg-768.webp 768w, /assets/images/jobs/commercial-kitchen-bg-1200.webp 1200w"
+              srcSet="/assets/images/jobs/commercial-kitchen-bg-tiny.webp 96w"
               sizes="100vw"
             />
             <img
-              src="/assets/images/jobs/commercial-kitchen-bg-1200.webp"
+              src="/assets/images/jobs/commercial-kitchen-bg-tiny.webp"
               alt=""
               width={1280}
               height={720}
