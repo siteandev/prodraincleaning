@@ -10,6 +10,7 @@ const serviceLinks = [
   { label: 'Plumbing Services', href: '/plumbing-services-winnipeg' },
   { label: 'Emergency Drain & Plumbing', href: '/emergency-drain-plumbing-winnipeg' },
   { label: 'Hydro Jetting', href: '/hydro-jetting-winnipeg' },
+  { label: 'Basement Floor Drain Cleaning', href: '/basement-floor-drain-cleaning-winnipeg' },
   { label: 'Sewer Camera Inspection', href: '/sewer-camera-inspection-winnipeg' },
   { label: 'Tree Root Removal', href: '/main-sewer-line-unclogging-winnipeg#tree-root-removal' },
   { label: 'Backwater Valve Installation', href: '/plumbing-services-winnipeg#backwater-valve-installation' },

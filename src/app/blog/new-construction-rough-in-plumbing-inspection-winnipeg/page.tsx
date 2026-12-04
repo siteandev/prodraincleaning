@@ -57,7 +57,7 @@ const pageSchema = {
     'Building a new home in Winnipeg? An independent rough-in plumbing inspection before drywall goes up can catch issues that are expensive to fix later.',
     url: 'https://prodraincleaning.ca/blog/new-construction-rough-in-plumbing-inspection-winnipeg',
     datePublished: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-05',
     author: { '@type': 'Person', name: 'Manpreet Chahal' },
     publisher: {
       '@type': 'Organization',
@@ -349,9 +349,17 @@ export default function RoughInInspectionPost() {
               {/* Article body */}
               <article className="lg:col-span-3">
 
+                {/* Answers a search question this page ranks for */}
+                <div id="what-is-new-home-plumbing-inspection" className="scroll-mt-24 mt-12">
+                  <h2 className="mt-0 mb-4">What Is a New Home Plumbing Inspection?</h2>
+                  <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
+                    A new home plumbing inspection is an independent check of a newly built home&apos;s plumbing, ideally done at the rough-in stage before the walls are closed, so that problems with drain slope, venting, connections and pipe damage are caught while they are still easy to fix. It is separate from, and in addition to, the municipal building inspection, which checks code compliance rather than looking at the system on your behalf.
+                  </p>
+                </div>
+
                 {/* Section: What It Checks */}
                 <div id="what-it-checks" className="scroll-mt-24">
-                  <h2 className="mt-0 mb-4">What an Independent Rough-In Inspection Checks</h2>
+                  <h2 className="mb-4">What an Independent Rough-In Inspection Checks</h2>
                   <ul className="flex flex-col gap-4 mb-6">
                     {[
                     {

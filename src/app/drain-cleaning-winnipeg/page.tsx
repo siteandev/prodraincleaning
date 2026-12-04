@@ -212,10 +212,22 @@ export default function DrainCleaningWinnipegPage() {
           <div className="container-wide max-w-4xl mx-auto">
             <h2 className="mb-5" style={{ color: 'var(--navy-900)' }}>Every Drain. Every Blockage. One Call.</h2>
             <p className="text-lg leading-relaxed mb-4" style={{ color: 'var(--muted)' }}>
-              Pro Drain Cleaning clears every drain in a Winnipeg property: kitchen sinks, bathroom sinks, bathtubs, showers, toilets, laundry lines, floor drains and main sewer lines. We use the right tool for the pipe — a properly sized <Link href="/glossary#auger" style={{ color: 'var(--brand-700)' }}>auger</Link> for a sudden blockage, high-pressure <Link href="/glossary#hydro-jetting" style={{ color: 'var(--brand-700)' }}>hydro jetting</Link> when the pipe wall is coated, and an HD camera when the line keeps failing and nobody has explained why.
+              Pro Drain Cleaning clears every drain in a Winnipeg property: kitchen sinks, bathroom sinks, bathtubs, showers, toilets, laundry lines, <Link href="/basement-floor-drain-cleaning-winnipeg" style={{ color: 'var(--brand-700)' }}>basement floor drains</Link> and <Link href="/main-sewer-line-unclogging-winnipeg" style={{ color: 'var(--brand-700)' }}>main sewer lines</Link>. We use the right tool for the pipe — a properly sized <Link href="/glossary#auger" style={{ color: 'var(--brand-700)' }}>auger</Link> for a sudden blockage, high-pressure <Link href="/glossary#hydro-jetting" style={{ color: 'var(--brand-700)' }}>hydro jetting</Link> when the pipe wall is coated, and an HD camera when the line keeps failing and nobody has explained why.
             </p>
             <p className="text-lg leading-relaxed" style={{ color: 'var(--muted)' }}>
               Same-day service across Winnipeg, Selkirk, St. Norbert and everywhere within 100 km, at any hour, with a flat price you approve before we start.
+            </p>
+            <h3 className="font-700 text-lg mt-8 mb-2" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>Do you offer kitchen drain cleaning services in Winnipeg?</h3>
+            <p className="text-base leading-relaxed" style={{ color: 'var(--muted)' }}>
+              Yes. We clear the grease and food buildup from the kitchen line itself, not just a hole through the clog, and if the sink keeps clogging we find out why. See <Link href="/blog/kitchen-sink-keeps-clogging" style={{ color: 'var(--brand-700)' }}>why a kitchen sink keeps clogging</Link>.
+            </p>
+            <h3 className="font-700 text-lg mt-8 mb-2" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>Do you offer bathroom drain cleaning?</h3>
+            <p className="text-base leading-relaxed" style={{ color: 'var(--muted)' }}>
+              Yes. Slow bathroom sinks, tubs and showers are usually hair and soap scum in the first metre of pipe, which we clear completely; if several bathroom fixtures are slow together, we check the main line too.
+            </p>
+            <h3 className="font-700 text-lg mt-8 mb-2" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>What is main drain cleaning, and when do I need it?</h3>
+            <p className="text-base leading-relaxed" style={{ color: 'var(--muted)' }}>
+              Main drain cleaning clears the main sewer line that carries everything out of the house. You need it when more than one fixture is slow or backing up at once, especially if the basement floor drain is involved; see <Link href="/main-sewer-line-unclogging-winnipeg" style={{ color: 'var(--brand-700)' }}>main sewer line unclogging</Link>.
             </p>
           </div>
         </section>

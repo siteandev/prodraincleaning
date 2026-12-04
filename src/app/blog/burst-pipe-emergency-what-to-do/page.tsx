@@ -58,7 +58,7 @@ const pageSchema = {
     "Pipe just burst? Shut off water, protect what you can, then get help fast. Step-by-step emergency guide for Winnipeg homeowners. Call +1 (204) 399-4413.",
     url: 'https://prodraincleaning.ca/blog/burst-pipe-emergency-what-to-do',
     datePublished: '2026-09-15',
-    dateModified: '2026-09-15',
+    dateModified: '2026-12-05',
     author: { '@type': 'Person', name: 'Manpreet Chahal' },
     publisher: {
       '@type': 'Organization',
@@ -373,9 +373,20 @@ export default function BurstPipeEmergencyPost() {
               {/* Article body */}
               <article className="lg:col-span-3">
 
+                {/* Answers a search question this page ranks for */}
+                <div id="who-to-call-for-water-shut-off" className="scroll-mt-24 mt-12">
+                  <h2 className="mt-0 mb-4">Who Do I Call for an Emergency Water Shut-Off in Winnipeg?</h2>
+                  <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
+                    Shut the water off yourself first at your main shut-off valve, which in most Winnipeg homes is in the basement near an outside wall, next to the water meter. If you cannot close it, because the leak is before the valve or the valve is broken, call 311 and the City of Winnipeg will shut off the water at the property line; the City says it does this at no charge, but any broken shut-off valve by the meter has to be repaired before the water is turned back on.
+                  </p>
+                  <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
+                    Once the water is off, call us at +1 (204) 399-4413 for the repair and to check the drains for any water that went where it should not.
+                  </p>
+                </div>
+
                 {/* Section: Why Shutoff First */}
                 <div id="why-shutoff-first" className="scroll-mt-24">
-                  <h2 className="mt-0 mb-4">Why the Shutoff Comes Before Everything Else</h2>
+                  <h2 className="mb-4">Why the Shutoff Comes Before Everything Else</h2>
                   <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
                     A burst pipe under mains pressure can release a large volume of water in a short time. Every minute spent doing anything else first — even something that feels urgent, like moving furniture — is water that keeps flowing and damage that keeps spreading. The shutoff is always step one.
                   </p>

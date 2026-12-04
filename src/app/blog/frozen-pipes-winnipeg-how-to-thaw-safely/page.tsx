@@ -59,7 +59,7 @@ const pageSchema = {
     'Frozen pipes in your Winnipeg home? Here\'s how to thaw them safely without causing a burst — and when to call a plumber instead of risking it yourself.',
     url: 'https://prodraincleaning.ca/blog/frozen-pipes-winnipeg-how-to-thaw-safely',
     datePublished: '2026-09-08',
-    dateModified: '2026-09-08',
+    dateModified: '2026-12-05',
     author: { '@type': 'Person', name: 'Manpreet Chahal' },
     publisher: {
       '@type': 'Organization',
@@ -357,6 +357,21 @@ export default function FrozenPipesWinnipegPost() {
                   <h2 className="mt-0 mb-4">Why Winnipeg Homes Are Especially Prone to This</h2>
                   <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
                     Pipes running through uninsulated crawl spaces, exterior walls, unheated garages, or basement rim joists are the most common freeze points in Winnipeg homes, especially during extended cold snaps. Older homes with less wall insulation and homes where a vent or a gap has let cold air reach a pipe run are both common causes. It's rarely random — it's almost always a specific, identifiable cold spot in the plumbing run.
+                  </p>
+                </div>
+
+                {/* Section: Frozen drain pipe (answers the drain-pipe queries this page ranks for) */}
+                <div id="thaw-frozen-drain-pipe" className="scroll-mt-24 mt-12">
+                  <h2 className="mb-4">How Do You Thaw a Frozen Drain Pipe?</h2>
+                  <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
+                    The best way to thaw a frozen drain pipe is slow, gentle heat: pour warm (not boiling) water down the drain a little at a time, and warm any exposed section of pipe with a hair dryer or warm towels. Never use an open flame, a torch, or chemical drain cleaner, and call a drain specialist if the frozen section is underground or more than one drain has stopped.
+                  </p>
+                  <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
+                    A frozen drain is a different problem from a frozen water supply pipe: water goes in and does not go away, instead of no water coming out of the tap. For shower, sink, floor drain and sewer line specifics, see{' '}
+                    <Link href="/blog/frozen-drain-winnipeg-how-to-thaw" className="underline" style={{ color: 'var(--brand-700)' }}>
+                      how to thaw a frozen drain in Winnipeg
+                    </Link>
+                    .
                   </p>
                 </div>
 

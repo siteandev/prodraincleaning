@@ -58,7 +58,7 @@ const pageSchema = {
     "Own an older Winnipeg home? Cast iron and clay drain pipes age differently than modern materials. Here's what to watch for and when a camera inspection is worth it.",
     url: 'https://prodraincleaning.ca/blog/cast-iron-clay-pipes-older-winnipeg-homes',
     datePublished: '2026-09-13',
-    dateModified: '2026-09-13',
+    dateModified: '2026-12-05',
     author: { '@type': 'Person', name: 'Manpreet Chahal' },
     publisher: {
       '@type': 'Organization',
@@ -381,9 +381,20 @@ export default function CastIronClayPipesPost() {
               {/* Article body */}
               <article className="lg:col-span-3">
 
+                {/* Answers a search question this page ranks for */}
+                <div id="should-i-worry-about-clay-cast-iron" className="scroll-mt-24 mt-12">
+                  <h2 className="mt-0 mb-4">Are Clay or Cast Iron Sewer Pipes in Older Homes Something to Worry About?</h2>
+                  <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
+                    They are worth checking, not panicking over. Clay tile pipe has many joints that tree roots can get into and can crack or shift with the ground, and cast iron corrodes from the inside over decades, but plenty of older lines are still working fine; a sewer camera inspection shows which kind you have, so you can plan a repair before it turns into a backup.
+                  </p>
+                  <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
+                    See{' '}<Link href="/sewer-camera-inspection-winnipeg" className="underline" style={{ color: 'var(--brand-700)' }}>sewer camera inspection in Winnipeg</Link> for how that works.
+                  </p>
+                </div>
+
                 {/* Section: Why Matters More */}
                 <div id="why-matters-more" className="scroll-mt-24">
-                  <h2 className="mt-0 mb-4">Why This Matters More in Winnipeg's Older Neighbourhoods</h2>
+                  <h2 className="mb-4">Why This Matters More in Winnipeg's Older Neighbourhoods</h2>
                   <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
                     Established areas with mature tree cover and housing stock from several decades back are exactly where cast iron and clay pipe are most likely to still be in place, unless a previous owner already replaced them. Neither material is inherently a problem — many of these pipes are still functioning fine — but they're both approaching or past the point where periodic inspection is a reasonable idea, rather than waiting for a backup to force the issue.
                   </p>

@@ -30,6 +30,7 @@ const mobileMenuSections = [
     label: 'POPULAR',
     items: [
       { label: 'Hydro Jetting', href: '/hydro-jetting-winnipeg' },
+      { label: 'Basement Floor Drain Cleaning', href: '/basement-floor-drain-cleaning-winnipeg' },
       { label: 'Sewer Camera Inspection', href: '/sewer-camera-inspection-winnipeg' },
       { label: 'Tree Root Removal', href: '/main-sewer-line-unclogging-winnipeg#tree-root-removal' },
       { label: 'Backwater Valve Installation', href: '/plumbing-services-winnipeg#backwater-valve-installation' },
@@ -53,6 +54,7 @@ const parentMap: Record<string, string> = {
   '/drain-cleaning-winnipeg': '/',
   '/main-sewer-line-unclogging-winnipeg': '/',
   '/hydro-jetting-winnipeg': '/',
+  '/basement-floor-drain-cleaning-winnipeg': '/',
   '/sewer-camera-inspection-winnipeg': '/',
   '/restaurant-commercial-drain-cleaning-winnipeg': '/',
   '/plumbing-services-winnipeg': '/',

@@ -20,7 +20,7 @@ export const extraPosts: Record<string, BlogPost> = {
     category: 'Winter Plumbing',
     readTime: 7,
     date: '2026-11-13',
-    updatedDate: '2026-11-13',
+    updatedDate: '2026-12-05',
     excerpt:
       'A frozen drain is not the same as a frozen water pipe. Here is how to tell which one you have, how to thaw a frozen drain safely, and when to stop and call.',
     quickAnswer:
@@ -50,7 +50,15 @@ export const extraPosts: Record<string, BlogPost> = {
         a: 'Policies differ a lot, especially on how a home was heated when the damage happened. Read your policy or ask your broker. Our guide to frozen-pipe coverage in Manitoba explains the questions to ask.',
       },
     ],
-    content: `A frozen drain behaves differently from a frozen water pipe, and treating one like the other wastes time you may not have. A frozen supply pipe means no water comes out of the tap. A frozen drain means water goes in and does not go away, or goes down slowly with a gurgle. This guide is about the second problem, in Winnipeg homes where a hard cold snap can find the weak points in a drain system fast.
+    content: `## What is the best way to thaw a frozen drain pipe?
+
+The best way to thaw a frozen drain pipe is slow, gentle heat: pour warm (not boiling) water down the drain a little at a time and warm any exposed section of pipe with a hair dryer or warm towels, working from the drain opening toward the frozen spot. Never use an open flame or chemical drain cleaner, and call a drain specialist if the frozen section is underground or more than one drain is affected.
+
+## How do you thaw a frozen shower drain?
+
+Pour warm water slowly into the shower drain, wait a few minutes, and repeat; if you can reach the pipe below (from an unfinished basement or an access panel), warm it gently with a hair dryer. A shower drain that freezes repeatedly usually runs along a cold outside wall or through an unheated space, which needs fixing so it does not happen every cold snap.
+
+A frozen drain behaves differently from a frozen water pipe, and treating one like the other wastes time you may not have. A frozen supply pipe means no water comes out of the tap. A frozen drain means water goes in and does not go away, or goes down slowly with a gurgle. This guide is about the second problem, in Winnipeg homes where a hard cold snap can find the weak points in a drain system fast.
 
 If your problem is no water at the tap, read our guide to [thawing frozen water pipes safely](/blog/frozen-pipes-winnipeg-how-to-thaw-safely) instead.
 
@@ -125,7 +133,7 @@ Pro Drain Cleaning answers 24 hours a day, 7 days a week across Winnipeg, Selkir
     category: 'Sewer Backup',
     readTime: 8,
     date: '2026-11-13',
-    updatedDate: '2026-11-13',
+    updatedDate: '2026-12-05',
     excerpt:
       'Sewage in the basement is a three-call problem: a plumber to stop it, 311 to report it, and your insurer to start a claim. Here is the order and why.',
     quickAnswer:
@@ -155,7 +163,11 @@ Pro Drain Cleaning answers 24 hours a day, 7 days a week across Winnipeg, Selkir
         a: 'Yes. Sewage can carry bacteria and other contaminants. Keep children and pets out, avoid direct contact, and follow the cleanup guidance published by the Government of Canada and the Province of Manitoba.',
       },
     ],
-    content: `When sewage starts coming up through a floor drain or toilet, the first hour matters more than anything else you do. The question most people ask is the one in the title: who do you call first? There are three calls to make, and the order is simple once you know what each one does.
+    content: `## Who do I call first for a sewage backup: my insurer, 311, or a plumber?
+
+Call a drain and sewer specialist first, because the backup will not stop until the blockage is cleared, and the specialist can tell you whether it is in your line or the City's. Then call 311 if the problem may be on the City side, and call your insurer once the source is stopped and you have photos of the damage.
+
+When sewage starts coming up through a floor drain or toilet, the first hour matters more than anything else you do. The question most people ask is the one in the title: who do you call first? There are three calls to make, and the order is simple once you know what each one does.
 
 This is general information, not legal or insurance advice. Policies and programs change, so confirm the details with the City of Winnipeg and your insurer.
 
@@ -313,7 +325,7 @@ Call if water has come up through a floor drain more than once, if it comes up o
     category: 'Sewer Line',
     readTime: 6,
     date: '2026-11-13',
-    updatedDate: '2026-11-13',
+    updatedDate: '2026-12-05',
     excerpt:
       'The main sewer cleanout is the single most useful access point on your drain system. Here is how to find it, what it looks like, and what to do when you cannot.',
     quickAnswer:
@@ -343,7 +355,11 @@ Call if water has come up through a floor drain more than once, if it comes up o
         a: 'It is worth asking before you buy. Ask the seller, and consider a sewer camera inspection as part of your due diligence on an older home.',
       },
     ],
-    content: `If a drain ever backs up badly, the main sewer cleanout is where a professional will want to start. It is a simple fitting, and knowing where it is saves time, and sometimes money, when a drain problem is at its worst. Most homeowners have never looked for it. Here is how to find it in a typical Winnipeg house.
+    content: `## What is a sewer cleanout pipe?
+
+A sewer cleanout is a capped access pipe on your main drain line, usually a 3 or 4 inch fitting with a screw-on or plug cap, that lets a drain technician get a cable, jetter or camera into the main sewer line without pulling a toilet. In most Winnipeg homes it is in the basement near where the main line leaves the house, often close to the floor drain or the front foundation wall.
+
+If a drain ever backs up badly, the main sewer cleanout is where a professional will want to start. It is a simple fitting, and knowing where it is saves time, and sometimes money, when a drain problem is at its worst. Most homeowners have never looked for it. Here is how to find it in a typical Winnipeg house.
 
 ## What a main sewer cleanout is
 
@@ -398,7 +414,7 @@ Call if you cannot find a cleanout, if a drain is backed up, or if you want the 
     category: 'Drain Problems',
     readTime: 6,
     date: '2026-11-13',
-    updatedDate: '2026-11-13',
+    updatedDate: '2026-12-05',
     excerpt:
       'A gurgling basement drain is the plumbing equivalent of a warning light. Here is what it means, in order of how likely it is.',
     quickAnswer:
@@ -428,7 +444,15 @@ Call if you cannot find a cleanout, if a drain is backed up, or if you want the 
         a: 'Call if the gurgling is repeated, if more than one fixture is slow, if the floor drain smells, or if any water or sewage appears. Sooner is cheaper than after a backup.',
       },
     ],
-    content: `You flush the toilet upstairs, and a few seconds later the floor drain in the basement burps or gurgles. It sounds harmless. It is not nothing. In most cases it is the drain system telling you the main line is not moving water and air the way it should.
+    content: `## My toilets flush slowly and I hear gurgling from the basement floor drain. What does that mean?
+
+Slow toilets plus a gurgling basement floor drain usually mean the main sewer line is partly blocked, so water and air are fighting each other to get past the restriction. It is an early warning of a backup: cut back on water use and book [basement floor drain cleaning](/basement-floor-drain-cleaning-winnipeg) or [main sewer line unclogging](/main-sewer-line-unclogging-winnipeg) before it turns into an emergency.
+
+## Why does my basement toilet gurgle when I flush the upstairs toilet?
+
+When the upstairs toilet flushes, a slug of water travels down the stack and pushes air ahead of it; if the line below is partly blocked or poorly vented, that air escapes through the basement toilet's trap and you hear a gurgle. Occasional gurgling can be a vent issue, but gurgling that gets worse, or comes with slow drains, points to a blockage in the main line.
+
+You flush the toilet upstairs, and a few seconds later the floor drain in the basement burps or gurgles. It sounds harmless. It is not nothing. In most cases it is the drain system telling you the main line is not moving water and air the way it should.
 
 ## What is actually happening
 
@@ -485,7 +509,7 @@ A gurgling drain is cheaper to deal with now than as a backup at 2 a.m. Call +1 
     category: 'Drain Problems',
     readTime: 6,
     date: '2026-11-13',
-    updatedDate: '2026-11-13',
+    updatedDate: '2026-12-05',
     excerpt:
       'When flushing a toilet sends water into the tub, the blockage is almost never in the tub. Here is why, and what to do next.',
     quickAnswer:
@@ -515,7 +539,11 @@ A gurgling drain is cheaper to deal with now than as a backup at 2 a.m. Call +1 
         a: 'Roots are one of the most common causes of main line blockages in older Winnipeg neighbourhoods, along with grease and flushed wipes. A camera inspection shows exactly what the blockage is.',
       },
     ],
-    content: `You flush the toilet and, a few seconds later, grey water appears in the bathtub. Or you run the washing machine and the shower drain bubbles. It is alarming, and it feels like a bathtub problem. It is not. This is one of the clearest signs of a blocked sewer line, and it is worth understanding before you reach for the plunger.
+    content: `## Why is water backing up in my bathtub when I flush my toilet?
+
+Because the drain line that the toilet and tub share is blocked further down, usually in the main sewer line, so the flushed water cannot get past the blockage and rises out of the nearest low opening, which is the tub drain. Stop flushing and running water, and book [main sewer line unclogging](/main-sewer-line-unclogging-winnipeg); plunging the toilet harder usually just pushes more water into the tub.
+
+You flush the toilet and, a few seconds later, grey water appears in the bathtub. Or you run the washing machine and the shower drain bubbles. It is alarming, and it feels like a bathtub problem. It is not. This is one of the clearest signs of a blocked sewer line, and it is worth understanding before you reach for the plunger.
 
 ## Why the tub is where it shows up
 

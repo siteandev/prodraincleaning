@@ -57,7 +57,7 @@ const pageSchema = {
     "Filing a water damage insurance claim in Winnipeg? Here's the documentation a plumber can provide to support your claim — and what to gather before the adjuster visits.",
     url: 'https://prodraincleaning.ca/blog/water-damage-insurance-claim-plumbing-checklist',
     datePublished: '2026-09-02',
-    dateModified: '2026-09-02',
+    dateModified: '2026-12-05',
     author: { '@type': 'Person', name: 'Manpreet Chahal' },
     publisher: {
       '@type': 'Organization',
@@ -350,9 +350,20 @@ export default function WaterDamageInsuranceClaimPost() {
               {/* Article body */}
               <article className="lg:col-span-3">
 
+                {/* Answers a search question this page ranks for */}
+                <div id="plumber-report-for-insurance" className="scroll-mt-24 mt-12">
+                  <h2 className="mt-0 mb-4">What Is a Plumber&apos;s Report for Insurance?</h2>
+                  <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
+                    A plumber&apos;s report for insurance is a written record from the plumber or drain technician who attended, describing what failed, what caused it, what they saw (ideally with photos or camera footage) and what they did or recommend. Adjusters commonly ask for one because it helps them decide whether the cause is something your policy covers, so ask for it in writing at the time of the visit rather than weeks later.
+                  </p>
+                  <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
+                    Exactly what your insurer needs varies by company and policy, so check with your insurer or broker; the checklist below covers what is usually worth gathering.
+                  </p>
+                </div>
+
                 {/* Section: What to Gather */}
                 <div id="gather-checklist" className="scroll-mt-24">
-                  <h2 className="mt-0 mb-4">What to Gather Before the Adjuster Visits</h2>
+                  <h2 className="mb-4">What to Gather Before the Adjuster Visits</h2>
                   <ul className="flex flex-col gap-4 mb-6">
                     {[
                     {

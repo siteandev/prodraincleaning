@@ -120,7 +120,7 @@ const pageSchema = {
         "Clogged basement floor drain or sewer backup through the floor? Here's what's actually causing it — and when it means a bigger sewer line issue. Call +1 (204) 399-4413, 24/7.",
       url: 'https://prodraincleaning.ca/blog/basement-floor-drain-clogged-whats-wrong',
       datePublished: '2026-09-10',
-      dateModified: '2026-11-24',
+      dateModified: '2026-12-05',
       author: { '@type': 'Person', name: 'Manpreet Chahal' },
       publisher: {
         '@type': 'Organization',
@@ -375,6 +375,21 @@ export default function BasementFloorDrainPage() {
                     </ul>
                   </div>
                 </div>
+              </section>
+
+              {/* Answers the long-tail question this page ranks for */}
+              <section id="need-professional-drain-cleaning" className="mb-10">
+                <h2>Do I Need Professional Drain Cleaning for Basement Backups?</h2>
+                <p className="leading-relaxed mb-4" style={{ color: 'var(--ink)' }}>
+                  Yes, if water is coming up through the floor drain, more than one fixture is slow, or the backup smells like sewage, because the blockage is usually in the main line past the floor drain, where a plunger or store-bought snake cannot reach. A single slow floor drain with no odour and no backup can sometimes be cleared at home, but if it comes back, the line needs cleaning properly.
+                </p>
+                <p className="leading-relaxed mb-4" style={{ color: 'var(--ink)' }}>
+                  We offer 24/7{' '}
+                  <Link href="/basement-floor-drain-cleaning-winnipeg" className="underline" style={{ color: 'var(--brand-700)' }}>
+                    basement floor drain cleaning in Winnipeg
+                  </Link>
+                  , with the line checked on camera and the price confirmed upfront before work starts.
+                </p>
               </section>
 
               {/* Why the Basement Floor Drain Is Often the First Warning Sign */}

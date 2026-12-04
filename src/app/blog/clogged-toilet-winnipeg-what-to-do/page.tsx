@@ -93,7 +93,7 @@ const pageSchema = {
     "Toilet won't flush or keeps backing up? The correct plunging technique, when to use an auger, and when it's actually a main line problem. Call +1 (204) 399-4413, 24/7.",
     url: 'https://prodraincleaning.ca/blog/clogged-toilet-winnipeg-what-to-do',
     datePublished: '2026-08-30',
-    dateModified: '2026-08-30',
+    dateModified: '2026-12-05',
     author: { '@type': 'Person', name: 'Manpreet Chahal' },
     publisher: {
       '@type': 'Organization',
@@ -335,6 +335,16 @@ export default function CloggedToiletPost() {
                   </h2>
                   <p className="text-base leading-relaxed" style={{ color: 'var(--ink)' }}>
                     The overwhelming majority of clogged toilets come down to three things: too much toilet paper at once, a wipe (baby wipes, &ldquo;flushable&rdquo; wipes, cleaning wipes — none of them break down like toilet paper does), or an object that fell in or was flushed by accident. Less often, it&apos;s a partial blockage further down the branch line, which is why a clog that keeps coming back in the same toilet is worth a proper look rather than repeated plunging.
+                  </p>
+                </div>
+
+                {/* Answers a search question this page ranks for */}
+                <div id="call-a-plumber-for-clogged-toilet" className="mb-10">
+                  <h2 className="text-2xl mb-5" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>
+                    When Should I Call a Plumber for a Clogged Toilet?
+                  </h2>
+                  <p className="text-base leading-relaxed" style={{ color: 'var(--ink)' }}>
+                    Call when proper plunging has not cleared it, when the same toilet keeps clogging, when something solid like a toy or phone went down, or when other drains (a tub, shower or basement floor drain) gurgle or back up at the same time, because that points to a blockage in the main line rather than the toilet. For a single clog from too much paper, a flange plunger used the right way usually works first.
                   </p>
                 </div>
 

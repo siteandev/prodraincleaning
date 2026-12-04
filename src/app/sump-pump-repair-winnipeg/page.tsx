@@ -336,6 +336,37 @@ export default function SumpPumpRepairWinnipegPage() {
           </div>
         </section>
 
+        {/* Commercial-intent questions this page ranks for (emergency / replacement / maintenance) */}
+        <section className="section-padding" style={{ backgroundColor: 'var(--white)' }}>
+          <div className="container-wide max-w-4xl mx-auto">
+            <h2 className="mb-6" style={{ color: 'var(--navy-900)' }}>
+              Emergency Sump Pump Repair, Replacement and Maintenance in Winnipeg
+            </h2>
+            <h3 className="font-700 text-lg mb-2" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>
+              Do you offer emergency sump pump repair in Winnipeg?
+            </h3>
+            <p className="text-base leading-relaxed mb-6" style={{ color: 'var(--muted)' }}>
+              Yes. If your sump pump has stopped, is running non-stop, or the pit is filling faster than it empties, call +1 (204) 399-4413 any time, day or night, and a real person answers and dispatches. Until we arrive, keep stored items off the basement floor and avoid running extra water down the drains.
+            </p>
+            <h3 className="font-700 text-lg mb-2" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>
+              Should I repair or replace my sump pump?
+            </h3>
+            <p className="text-base leading-relaxed mb-6" style={{ color: 'var(--muted)' }}>
+              A stuck float switch, a failed check valve or a blocked discharge line can usually be repaired, while a pump with a burned-out motor, or one that has failed more than once, is normally worth replacing. We diagnose the pump first and confirm the price for sump pump repair or replacement before any work starts.
+            </p>
+            <h3 className="font-700 text-lg mb-2" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>
+              How do I maintain a sump pump in Winnipeg?
+            </h3>
+            <p className="text-base leading-relaxed mb-2" style={{ color: 'var(--muted)' }}>
+              Test it before the spring thaw by pouring a bucket of water into the pit and checking that the pump starts, empties the pit and shuts off, and make sure the discharge line outside is clear and not frozen. Our{' '}
+              <Link href="/blog/sump-pump-maintenance-checklist" style={{ color: 'var(--orange-600)' }} className="hover:underline">sump pump maintenance checklist</Link>
+              {' '}and{' '}
+              <Link href="/blog/spring-thaw-flooding-sump-pump-winnipeg" style={{ color: 'var(--orange-600)' }} className="hover:underline">spring thaw readiness guide</Link>
+              {' '}walk through every step, and if the pump fails the test, we repair or replace it.
+            </p>
+          </div>
+        </section>
+
         {/* Sump pump services */}
         <section className="section-padding" style={{ backgroundColor: 'var(--white)' }}>
           <div className="container-wide max-w-4xl mx-auto">

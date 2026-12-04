@@ -80,7 +80,7 @@ const faqSchema = {
     description: '24 hour plumber for emergency drain cleaning and emergency plumbing across Winnipeg, Selkirk, St. Norbert and every town within 100km. What to do right now, and a real technician who answers day or night. Call +1 (204) 399-4413.',
     url: 'https://prodraincleaning.ca/blog/emergency-drain-cleaning-winnipeg-24-7-complete-guide',
     datePublished: '2026-08-28',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-05',
     author: { '@type': 'Person', name: 'Manpreet Chahal' },
     publisher: {
       '@type': 'Organization',
@@ -364,6 +364,17 @@ export default function EmergencyDrainPillarPost() {
                       className="w-full object-cover"
                       style={{ maxHeight: '400px', objectPosition: 'center' }} />
                   </figure>
+                </div>
+
+                {/* Answers a search question this page ranks for */}
+                <div id="emergency-drain-cleaning-winnipeg" className="scroll-mt-24 mt-12">
+                  <h2 className="mb-4">Do You Offer Emergency Drain Cleaning in Winnipeg, Day and Night?</h2>
+                  <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
+                    Yes. Pro Drain Cleaning answers 24/7, including nights, weekends and holidays, and dispatches to Winnipeg and every community within about 100 km; call +1 (204) 399-4413 and a real person picks up. The price is confirmed upfront, before any work starts.
+                  </p>
+                  <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
+                    For non-emergency work, see{' '}<Link href="/drain-cleaning-winnipeg" className="underline" style={{ color: 'var(--brand-700)' }}>drain cleaning in Winnipeg</Link> and, if the problem is in the basement,{' '}<Link href="/basement-floor-drain-cleaning-winnipeg" className="underline" style={{ color: 'var(--brand-700)' }}>basement floor drain cleaning in Winnipeg</Link>.
+                  </p>
                 </div>
 
                 {/* Section 2 */}

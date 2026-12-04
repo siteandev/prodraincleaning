@@ -138,7 +138,7 @@ Signs 1, 2, and 3 are emergencies. Stop using all water in the building and call
     category: 'Sewer Lines',
     readTime: 8,
     date: '2026-02-01',
-    updatedDate: '2026-08-17',
+    updatedDate: '2026-12-05',
     excerpt: "Winnipeg's elm and maple canopy is beautiful. It's also the leading cause of sewer line blockages in the city.",
     serviceLink: '/main-sewer-line-unclogging-winnipeg#tree-root-removal',
     serviceLinkText: 'tree root removal from Winnipeg sewer lines',
@@ -149,7 +149,15 @@ Signs 1, 2, and 3 are emergencies. Stop using all water in the building and call
       { q: 'Can roots be removed without replacing the pipe?', a: 'Yes. We cut roots back to the full inside diameter of the pipe with a root-cutting machine, then hydro jet the remaining root hair and debris out of the system. The pipe does not need to be replaced unless it is structurally damaged.' },
       { q: 'How quickly do roots grow back after cutting?', a: 'It depends on the tree species, the pipe condition, and how thoroughly the roots were removed. In Winnipeg, with mature elms and maples, roots can regrow significantly in 12–24 months. A camera inspection after cleaning tells you the actual condition of the pipe and gives you a realistic timeline.' },
     ],
-    content: `Winnipeg's oldest neighbourhoods have the most beautiful mature tree canopy in the city — and the most sewer problems. That's not a coincidence. The trees that make River Heights, Wolseley, and Elmwood feel like they belong in a different era are the same trees whose root systems have spent decades finding the easiest path to water and nutrients: your sewer line.
+    content: `## Are tree roots in a sewer line covered by insurance?
+
+Often not. Many home insurance policies treat root intrusion as gradual wear or a maintenance issue rather than a sudden accident, although some policies or add-ons cover resulting water damage, such as a sewer backup endorsement; coverage varies by insurer and policy, so check your own policy wording or ask your broker before assuming either way. Whatever the policy says, a [sewer camera inspection](/sewer-camera-inspection-winnipeg) gives you and your insurer clear evidence of what is in the line.
+
+## How do you remove tree roots from a sewer line?
+
+Roots are cut out of the pipe with a mechanical cutter on a drain machine, and the remaining root hair is flushed off the pipe wall with [hydro jetting](/hydro-jetting-winnipeg), then the line is checked on camera. Cutting alone buys time because roots grow back through the same joints, so if they keep returning, the long-term fix is repairing or lining the damaged joints.
+
+Winnipeg's oldest neighbourhoods have the most beautiful mature tree canopy in the city — and the most sewer problems. That's not a coincidence. The trees that make River Heights, Wolseley, and Elmwood feel like they belong in a different era are the same trees whose root systems have spent decades finding the easiest path to water and nutrients: your sewer line.
 
 Here's what's actually happening underground, which tree species are the biggest problems, and what your options are when roots take over a sewer pipe.
 
@@ -304,7 +312,7 @@ If your drain has clogged more than once in the past year, or if you have a kitc
     category: 'Drain Cleaning',
     readTime: 6,
     date: '2026-02-18',
-    updatedDate: '2026-08-17',
+    updatedDate: '2026-12-05',
     excerpt: 'Grease is why your kitchen sink keeps clogging. Here is what is really happening in the pipe and how to stop it permanently.',
     metaDescription:
       "Kitchen sink keeps clogging? Why grease builds up inside the pipe, why a cable alone will not fix it, and what actually stops the cycle. Winnipeg advice.",
@@ -319,7 +327,11 @@ If your drain has clogged more than once in the past year, or if you have a kitc
       { q: 'How long should jetting a kitchen line last?', a: 'With reasonable habits — no grease down the drain, plates scraped before washing, a sink strainer in use — a properly jetted kitchen line should stay clear for years rather than months.' },
       { q: 'Why does my kitchen sink back up into the dishwasher?', a: 'If the dishwasher backs up into the sink, the issue is usually the dishwasher air gap or high loop, or a restriction in the branch line that serves both. We check both when we clear a kitchen drain.' },
     ],
-    content: `Kitchen sinks fail slowly and then all at once. Fine for years, slightly slow for a few months, then completely blocked on a Sunday when you have people over. The pipe did not fail suddenly. It closed gradually and you crossed a threshold.
+    content: `## How do I stop a kitchen drain clog from coming back every few weeks?
+
+Stop sending grease, oil and food scraps down the sink, and have the line cleaned in a way that removes the grease coating from the pipe wall, not just a hole punched through it. A clog that returns every few weeks almost always means the pipe was only partly cleared last time, which is why [hydro jetting](/hydro-jetting-winnipeg) or a full [kitchen sink drain cleaning](/drain-cleaning-winnipeg#kitchen-sink-drain-cleaning) fixes the cycle when a cable does not.
+
+Kitchen sinks fail slowly and then all at once. Fine for years, slightly slow for a few months, then completely blocked on a Sunday when you have people over. The pipe did not fail suddenly. It closed gradually and you crossed a threshold.
 
 **What is actually in there**
 
@@ -365,7 +377,7 @@ If your kitchen sink has clogged more than once in the past year, or if it is sl
     category: 'Emergency',
     readTime: 6,
     date: '2026-02-25',
-    updatedDate: '2026-08-17',
+    updatedDate: '2026-12-05',
     excerpt: 'A sewer backup is a contamination event, not a plumbing inconvenience. What you do in the first fifteen minutes materially changes what it costs you.',
     metaDescription:
       "Sewer backup in your Winnipeg basement? The first 7 things to do, from stopping all water use to photographing damage, before you call. 24/7 response.",
@@ -380,7 +392,11 @@ If your kitchen sink has clogged more than once in the past year, or if it is sl
       { q: 'How fast can you get here for a sewer backup?', a: 'Sewer backups get priority dispatch, 24/7, across Winnipeg, Selkirk, Steinbach, and the surrounding communities. Call +1 (204) 399-4413 and a technician answers directly.' },
       { q: 'What causes a sewer backup in Winnipeg?', a: 'The most common causes are root intrusion in the main sewer line, grease and scale build-up, and surcharging of the City sewer system during heavy rain or rapid spring melt. A camera inspection after clearing tells you which one and what to do about it.' },
     ],
-    content: `A sewer backup is a contamination event, not a plumbing inconvenience. What you do in the first fifteen minutes materially changes what it costs you.
+    content: `## Do I need professional drain cleaning for basement backups?
+
+Yes, if sewage or wastewater is coming up through a basement floor drain, toilet or tub, because the blockage is almost always in the main sewer line, past the reach of a plunger or a small hand snake, and the backup is contaminated water you should not clean up around while it is still flowing. A drain specialist clears the main line, checks it on camera, and tells you whether roots, grease or a damaged pipe caused it, so you can stop the next one. See [basement floor drain cleaning in Winnipeg](/basement-floor-drain-cleaning-winnipeg) and [main sewer line unclogging](/main-sewer-line-unclogging-winnipeg).
+
+A sewer backup is a contamination event, not a plumbing inconvenience. What you do in the first fifteen minutes materially changes what it costs you.
 
 **Step 1: Stop using every drop of water in the building**
 
@@ -794,7 +810,7 @@ Call +1 (204) 399-4413 or book online. We confirm your appointment time and work
     category: 'Drain Cleaning',
     readTime: 7,
     date: '2026-04-12',
-    updatedDate: '2026-08-17',
+    updatedDate: '2026-12-05',
     excerpt: 'A sewage smell indoors means sewer gas is entering living space. Air freshener masks it; it does not fix it. Here are the six causes.',
     metaDescription:
       "Drain smells like sewage? Six causes, from a dry P-trap to a blocked vent or main line, and how to tell which one you have. Winnipeg drain specialists.",
@@ -809,7 +825,11 @@ Call +1 (204) 399-4413 or book online. We confirm your appointment time and work
       { q: 'Why is the sewage smell worse when it rains?', a: 'That points at the main line or the vent, and warrants a camera inspection. Groundwater entering a cracked line through joints can push gas back through the system.' },
       { q: 'How do you diagnose the source of a sewer smell?', a: 'Systematically — every trap checked and refilled, every vent tested for draw, suspect lines cameraed, and where necessary a smoke test. Non-toxic smoke is pushed through the system so it escapes wherever there is a defect and shows us exactly where.' },
     ],
-    content: `A sewage smell indoors means sewer gas is entering living space. Air freshener masks it; it does not fix it. Here are the six causes, roughly in order of how often we find them.
+    content: `## Why does an unused floor drain or spare bathroom smell like sewer gas?
+
+Because the water seal in its trap has evaporated. Every drain has a U-shaped trap that holds water to block sewer gas, and a floor drain, guest shower or spare sink that is rarely used slowly dries out until the gas comes straight through; pouring a litre or two of water down it usually fixes the smell within minutes. If the smell comes back within days, or the drain is used regularly and still smells, the cause is something else on the list below.
+
+A sewage smell indoors means sewer gas is entering living space. Air freshener masks it; it does not fix it. Here are the six causes, roughly in order of how often we find them.
 
 **Cause 1: A dry [P-trap](/glossary#p-trap)**
 
@@ -1032,7 +1052,7 @@ If the drain is still blocked after plunging, call us. We serve Winnipeg, Selkir
     category: 'Drain Cleaning',
     readTime: 6,
     date: '2026-05-28',
-    updatedDate: '2026-08-17',
+    updatedDate: '2026-12-05',
     excerpt: 'Almost every slow tub or shower is the same thing: hair binding with soap scum into a dense plug, usually within the first metre or two of the drain.',
     metaDescription:
       "Slow bathtub or shower drain? It is usually hair and soap scum in the first metre of pipe. Fixes that work, and when to call a Winnipeg drain pro.",
@@ -1047,7 +1067,11 @@ If the drain is still blocked after plunging, call us. We serve Winnipeg, Selkir
       { q: 'My tub drains fine but the water is slow to disappear at the end. What causes that?', a: 'Usually a partly closed stopper mechanism rather than a blockage — worth checking before anything else. Pop-up and lift-and-turn stoppers can be adjusted or cleaned without any tools.' },
       { q: 'When should I call a plumber for a slow shower?', a: 'If removing the stopper and using a hair-removal strip does not fix it, the blockage is further down — past the trap, in the branch line, or in the drum trap that many older Winnipeg homes still have. Call us rather than forcing a snake through finished walls.' },
     ],
-    content: `Almost every slow tub or shower is the same thing: hair binding with soap scum, shampoo residue and body oils into a dense plug, usually within the first metre or two of the drain. Manitoba's hard water makes it worse — mineral scale gives the whole mess something to grip.
+    content: `## Why is my bathroom sink, bathtub, or shower draining slowly?
+
+Most of the time it is hair binding with soap scum (and, in sinks, toothpaste and shaving residue) into a plug within the first metre of the drain, which you can often pull out yourself. If several fixtures are slow at once, or the toilet gurgles when the tub drains, the blockage is further down the line and needs [professional drain cleaning](/drain-cleaning-winnipeg).
+
+Almost every slow tub or shower is the same thing: hair binding with soap scum, shampoo residue and body oils into a dense plug, usually within the first metre or two of the drain. Manitoba's hard water makes it worse — mineral scale gives the whole mess something to grip.
 
 It builds up steadily, which is why it is gradual. Fine, then a puddle by your ankles, then standing water you are waiting on before you can get out.
 
@@ -1477,7 +1501,7 @@ Pro Drain Cleaning answers 24 hours a day, 7 days a week, across Winnipeg, Selki
     category: 'Sewer Lines',
     readTime: 8,
     date: '2026-08-17',
-    updatedDate: '2026-08-17',
+    updatedDate: '2026-12-05',
     excerpt: 'When sewer pipe repair is enough, when trenchless lining works, and when full sewer line replacement is the only honest answer. Winnipeg sewer specialists.',
     metaDescription:
       "Sewer line repair, trenchless lining or full replacement? How a camera inspection decides, when each fits, and what drives cost. Winnipeg specialists.",
@@ -1492,7 +1516,15 @@ Pro Drain Cleaning answers 24 hours a day, 7 days a week, across Winnipeg, Selki
       { q: 'How long does a new sewer line last?', a: 'Modern PVC sewer pipe is rated for decades — realistically the rest of your time in the house.' },
       { q: 'How much does it cost to replace a sewer line in Winnipeg?', a: 'The cost to replace a sewer line depends on depth, length, access and surface restoration. Sewer pipe repair cost for a spot fix is significantly less than a full replacement. We quote after camera inspection so you get a firm number based on what is actually in the ground.' },
     ],
-    content: `**Start with the camera — always**
+    content: `## What is the difference between sewer line repair and sewer line replacement?
+
+Sewer line repair fixes one damaged section (a spot repair, or lining the existing pipe from the inside), while replacement removes the old pipe and puts in a new one along the whole run. A [sewer camera inspection](/sewer-camera-inspection-winnipeg) is what tells you which one your line actually needs.
+
+## When is sewer line replacement better than repairing the existing pipe?
+
+Replacement is usually the better choice when the camera shows a collapse, a sagging section (belly) that holds water, or defects along most of the line, because repairing one spot leaves the rest of the failing pipe in the ground. If the problem is a single defect in an otherwise sound pipe, a repair is normally the honest answer.
+
+**Start with the camera — always**
 
 Nobody should quote you a sewer repair without showing you camera footage of the defect and locating it on the surface. If someone proposes an excavation before that, get a second opinion. The footage tells you three things that determine everything: where the problem is, how much of the line is affected, and what condition the rest of it is in.
 

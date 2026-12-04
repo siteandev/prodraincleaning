@@ -237,6 +237,21 @@ export default function HeadingleyLocationPage() {
           </div>
         </section>
 
+        {/* Answers the "plumber headingley" search this page ranks for */}
+        <section id="plumber-headingley" className="section-padding" style={{ backgroundColor: 'var(--white)' }}>
+          <div className="container-wide max-w-3xl">
+            <h2 className="mb-5">Need a Plumber in Headingley?</h2>
+            <div className="prose-body">
+              <p className="mb-4">
+                Yes, we come to Headingley for plumbing as well as drains: leaks, toilets, faucets, sump pumps, backwater valves and frozen pipes, plus 24/7 emergency calls. Call +1 (204) 399-4413, tell us what is going on, and we confirm the price upfront before any work starts.
+              </p>
+              <p>
+                See our <Link href="/plumbing-services-winnipeg" className="underline" style={{ color: 'var(--brand-700)' }}>plumbing services</Link> and <Link href="/sump-pump-repair-winnipeg" className="underline" style={{ color: 'var(--brand-700)' }}>sump pump repair</Link> pages for the full list.
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* Services Grid */}
         <section className="section-padding" style={{ backgroundColor: 'var(--navy-100)' }}>
           <div className="container-wide">
