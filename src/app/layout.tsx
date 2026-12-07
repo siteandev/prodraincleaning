@@ -1,6 +1,6 @@
 import React from 'react';
 import type { Metadata, Viewport } from 'next';
-import { Manrope } from 'next/font/google';
+import localFont from 'next/font/local';
 import Script from 'next/script';
 import dynamic from 'next/dynamic';
 import '../styles/tailwind.css';
@@ -10,9 +10,13 @@ import FloatingCallButton from '@/components/FloatingCallButton';
 // Dynamically import Analytics — code-splits it out of the initial JS bundle
 const Analytics = dynamic(() => import('@/components/Analytics'));
 
-const manrope = Manrope({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800'],
+// Manrope is self-hosted (variable font, latin subset, SIL OFL) so builds never depend on
+// fonts.googleapis.com being reachable. A Google Fonts fetch failure broke a Cloudflare Pages
+// build on 2026-12-07.
+const manrope = localFont({
+  src: './fonts/manrope-latin-wght-normal.woff2',
+  weight: '200 800',
+  style: 'normal',
   variable: '--font-manrope',
   display: 'optional',
   preload: true,
