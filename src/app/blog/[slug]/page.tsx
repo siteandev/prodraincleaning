@@ -432,7 +432,7 @@ Do not run a shop vac on sewage without proper protection. Do not pour bleach do
 
 **Stopping the next one**
 
-Once the immediate emergency is handled, the question becomes why it happened. A camera inspection answers that. For many Winnipeg homes the long-term answer is a backwater valve — a one-way gate in your sewer line that physically prevents the City system from pushing back into your basement during heavy rain or rapid melt. There may be a City of Winnipeg subsidy toward one — call us and we can walk you through the current options.
+Once the immediate emergency is handled, the question becomes why it happened. A camera inspection answers that. For many Winnipeg homes the long-term answer is a backwater valve — a one-way gate in your sewer line that physically prevents the City system from pushing back into your basement during heavy rain or rapid melt. See [backwater valve installation in Winnipeg](/backwater-valve-installation-winnipeg). (The City's old basement flooding subsidy was cancelled after 2016.)
 
 **When to call a pro**
 
@@ -445,7 +445,7 @@ The moment you see sewage coming up a floor drain or laundry tub, call +1 (204) 
     date: '2026-03-05',
     updatedDate: '2026-08-17',
     excerpt: 'Practical steps to stop pipes freezing in Winnipeg\'s deep cold, plus exactly what to do if one has already frozen.',
-    serviceLink: '/plumbing-services-winnipeg#frozen-pipe-thawing',
+    serviceLink: '/frozen-pipe-thawing-winnipeg',
     serviceLinkText: 'frozen pipe thawing in Winnipeg',
     relatedSlugs: ['spring-thaw-basement-flooding-winnipeg', 'backwater-valve-winnipeg'],
     faqs: [
@@ -507,19 +507,19 @@ If you cannot locate or reach the frozen section, or if water starts spraying wh
     readTime: 7,
     date: '2026-03-12',
     updatedDate: '2026-08-17',
-    excerpt: 'How a backwater valve stops sewage backing into your Winnipeg basement, what installation involves, and whether a City subsidy applies.',
+    excerpt: 'How a backwater valve stops sewage backing into your Winnipeg basement, what installation involves, and what happened to the City subsidy.',
     metaDescription:
-      "What a backwater valve does, who needs one, what installation involves and how it protects a Winnipeg basement from sewer backup. Subsidy notes included.",
+      "What a backwater valve does, who needs one, what installation involves and how it protects a Winnipeg basement from sewer backup, plus the City subsidy status.",
     quickAnswer:
       "A backwater valve is a one-way gate in your sewer line that closes when pressure reverses, so sewage from an overloaded City sewer cannot flow back into your basement. It does not stop overland flooding, groundwater seepage or a failed sump pump, which need different fixes.",
-    serviceLink: '/plumbing-services-winnipeg#backwater-valve-installation',
+    serviceLink: '/backwater-valve-installation-winnipeg',
     serviceLinkText: 'backwater valve installation in Winnipeg',
     relatedSlugs: ['sewer-backup-what-to-do', 'spring-thaw-basement-flooding-winnipeg', 'signs-main-sewer-line-clogged', 'floor-drain-backing-up-after-heavy-rain-winnipeg', 'sewer-backup-who-to-call-first-winnipeg'],
     faqs: [
       { q: 'Does a backwater valve stop all basement flooding?', a: 'No. It stops sewer backup through your sewer line. It does not stop overland flooding, groundwater seepage through the foundation, or a failed sump pump — those need different solutions.' },
       { q: 'Will a backwater valve cause problems if the City line backs up while I am using water?', a: 'The valve closes, so your wastewater has nowhere to go until pressure normalises. That is why you stop using water during a heavy storm event if you know the system is stressed.' },
       { q: 'Can a backwater valve be added to an existing house?', a: 'Yes — that is most of what we install. We camera the existing line first, cut the floor, install the valve with a proper access chamber, and restore the concrete. Most straightforward residential installs are a one-day job.' },
-      { q: 'Is there a City of Winnipeg subsidy for backwater valves?', a: 'The City of Winnipeg has historically offered a basement flood protection subsidy that can cover part of the cost of a backwater valve. Call us and we can walk you through the current options and eligibility.' },
+      { q: 'Is there a City of Winnipeg subsidy for backwater valves?', a: "The City of Winnipeg's Basement Flooding Protection Subsidy Program was cancelled after 2016 and is not taking applications; check winnipeg.ca for any new program before budgeting for one. Some insurers ask whether a valve is installed, so it is worth a call to your broker." },
     ],
     content: `A [backwater valve](/glossary#backwater-valve) is a one-way gate installed in your sewer line, usually in the basement floor. Wastewater flows out normally. If pressure ever reverses — because the City's sewer system is overwhelmed by heavy rain or rapid melt — a flap closes and physically blocks anything from coming back into your house.
 
@@ -545,7 +545,7 @@ The access cover matters more than people realise. A valve that has been buried 
 
 **Cost, subsidy and insurance**
 
-Installation cost varies with access, floor construction, and where the line runs. Call +1 (204) 399-4413 for a quote after a camera assessment. The City of Winnipeg has historically offered a basement flood protection subsidy that can cover part of the cost of a backwater valve — call us for current program details. Many insurers also look more favourably on sewer backup coverage when a valve is installed — worth a call to your broker.
+Installation cost varies with access, floor construction, and where the line runs. Call +1 (204) 399-4413 for a quote after a camera assessment. The City of Winnipeg's Basement Flooding Protection Subsidy Program was cancelled after 2016 and is not taking applications; check winnipeg.ca for any new program before budgeting for one. Ready to book? See [backwater valve installation in Winnipeg](/backwater-valve-installation-winnipeg). Many insurers also look more favourably on sewer backup coverage when a valve is installed — worth a call to your broker.
 
 Set that against the cost of a single sewer backup into a finished basement, and the maths usually is not close.
 

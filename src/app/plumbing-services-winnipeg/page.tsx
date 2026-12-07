@@ -120,7 +120,7 @@ const faqSchema = {
       name: 'Is a backwater valve worth installing?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes — it is one of the highest-value protections available to a Winnipeg homeowner. It physically blocks sewage from pushing back into your basement during heavy rain or rapid melt. It can affect your insurance position, and there may be a City of Winnipeg subsidy available — call us for current program details.',
+        text: 'Yes — it is one of the highest-value protections available to a Winnipeg homeowner. It physically blocks sewage from pushing back into your basement during heavy rain or rapid melt. It can affect your insurance position. The City of Winnipeg\'s old basement flooding subsidy was cancelled after 2016; check winnipeg.ca for any new program.',
       },
     },
     {
@@ -196,7 +196,7 @@ const faqItems = [
   },
   {
     q: 'Is a backwater valve worth installing?',
-    a: 'Yes — it is one of the highest-value protections available to a Winnipeg homeowner. It physically blocks sewage from pushing back into your basement during heavy rain or rapid melt. It can affect your insurance position, and there may be a City of Winnipeg subsidy available — call us for current program details.',
+    a: 'Yes — it is one of the highest-value protections available to a Winnipeg homeowner. It physically blocks sewage from pushing back into your basement during heavy rain or rapid melt. It can affect your insurance position. The City of Winnipeg\'s old basement flooding subsidy was cancelled after 2016; check winnipeg.ca for any new program.',
   },
   {
     q: 'What do I do about a frozen pipe right now?',

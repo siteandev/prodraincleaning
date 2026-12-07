@@ -46,7 +46,7 @@ const faqs = [
   },
   {
     q: 'Does the City of Winnipeg still offer a subsidy for these?',
-    a: "Programs and eligibility can change — check current terms with the City before budgeting for one.",
+    a: "The City of Winnipeg's Basement Flooding Protection Subsidy Program was cancelled after 2016 and is not taking applications; check winnipeg.ca for any new program before budgeting for one.",
   },
   {
     q: 'Can you install a new backwater valve, not just inspect an existing one?',
@@ -412,7 +412,7 @@ export default function BackflowValveInspectionPage() {
               <section id="city-subsidy" className="mb-10">
                 <h2>The City of Winnipeg Subsidy</h2>
                 <p className="leading-relaxed" style={{ color: 'var(--ink)' }}>
-                  Winnipeg has offered a subsidy program toward backwater valve installation for eligible homes — details and eligibility can change, so check current terms with the City directly before budgeting for one. Full background:{' '}
+                  The City of Winnipeg ran a Basement Flooding Protection Subsidy Program toward backwater valves and sump pits, but it received no funding for 2017 and was cancelled; check winnipeg.ca for any new program before budgeting for one. Full background:{' '}
                   <Link
                     href="/blog/backwater-valve-winnipeg"
                     className="underline"

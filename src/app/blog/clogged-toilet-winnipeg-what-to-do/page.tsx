@@ -278,7 +278,7 @@ export default function CloggedToiletPost() {
               style={{ backgroundColor: 'var(--brand-100)', border: '2px solid var(--brand-500)' }}>
               
               <p className="text-base leading-relaxed" style={{ color: 'var(--navy-900)' }}>
-                A clogged toilet is almost always caused by too much paper, a &ldquo;flushable&rdquo; wipe (they aren&apos;t), or an object that shouldn&apos;t have gone in — and the right first step is a flange plunger, not a chemical drain cleaner. If more than one fixture in the house is affected, stop flushing and call immediately; that&apos;s a main line problem, not a single clogged toilet. Pro Drain Cleaning clears clogged toilets across Winnipeg, Selkirk, St. Norbert and every community within 100km, 24/7.{' '}
+                A clogged toilet is almost always caused by too much paper, a &ldquo;flushable&rdquo; wipe (they aren&apos;t), or an object that shouldn&apos;t have gone in — and the right first step is a flange plunger, not a chemical drain cleaner. If more than one fixture in the house is affected, stop flushing and call immediately; that&apos;s a main line problem, not a single clogged toilet. Pro Drain Cleaning clears clogged toilets across Winnipeg, Selkirk, St. Norbert and every community within 100km, 24/7; see{' '}<Link href="/toilet-unclogging-winnipeg" style={{ color: 'var(--brand-700)', fontWeight: 600 }} className="underline">our clogged toilet plumber service</Link>.{' '}
                 <PhoneLink style={{ color: 'var(--accent-600)', fontWeight: 700 }}>
                   Call or WhatsApp {PHONE_DISPLAY}.
                 </PhoneLink>

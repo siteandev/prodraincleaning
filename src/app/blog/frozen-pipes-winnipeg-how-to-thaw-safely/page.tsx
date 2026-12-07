@@ -488,7 +488,7 @@ export default function FrozenPipesWinnipegPost() {
                     Not comfortable thawing it yourself?
                   </p>
                   <p className="text-sm mb-5 leading-relaxed" style={{ color: 'var(--ink)' }}>
-                    Pro Drain Cleaning thaws frozen pipes safely, 24 hours a day, across Winnipeg and every community within 100km. Call, WhatsApp, or send us your details below.
+                    Pro Drain Cleaning thaws frozen pipes safely, 24 hours a day, across Winnipeg and every community within 100km; see{' '}<Link href="/frozen-pipe-thawing-winnipeg" className="underline" style={{ color: 'var(--brand-700)', fontWeight: 600 }}>frozen pipe thawing and burst pipe help in Winnipeg</Link>. Call, WhatsApp, or send us your details below.
                   </p>
                   <div className="flex flex-col sm:flex-row gap-3">
                     <PhoneLink

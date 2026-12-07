@@ -58,7 +58,7 @@ const services = [
   { name: 'Hydro Jetting', href: '/drain-cleaning-winnipeg#hydro-jet-drain-cleaning' },
   { name: 'Iron Scale Removal', href: '/drain-cleaning-winnipeg#hydro-jet-drain-cleaning' },
   { name: 'Sump Pump Service', href: '/sump-pump-repair-winnipeg' },
-  { name: 'Backwater Valve Installation', href: '/plumbing-services-winnipeg#backwater-valve-installation' },
+  { name: 'Backwater Valve Installation', href: '/backwater-valve-installation-winnipeg' },
   { name: 'Emergency Drain Response', href: '/emergency-drain-plumbing-winnipeg' },
 ];
 

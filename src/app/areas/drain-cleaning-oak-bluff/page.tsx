@@ -58,7 +58,7 @@ const services = [
   { name: 'HD Camera Inspection', href: '/drain-cleaning-winnipeg#camera-drain-inspections' },
   { name: 'Hydro Jetting', href: '/drain-cleaning-winnipeg#hydro-jet-drain-cleaning' },
   { name: 'Main Sewer Line Clearing', href: '/main-sewer-line-unclogging-winnipeg#tree-root-removal' },
-  { name: 'Backwater Valve Installation', href: '/plumbing-services-winnipeg#backwater-valve-installation' },
+  { name: 'Backwater Valve Installation', href: '/backwater-valve-installation-winnipeg' },
   { name: 'New Drain Installation', href: '/plumbing-services-winnipeg#drain-installation' },
   { name: 'Emergency Drain Response', href: '/emergency-drain-plumbing-winnipeg' },
 ];

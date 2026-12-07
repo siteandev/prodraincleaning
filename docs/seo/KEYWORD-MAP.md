@@ -58,3 +58,29 @@ Validate each in Google Keyword Planner (Winnipeg only) before writing.
 3. Bathroom sink clogged Winnipeg (the post set covers tub, toilet, kitchen, laundry, floor drain but not bathroom sink)
 4. How often to clean a restaurant grease line, if the commercial page does not already answer it
 5. Drain cleaning for condos and strata (distinct from the ownership post)
+
+
+## Keyword Planner research, 8 Dec 2026
+
+Run in Google Keyword Planner (Webuildpro Global account, location Winnipeg, English, Nov 2025 - Oct 2026). Seeds: drain cleaning, plumber, sewer line, sump pump, clogged drain, sewer backup, emergency plumber, clogged toilet, frozen pipes, backwater valve. 6,666 ideas returned; top 2,601 by volume collected; 2,323 kept as relevant after removing jobs/supply-store/off-topic terms. This account shows volume ranges, not exact numbers (it has not run search campaigns), so ranges plus Search Console impressions are used to rank terms.
+
+Volume bands in Winnipeg: 1k-10k: plumber, sump pump. 100-1k: drain cleaning, emergency plumber, backwater valve, plumbers near me, sump pump installation, submersible sump pump, sump pit, snaking a toilet, augered toilet (plus competitor brands, not targeted). Everything else 10-100.
+
+| Cluster (relevant terms) | Owner page | Notes |
+| --- | --- | --- |
+| Sump pump (365) | install/replace/backup: `/sump-pump-installation-winnipeg` (new); repair/emergency: `/sump-pump-repair-winnipeg` | Biggest cluster. Product/brand terms (zoeller, wayne, hp sizes) are shopping intent; not targeted |
+| Plumber / near me (378) | `/plumbing-services-winnipeg` | Many terms are other companies' names; not targeted |
+| Sewer line cleaning / backup / cleanout (323) | `/main-sewer-line-unclogging-winnipeg` | Sewer backup *cleanup* (restoration) is not a service; do not target |
+| Drain cleaning / clogged drain (292) | `/` (drain cleaning winnipeg), `/drain-cleaning-winnipeg` (clogged drains) | DIY product terms (drano, green gobbler) not targeted |
+| Toilet (187) | `/toilet-unclogging-winnipeg` (new) | Supporting posts: clogged toilet, toilet backs up into tub, toilet won't flush |
+| Sewer repair / replacement / trenchless / lining (141) | none | NOT confirmed as a service. Ask the owner before any page |
+| Bathroom and kitchen sinks, tub/shower (246) | `/drain-cleaning-winnipeg` + posts | Mostly DIY intent. Gap: no bathroom sink post yet |
+| Emergency / 24 hour / same day (75) | `/emergency-drain-plumbing-winnipeg` | |
+| Frozen / burst pipes (47) | `/frozen-pipe-thawing-winnipeg` (new); how-to: frozen pipes post | Seasonal, Nov-Mar |
+| Hydro jetting (35) | `/hydro-jetting-winnipeg` | Owner says jetting is not offered in ads; site content stays as is |
+| Cost (35) | cost guide | Never publish prices |
+| Camera / sewer scope (20) | `/sewer-camera-inspection-winnipeg` | "sewer scope" wording worth adding |
+| Floor drain (22) | `/basement-floor-drain-cleaning-winnipeg` | |
+| Grease / commercial (19) | `/restaurant-commercial-drain-cleaning-winnipeg` | |
+| Backwater valve (13) | `/backwater-valve-installation-winnipeg` (new); guide: `/blog/backwater-valve-winnipeg` | City subsidy cancelled after 2016 (no 2017 funding). Never say a subsidy is available |
+| Water heater (4), leak (7), catch basin | none | Not confirmed / low volume |

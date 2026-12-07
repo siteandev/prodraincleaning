@@ -80,7 +80,7 @@
   </url>
   <url>
     <loc>https://prodraincleaning.ca/plumbing-services-winnipeg</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -206,7 +206,7 @@
   </url>
   <url>
     <loc>https://prodraincleaning.ca/blog/backwater-valve-winnipeg</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.60</priority>
   </url>
@@ -326,7 +326,7 @@
   </url>
   <url>
     <loc>https://prodraincleaning.ca/blog/backflow-valve-inspection-repair-winnipeg</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -338,7 +338,7 @@
   </url>
   <url>
     <loc>https://prodraincleaning.ca/blog/frozen-pipes-winnipeg-how-to-thaw-safely</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -428,7 +428,7 @@
   </url>
   <url>
     <loc>https://prodraincleaning.ca/blog/clogged-toilet-winnipeg-what-to-do</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -458,7 +458,7 @@
   </url>
   <url>
     <loc>https://prodraincleaning.ca/sump-pump-repair-winnipeg</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -497,5 +497,29 @@
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
+  </url>
+  <url>
+    <loc>https://prodraincleaning.ca/backwater-valve-installation-winnipeg</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://prodraincleaning.ca/sump-pump-installation-winnipeg</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://prodraincleaning.ca/toilet-unclogging-winnipeg</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://prodraincleaning.ca/frozen-pipe-thawing-winnipeg</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
   </url>
 </urlset>

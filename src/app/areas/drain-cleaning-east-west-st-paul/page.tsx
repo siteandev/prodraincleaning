@@ -60,7 +60,7 @@ const services = [
   { name: 'HD Camera Inspection', href: '/drain-cleaning-winnipeg#camera-drain-inspections' },
   { name: 'Hydro Jetting', href: '/drain-cleaning-winnipeg#hydro-jet-drain-cleaning' },
   { name: 'Sump Pump Service', href: '/sump-pump-repair-winnipeg' },
-  { name: 'Backwater Valve Installation', href: '/plumbing-services-winnipeg#backwater-valve-installation' },
+  { name: 'Backwater Valve Installation', href: '/backwater-valve-installation-winnipeg' },
   { name: 'Sewer Backup Response', href: '/main-sewer-line-unclogging-winnipeg#sewer-backup-cleanup' },
   { name: 'Emergency Drain Response', href: '/emergency-drain-plumbing-winnipeg' },
 ];
