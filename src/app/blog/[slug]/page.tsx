@@ -926,13 +926,17 @@ If plunging and augering have not cleared it, or if any of the three emergency s
   'sump-pump-maintenance-checklist': {
     title: 'Winnipeg Sump Pump Maintenance: The Pre-Spring-Melt Checklist',
     metaTitle: 'Winnipeg Sump Pump Maintenance: Pre-Spring Checklist',
+    metaDescription:
+      'Sump pump maintenance for Winnipeg homes: the pre-spring-melt checklist for the float, check valve, pit and discharge line, and when to repair or replace.',
+    quickAnswer:
+      'Before spring melt, pour water into the sump pit until the float rises and check that the pump starts, empties the pit and shuts off. Then clear silt from the pit, check the check valve, and make sure the outside discharge line is clear and not frozen. A pump that fails any step needs repair or replacement before the melt.',
     category: 'Plumbing',
     readTime: 7,
     date: '2026-04-28',
-    updatedDate: '2026-08-17',
+    updatedDate: '2026-12-07',
     excerpt: 'In Winnipeg your sump pump is not an accessory. During spring melt it is the only thing between groundwater and your basement.',
-    serviceLink: '/plumbing-services-winnipeg',
-    serviceLinkText: 'plumbing services in Winnipeg',
+    serviceLink: '/sump-pump-repair-winnipeg',
+    serviceLinkText: 'sump pump repair in Winnipeg',
     relatedSlugs: ['spring-thaw-basement-flooding-winnipeg', 'backwater-valve-winnipeg', 'sewer-backup-what-to-do'],
     faqs: [
       { q: 'How often should I test my sump pump?', a: 'Every three months, and always before spring melt. Pour a bucket of water into the pit slowly until the float rises — the pump should start promptly, empty the pit, and shut off cleanly.' },

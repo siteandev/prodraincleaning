@@ -17,7 +17,8 @@ const EMAIL = 'prodraincleaningcentre@gmail.com';
 const tocItems = [
 { id: 'signs', label: 'Signs a Pipe Is Frozen' },
 { id: 'why-winnipeg', label: 'Why Winnipeg Homes Are Especially Prone to This' },
-{ id: 'how-to-thaw', label: 'How to Thaw a Frozen Pipe Safely' },
+{ id: 'thaw-frozen-drain-pipe', label: 'How to Thaw a Frozen Drain' },
+{ id: 'how-to-thaw', label: 'How to Thaw a Frozen Water Pipe Safely' },
 { id: 'when-to-call', label: 'When to Stop and Call a Plumber Instead' },
 { id: 'already-burst', label: "If It's Already Burst" },
 { id: 'prevention', label: 'How to Prevent Pipes From Freezing Again' },
@@ -44,6 +45,22 @@ const faqs = [
   a: 'Don\'t guess by applying heat randomly along an inaccessible run — call a plumber rather than risk missing a compromised section.'
 },
 {
+  q: 'How can I tell if my drain is frozen or just clogged?',
+  a: 'A frozen drain usually appears during or right after a hard cold snap, often in a fixture on an outside wall or near an unheated space, and it starts as a slow drain or gurgle before it stops. A normal clog is not tied to the weather. If it only happens when it is very cold and clears on a milder day, suspect frost.'
+},
+{
+  q: 'Can I pour boiling water down a frozen drain?',
+  a: 'No. Boiling water can crack cold porcelain and can soften or warp plastic drain pipe and fittings. Use warm water, poured slowly, or gentle heat on the outside of an exposed pipe.'
+},
+{
+  q: 'Is it safe to use chemical drain cleaner or salt on a frozen drain?',
+  a: 'We do not recommend it. Chemical cleaners do not thaw ice, they can sit in the pipe and make a later repair more hazardous, and they can damage the pipe. Ice needs heat, not chemicals.'
+},
+{
+  q: 'My basement floor drain is backing up in winter. Is that frost?',
+  a: 'It can be, but a floor drain backing up is also the classic sign of a blocked main sewer line. Because guessing wrong means sewage in the basement, stop using water in the house and call +1 (204) 399-4413 so the line can be checked.'
+},
+{
   q: 'Do you handle frozen pipe emergencies overnight?',
   a: 'Yes — answered 24 hours a day, every day of the year.'
 }];
@@ -54,12 +71,12 @@ const pageSchema = {
   '@graph': [
   {
     '@type': 'BlogPosting',
-    headline: 'Frozen Pipes in Winnipeg — How to Thaw Them Safely Before They Burst',
+    headline: 'Frozen Pipes and Drains in Winnipeg — How to Thaw Them Safely',
     description:
-    'Frozen pipes in your Winnipeg home? Here\'s how to thaw them safely without causing a burst — and when to call a plumber instead of risking it yourself.',
+    'Frozen pipe or frozen drain in Winnipeg? How to thaw water pipes and shower, sink or floor drains safely, what never to use, and when to call a pro 24/7.',
     url: 'https://prodraincleaning.ca/blog/frozen-pipes-winnipeg-how-to-thaw-safely',
     datePublished: '2026-09-08',
-    dateModified: '2026-12-05',
+    dateModified: '2026-12-07',
     author: { '@type': 'Person', name: 'Manpreet Chahal' },
     publisher: {
       '@type': 'Organization',
@@ -92,7 +109,7 @@ const pageSchema = {
     {
       '@type': 'ListItem',
       position: 3,
-      name: 'Frozen Pipes in Winnipeg',
+      name: 'Frozen Pipes and Drains in Winnipeg',
       item: 'https://prodraincleaning.ca/blog/frozen-pipes-winnipeg-how-to-thaw-safely'
     }]
 
@@ -242,11 +259,11 @@ export default function FrozenPipesWinnipegPost() {
             </div>
 
             <h1 className="mb-4">
-              Frozen Pipes in Winnipeg — How to Thaw Them Safely Before They Burst
+              Frozen Pipes and Drains in Winnipeg — How to Thaw Them Safely
             </h1>
 
             <p className="text-sm mb-6" style={{ color: 'var(--muted)' }}>
-              By <strong>Manpreet Chahal</strong> · Published September 17, 2026 · Updated September 17, 2026
+              By <strong>Manpreet Chahal</strong> · Published September 17, 2026 · Updated December 7, 2026
             </p>
 
             {/* Hero image */}
@@ -360,24 +377,65 @@ export default function FrozenPipesWinnipegPost() {
                   </p>
                 </div>
 
-                {/* Section: Frozen drain pipe (answers the drain-pipe queries this page ranks for) */}
+                {/* Section: Frozen drains (merged from /blog/frozen-drain-winnipeg-how-to-thaw, 2026-12-07) */}
                 <div id="thaw-frozen-drain-pipe" className="scroll-mt-24 mt-12">
                   <h2 className="mb-4">How Do You Thaw a Frozen Drain Pipe?</h2>
                   <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
-                    The best way to thaw a frozen drain pipe is slow, gentle heat: pour warm (not boiling) water down the drain a little at a time, and warm any exposed section of pipe with a hair dryer or warm towels. Never use an open flame, a torch, or chemical drain cleaner, and call a drain specialist if the frozen section is underground or more than one drain has stopped.
+                    The best way to thaw a frozen drain pipe is slow, gentle heat: pour warm (not boiling) water down the drain a little at a time, and warm any exposed section of pipe with a hair dryer or warm towels, working from the drain opening toward the frozen spot. Never use an open flame, a torch, or chemical drain cleaner, and call a drain specialist if the frozen section is underground or more than one drain has stopped.
                   </p>
                   <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
-                    A frozen drain is a different problem from a frozen water supply pipe: water goes in and does not go away, instead of no water coming out of the tap. For shower, sink, floor drain and sewer line specifics, see{' '}
-                    <Link href="/blog/frozen-drain-winnipeg-how-to-thaw" className="underline" style={{ color: 'var(--brand-700)' }}>
-                      how to thaw a frozen drain in Winnipeg
-                    </Link>
-                    .
+                    A frozen drain is a different problem from a frozen water supply pipe. A frozen supply pipe means no water comes out of the tap. A frozen drain means water goes in and does not go away, or goes down slowly with a gurgle.
+                  </p>
+
+                  <h3 className="mt-8 mb-3">Is my drain frozen or just clogged?</h3>
+                  <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>Frost is the likely cause when most of these are true:</p>
+                  <ul className="list-disc pl-6 mb-4 flex flex-col gap-2 text-sm leading-relaxed" style={{ color: 'var(--ink)' }}>
+                    <li>The drain was fine until a stretch of very cold weather, and it improves on a milder day.</li>
+                    <li>The fixture is on an exterior wall, in an addition, or near a cold crawl space, garage or unheated room.</li>
+                    <li>The drain first slowed down or gurgled before it stopped completely.</li>
+                    <li>Only one fixture or one small group of fixtures is affected.</li>
+                  </ul>
+                  <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
+                    If a toilet, tub and sink are all slow at the same time, or a basement floor drain is backing up, do not assume frost. That pattern normally points to the main sewer line. See 
+                    <Link href="/blog/signs-main-sewer-line-clogged" className="underline" style={{ color: 'var(--brand-700)' }}>9 signs your main sewer line is clogged</Link>.
+                  </p>
+
+                  <h3 className="mt-8 mb-3">How to thaw a frozen shower, tub or sink drain</h3>
+                  <ol className="list-decimal pl-6 mb-4 flex flex-col gap-2 text-sm leading-relaxed" style={{ color: 'var(--ink)' }}>
+                    <li>Stop using the fixture and the drains connected to it, so more water does not freeze on top of the blockage.</li>
+                    <li>If the trap or pipe is exposed (under a sink, for example), wrap it with towels soaked in warm water and replace them as they cool.</li>
+                    <li>For a shower or tub, pour warm water slowly into the drain in small amounts, and wait a few minutes between pours.</li>
+                    <li>A hair dryer on a low setting, held at a safe distance and kept away from standing water, can help on exposed pipe.</li>
+                    <li>When water starts to move, run warm water for several minutes to flush out meltwater and keep the line open.</li>
+                  </ol>
+                  <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
+                    <strong>What not to use:</strong> an open flame, a propane torch, boiling water, or chemical drain cleaner. Flame is a fire hazard around wood framing and can damage plastic or soldered joints. Boiling water can crack cold porcelain and distort plastic pipe. Chemicals do not melt ice; our guide on 
+                    <Link href="/blog/chemical-drain-cleaners-damage-pipes" className="underline" style={{ color: 'var(--brand-700)' }}>chemical drain cleaners and your pipes</Link> explains why they make things worse.
+                  </p>
+
+                  <h3 className="mt-8 mb-3">When the freeze is in the vent stack</h3>
+                  <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
+                    Every drain system needs air. In a deep freeze, frost can build up inside the plumbing vent that exits through the roof and narrow the opening. Drains then gurgle, run slowly, or you smell sewer gas indoors, even though the pipes under the fixtures are fine. This means working on a roof in winter, so it is not a DIY job. Call a plumber.
+                  </p>
+
+                  <h3 className="mt-8 mb-3">When the sewer line is frozen or the blockage is underground</h3>
+                  <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>A buried sewer line that is frozen, or one that partly clogged and then iced up, is not something to thaw with a kettle. Signs include:</p>
+                  <ul className="list-disc pl-6 mb-4 flex flex-col gap-2 text-sm leading-relaxed" style={{ color: 'var(--ink)' }}>
+                    <li>A basement floor drain that is backing up or gurgling.</li>
+                    <li>Several fixtures slow at once.</li>
+                    <li>A sewage smell near a floor drain.</li>
+                    <li>Water rising in the lowest tub or shower when a toilet upstairs is flushed.</li>
+                  </ul>
+                  <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
+                    Stop running water in the house right away: every flush and every load of laundry adds water to a line that has nowhere to go. A drain specialist can run a camera to see whether the line is iced, rooted, collapsed or simply blocked, then clear it with the right equipment. Our guide to 
+                    <Link href="/blog/sewer-backup-what-to-do" className="underline" style={{ color: 'var(--brand-700)' }}>what to do when sewage backs up in your basement</Link> covers the first steps, and 
+                    <Link href="/main-sewer-line-unclogging-winnipeg" className="underline" style={{ color: 'var(--brand-700)' }}>main sewer line unclogging in Winnipeg</Link> explains how we clear it.
                   </p>
                 </div>
 
                 {/* Section: How to Thaw */}
                 <div id="how-to-thaw" className="scroll-mt-24 mt-12">
-                  <h2 className="mb-4">How to Thaw a Frozen Pipe Safely</h2>
+                  <h2 className="mb-4">How to Thaw a Frozen Water Pipe Safely</h2>
                   <ol className="flex flex-col gap-4 mb-6">
                     {[
                     {
@@ -589,8 +647,8 @@ export default function FrozenPipesWinnipegPost() {
                       label: 'Emergency Plumber in Winnipeg: 24/7 Guide'
                     },
                     {
-                      href: '/blog/frozen-drain-winnipeg-how-to-thaw',
-                      label: 'How to Thaw a Frozen Drain in Winnipeg'
+                      href: '/blog/does-home-insurance-cover-frozen-pipes-manitoba',
+                      label: 'Does Home Insurance Cover Frozen Pipes in Manitoba?'
                     }].
                     map((link) =>
                     <li key={link.href} className="flex items-start gap-2 text-sm">

@@ -398,7 +398,7 @@ export default function DrainCleaningWinnipegPage() {
               { label: 'Drain Snaking vs Hydro Jetting', href: '/blog/hydro-jetting-vs-snaking' },
               { label: 'Why Your Kitchen Sink Keeps Clogging', href: '/blog/kitchen-sink-keeps-clogging' },
               { label: 'Basement Drain Gurgling When the Toilet Flushes', href: '/blog/basement-drain-gurgling-when-toilet-flushes' },
-              { label: 'Frozen Drain: How to Thaw It Safely', href: '/blog/frozen-drain-winnipeg-how-to-thaw' },
+              { label: 'Frozen Drain: How to Thaw It Safely', href: '/blog/frozen-pipes-winnipeg-how-to-thaw-safely#thaw-frozen-drain-pipe' },
               { label: 'Bathtub or Shower Draining Slowly', href: '/blog/bathtub-shower-draining-slowly' },
               { label: 'Laundry Drain Overflowing', href: '/blog/laundry-drain-overflowing' },
               { label: 'Kitchen Drain Clogged After Holiday Cooking', href: '/blog/kitchen-drain-clogged-after-holiday-cooking-winnipeg' },

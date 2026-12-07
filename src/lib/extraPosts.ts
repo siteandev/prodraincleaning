@@ -12,118 +12,6 @@ import type { BlogPost } from './blogTypes';
  * Body syntax is documented in src/lib/richText.tsx.
  */
 export const extraPosts: Record<string, BlogPost> = {
-  'frozen-drain-winnipeg-how-to-thaw': {
-    title: 'How to Thaw a Frozen Drain in Winnipeg: Shower, Sink, Floor Drain and Sewer Line',
-    metaTitle: 'How to Thaw a Frozen Drain in Winnipeg (Safely)',
-    metaDescription:
-      'Drain frozen in a Winnipeg cold snap? How to thaw a frozen shower, sink or floor drain safely, what not to do, and when a sewer line needs a pro.',
-    category: 'Winter Plumbing',
-    readTime: 7,
-    date: '2026-11-13',
-    updatedDate: '2026-12-05',
-    excerpt:
-      'A frozen drain is not the same as a frozen water pipe. Here is how to tell which one you have, how to thaw a frozen drain safely, and when to stop and call.',
-    quickAnswer:
-      'To thaw a frozen drain, warm it gently and from the outside in: pour warm (not boiling) water slowly, or wrap the accessible pipe with warm towels, and let it work for several minutes. Never use an open flame, a torch, or chemical drain cleaner. If more than one drain is slow, a floor drain is backing up, or the problem is underground, stop and call a drain specialist.',
-    serviceLink: '/',
-    serviceLinkText: 'drain cleaning in Winnipeg',
-    relatedSlugs: ['sewer-backup-what-to-do', 'chemical-drain-cleaners-damage-pipes', 'what-not-to-flush'],
-    faqs: [
-      {
-        q: 'How can I tell if my drain is frozen or just clogged?',
-        a: 'A frozen drain usually shows up during or right after a hard cold snap, often in a fixture on an outside wall or near an unheated space, and it tends to start as a slow drain or gurgle before it stops. A normal clog is not tied to the weather. If the problem appears only when it is very cold and clears on a milder day, suspect frost.',
-      },
-      {
-        q: 'Can I pour boiling water down a frozen drain?',
-        a: 'No. Boiling water can crack cold porcelain and can soften or warp plastic drain pipe and fittings. Use warm water, poured slowly, or apply gentle heat to the outside of an exposed pipe.',
-      },
-      {
-        q: 'Is it safe to use chemical drain cleaner or salt on a frozen drain?',
-        a: 'We do not recommend it. Chemical cleaners do not thaw ice, they can sit in the pipe and make a later repair more hazardous, and they can damage pipe. If a drain is blocked by ice, heat is the answer, not chemicals.',
-      },
-      {
-        q: 'A floor drain in my basement is backing up in winter. Is that frost?',
-        a: 'It can be, but a floor drain that backs up is also the classic sign of a blocked main sewer line. Because the cost of guessing wrong is sewage in the basement, stop using water in the house and call us on +1 (204) 399-4413 so the line can be checked.',
-      },
-      {
-        q: 'Does home insurance cover a frozen drain or pipe?',
-        a: 'Policies differ a lot, especially on how a home was heated when the damage happened. Read your policy or ask your broker. Our guide to frozen-pipe coverage in Manitoba explains the questions to ask.',
-      },
-    ],
-    content: `## What is the best way to thaw a frozen drain pipe?
-
-The best way to thaw a frozen drain pipe is slow, gentle heat: pour warm (not boiling) water down the drain a little at a time and warm any exposed section of pipe with a hair dryer or warm towels, working from the drain opening toward the frozen spot. Never use an open flame or chemical drain cleaner, and call a drain specialist if the frozen section is underground or more than one drain is affected.
-
-## How do you thaw a frozen shower drain?
-
-Pour warm water slowly into the shower drain, wait a few minutes, and repeat; if you can reach the pipe below (from an unfinished basement or an access panel), warm it gently with a hair dryer. A shower drain that freezes repeatedly usually runs along a cold outside wall or through an unheated space, which needs fixing so it does not happen every cold snap.
-
-A frozen drain behaves differently from a frozen water pipe, and treating one like the other wastes time you may not have. A frozen supply pipe means no water comes out of the tap. A frozen drain means water goes in and does not go away, or goes down slowly with a gurgle. This guide is about the second problem, in Winnipeg homes where a hard cold snap can find the weak points in a drain system fast.
-
-If your problem is no water at the tap, read our guide to [thawing frozen water pipes safely](/blog/frozen-pipes-winnipeg-how-to-thaw-safely) instead.
-
-## How to tell a frozen drain from a regular clog
-
-Frost is the likely cause when most of these are true:
-
-- The drain was fine until a stretch of very cold weather, and it improves on a milder day.
-- The fixture is on an exterior wall, in an addition, or near a cold crawl space, garage or unheated room.
-- The drain first slowed down or gurgled before it stopped completely.
-- Only one fixture or one small group of fixtures is affected.
-
-If a toilet, tub and sink are all slow at the same time, or a basement floor drain is backing up, do not assume frost. That pattern normally points to the main sewer line. See [9 signs your main sewer line is clogged](/blog/signs-main-sewer-line-clogged).
-
-## How to thaw a frozen shower, tub or sink drain
-
-Work gently. The goal is to warm the ice, not shock the pipe.
-
-1. Stop using the fixture and the drains connected to it, so more water does not freeze on top of the blockage.
-2. If the drain trap or pipe is exposed (under a sink, for example), wrap it with towels soaked in warm water, and replace them as they cool.
-3. For a shower or tub, pour warm water slowly into the drain in small amounts, then wait a few minutes between pours.
-4. A hair dryer on a low setting, held at a safe distance from the pipe and kept away from standing water, can help on exposed pipe.
-5. When water starts to move, run warm water for several minutes to flush out meltwater and keep the line open.
-
-**What not to use:** an open flame, a propane torch, boiling water, or chemical drain cleaner. Flame is a fire hazard around wood framing and can damage plastic or soldered joints. Boiling water can crack cold porcelain and distort plastic pipe. Chemicals do not melt ice, and our guide on [chemical drain cleaners and your pipes](/blog/chemical-drain-cleaners-damage-pipes) explains why they make things worse.
-
-## When the freeze is in a vent stack
-
-Every drain system needs air. In cold weather, frost can build up inside the plumbing vent that comes out through the roof and narrow the opening. When that happens, drains may gurgle, drain slowly, or you may smell sewer gas indoors, even though the pipes under the fixtures are fine.
-
-This is not a safe DIY job. It means working on a roof in winter. If you suspect a frosted vent, call a plumber instead of climbing up there.
-
-## When a sewer line freezes or the blockage is underground
-
-A buried sewer line that is frozen, or a line that has partly clogged and then iced up, is not something to thaw with a kettle. Signs include:
-
-- A basement floor drain that is backing up or gurgling.
-- Multiple fixtures slow at once.
-- A sewage smell near a floor drain.
-- Water standing in the lowest tub or shower when you flush a toilet upstairs.
-
-Stop running water in the house right away. Every flush and every load of laundry adds volume to a line that has nowhere to go. Then call for help. A drain specialist can use a camera to see whether the line is iced up, rooted, collapsed or simply blocked, and clear it with the right equipment. Our guide to [what to do when sewage backs up in your basement](/blog/sewer-backup-what-to-do) covers the first steps.
-
-## How to stop it happening again
-
-- Keep heat reaching walls and spaces that have drains in them. Open vanity doors on exterior walls during a deep freeze.
-- Seal drafts and gaps near drain lines in unheated spaces.
-- Do not leave a drain unused for long periods in a cold, unheated part of the home.
-- Do not pour grease down any drain. Grease narrows the pipe and gives frost an easier place to catch. See [what not to flush or pour down your drains](/blog/what-not-to-flush).
-- Know where your main shutoff and your main sewer cleanout are before you need them.
-
-For a winter checklist for your supply pipes, read our guide to [frozen pipes in Winnipeg](/blog/frozen-pipes-winnipeg-how-to-thaw-safely). If frost has already caused damage, see [whether home insurance covers frozen pipes in Manitoba](/blog/does-home-insurance-cover-frozen-pipes-manitoba) for the questions to ask your insurer.
-
-## When to stop and call
-
-Call a drain specialist if any of the following is true:
-
-- More than one drain is affected, or a floor drain is involved.
-- You cannot reach the frozen section.
-- You have thawed it once and it froze again.
-- Water is coming up anywhere it should not.
-- You smell sewage.
-
-Pro Drain Cleaning answers 24 hours a day, 7 days a week across Winnipeg, Selkirk, Steinbach and every community within 100 km. Call or WhatsApp +1 (204) 399-4413, or learn more about [emergency drain and plumbing service in Winnipeg](/emergency-drain-plumbing-winnipeg).`,
-  },
 
   'sewer-backup-who-to-call-first-winnipeg': {
     title: 'Sewage Backup in Winnipeg: Who Do You Call First, and Who Pays?',
@@ -408,9 +296,9 @@ Call if you cannot find a cleanout, if a drain is backed up, or if you want the 
 
   'basement-drain-gurgling-when-toilet-flushes': {
     title: 'Why Does My Basement Drain Gurgle When I Flush the Toilet?',
-    metaTitle: 'Basement Drain Gurgles When Toilet Flushes: Causes',
+    metaTitle: 'Basement Drain Gurgling When You Flush? Causes & Fixes',
     metaDescription:
-      'Basement floor drain gurgling when the toilet flushes or the washer drains? What it usually means, partial blockage vs vent problem, and what to do.',
+      'Basement drain gurgling when the toilet flushes or the washer drains? Usually a partial main line blockage or a vent problem. What to check, and when to call.',
     category: 'Drain Problems',
     readTime: 6,
     date: '2026-11-13',
@@ -503,9 +391,9 @@ A gurgling drain is cheaper to deal with now than as a backup at 2 a.m. Call +1 
 
   'toilet-flush-backs-up-into-bathtub-winnipeg': {
     title: 'Water Backing Up Into the Bathtub When the Toilet Flushes: What It Means',
-    metaTitle: 'Toilet Flush Backs Up Into Tub: What It Means',
+    metaTitle: 'Toilet Flush Backs Up Into Bathtub? What to Do Right Now',
     metaDescription:
-      'Water coming up in your tub when you flush or run the washer? Why it happens, why it usually means a main line blockage, and what to do right now.',
+      'Water rising in the tub when you flush or run the washer almost always means a main sewer line blockage. Stop using water, then do this. 24/7 in Winnipeg.',
     category: 'Drain Problems',
     readTime: 6,
     date: '2026-11-13',

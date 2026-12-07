@@ -14,12 +14,12 @@ const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://prodraincleaning.ca
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
-  title: "Sump Pump Repair Winnipeg | Install & Replace 24/7",
-  description: "Sump pump repair, replacement and installation in Winnipeg: pedestal, submersible and battery backup pumps. Diagnosed first, price before work starts. 24/7.",
+  title: "Sump Pump Repair & Installation Winnipeg | 24/7",
+  description: "Sump pump repair, replacement and new installation in Winnipeg, 24/7. Pedestal, submersible and battery backup pumps, diagnosed first and priced upfront.",
   alternates: { canonical: `${baseUrl}/sump-pump-repair-winnipeg` },
   openGraph: {
-    title: "Sump Pump Repair Winnipeg | Install & Replace 24/7",
-    description: "Sump pump repair, replacement and installation in Winnipeg: pedestal, submersible and battery backup pumps. Diagnosed first, price before work starts. 24/7.",
+    title: "Sump Pump Repair & Installation Winnipeg | 24/7",
+    description: "Sump pump repair, replacement and new installation in Winnipeg, 24/7. Pedestal, submersible and battery backup pumps, diagnosed first and priced upfront.",
     url: `${baseUrl}/sump-pump-repair-winnipeg`,
     siteName: 'Pro Drain Cleaning',
     images: [
@@ -53,11 +53,21 @@ const serviceSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   serviceType: 'Sump Pump Repair and Installation',
+  name: 'Sump Pump Repair, Replacement and Installation in Winnipeg',
+  url: `${baseUrl}/sump-pump-repair-winnipeg`,
   provider: { '@id': 'https://prodraincleaning.ca/#business' },
   areaServed: [
-    { '@type': 'City', name: 'Winnipeg' },
-    { '@type': 'City', name: 'Selkirk' },
-    { '@type': 'Place', name: 'St. Norbert' },
+    { '@type': 'Place', name: 'Winnipeg, MB' },
+    { '@type': 'Place', name: 'Selkirk, MB' },
+    { '@type': 'Place', name: 'St. Norbert, MB' },
+    { '@type': 'Place', name: 'Headingley, MB' },
+    { '@type': 'Place', name: 'Oak Bluff, MB' },
+    { '@type': 'Place', name: 'Lorette, MB' },
+    { '@type': 'Place', name: 'Niverville, MB' },
+    { '@type': 'Place', name: 'Steinbach, MB' },
+    { '@type': 'Place', name: 'Stonewall, MB' },
+    { '@type': 'Place', name: 'East St. Paul, MB' },
+    { '@type': 'Place', name: 'West St. Paul, MB' },
   ],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
@@ -108,6 +118,16 @@ const faqSchema = {
     },
     {
       '@type': 'Question',
+      name: "Pedestal or submersible sump pump: which is better for my basement?",
+      acceptedAnswer: { '@type': 'Answer', text: "It depends on the pit. A submersible pump sits in the water, runs quieter and suits most finished basements with a standard-size pit. A pedestal pump keeps the motor above the water, which makes it easier to service and suits narrow or shallow pits. We look at your pit, how much water comes in, and how far the water has to be pumped, then recommend one and confirm the price before we install." },
+    },
+    {
+      '@type': 'Question',
+      name: "Can you replace my sump pump the same day it fails?",
+      acceptedAnswer: { '@type': 'Answer', text: "In most cases, yes. A failed pump is usually replaced with a correctly sized unit in one visit, and we check the float, check valve and discharge line at the same time so the new pump is not let down by an old part. Call +1 (204) 399-4413, day or night." },
+    },
+    {
+      '@type': 'Question',
       name: "Do you service sump pumps outside Winnipeg?",
       acceptedAnswer: { '@type': 'Answer', text: "Yes — Selkirk, St. Norbert, Headingley, Oak Bluff, Lorette, Niverville, Steinbach, Stonewall, East and West St. Paul and other communities within about 100 km of Winnipeg." },
     }
@@ -128,6 +148,8 @@ const faqItems = [
   { q: "Do I need a battery backup sump pump?", a: "In Winnipeg it's strongly worth considering. Spring melt and summer storms are exactly when power outages happen, and a primary pump with no power is no protection. A battery backup keeps water moving if the main pump or the power fails." },
   { q: "My sump pump runs constantly — is that an emergency?", a: "It can be. A pump that never shuts off may have a stuck float switch, a failed check valve letting water cycle back, or more inflow than it can handle. If water is rising in the pit, call us 24/7 at +1 (204) 399-4413." },
   { q: "When should I test my sump pump?", a: "Before spring melt — ideally February or early March. Pour a bucket of water into the pit and confirm the float lifts, the pump starts, and the water drains away from the house. See our pre-spring checklist for the full routine." },
+  { q: "Pedestal or submersible sump pump: which is better for my basement?", a: "It depends on the pit. A submersible pump sits in the water, runs quieter and suits most finished basements with a standard-size pit. A pedestal pump keeps the motor above the water, which makes it easier to service and suits narrow or shallow pits. We look at your pit, how much water comes in, and how far the water has to be pumped, then recommend one and confirm the price before we install." },
+  { q: "Can you replace my sump pump the same day it fails?", a: "In most cases, yes. A failed pump is usually replaced with a correctly sized unit in one visit, and we check the float, check valve and discharge line at the same time so the new pump is not let down by an old part. Call +1 (204) 399-4413, day or night." },
   { q: "Do you service sump pumps outside Winnipeg?", a: "Yes — Selkirk, St. Norbert, Headingley, Oak Bluff, Lorette, Niverville, Steinbach, Stonewall, East and West St. Paul and other communities within about 100 km of Winnipeg." },
 ];
 
@@ -399,6 +421,44 @@ export default function SumpPumpRepairWinnipegPage() {
                 <p className="text-sm leading-relaxed" style={{ color: 'var(--muted)' }}>Silted pits cleaned out and discharge lines extended or re-routed so water is not dumped back against the foundation.</p>
               </div>
             </div>
+          </div>
+        </section>
+
+
+        {/* Installation and replacement in depth (GSC 2026-12-07: "sump pump installation winnipeg" and "sump pump replacement winnipeg" at position 25-29) */}
+        <section className="section-padding" style={{ backgroundColor: 'var(--navy-100)' }}>
+          <div className="container-wide max-w-4xl mx-auto">
+            <h2 className="mb-6" style={{ color: 'var(--navy-900)' }}>
+              Sump Pump Installation and Replacement in Winnipeg
+            </h2>
+            <p className="text-lg leading-relaxed mb-6" style={{ color: 'var(--muted)' }}>
+              A new or replacement sump pump only protects the basement if the whole system works together: the pit, the pump, the float, the check valve and the discharge line. Most repeat failures we see come from a good pump installed into a bad setup, so we look at all of it, not just the motor.
+            </p>
+            <h3 className="font-700 text-lg mb-2" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>New sump pump installation</h3>
+            <p className="text-base leading-relaxed mb-6" style={{ color: 'var(--muted)' }}>
+              For a home that has never had a pump, or a pit that sits empty with no pump in it, we confirm where groundwater collects, size the pump to the inflow and how high the water has to be lifted, install the pump with a check valve, and run the discharge so water ends up well away from the foundation instead of soaking back toward it. A battery backup can go in at the same time.
+            </p>
+            <h3 className="font-700 text-lg mb-2" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>Sump pump replacement</h3>
+            <p className="text-base leading-relaxed mb-6" style={{ color: 'var(--muted)' }}>
+              Replacement usually makes sense when the motor has burned out, the pump has failed more than once, it is undersized for the water coming in, or it is old enough that you no longer trust it before spring melt. We pull the old pump, check the pit for silt and debris, replace the check valve if it is worn, fit the new pump and test it with water before we leave.
+            </p>
+            <h3 className="font-700 text-lg mb-2" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>Pedestal or submersible?</h3>
+            <p className="text-base leading-relaxed mb-6" style={{ color: 'var(--muted)' }}>
+              Submersible pumps sit in the water and are quieter, which suits most finished basements. Pedestal pumps keep the motor above the pit, which makes them easier to service and a good fit for narrow or shallow pits. We recommend one based on your pit and your water, and confirm the price before any work starts.
+            </p>
+            <h3 className="font-700 text-lg mb-2" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>What happens on a sump pump visit</h3>
+            <ol className="flex flex-col gap-3 mb-6">
+                <li className="flex items-start gap-3 text-base" style={{ color: 'var(--ink)' }}><span aria-hidden="true" style={{ color: 'var(--orange-600)', fontWeight: 700 }}>1.</span><span>We test the pump with water and watch the float, the motor and the check valve.</span></li>
+                <li className="flex items-start gap-3 text-base" style={{ color: 'var(--ink)' }}><span aria-hidden="true" style={{ color: 'var(--orange-600)', fontWeight: 700 }}>2.</span><span>We check the pit for silt, gravel and debris, and the discharge line outside for blockages or ice.</span></li>
+                <li className="flex items-start gap-3 text-base" style={{ color: 'var(--ink)' }}><span aria-hidden="true" style={{ color: 'var(--orange-600)', fontWeight: 700 }}>3.</span><span>We tell you whether repair or replacement makes more sense, and give you a flat price before starting.</span></li>
+                <li className="flex items-start gap-3 text-base" style={{ color: 'var(--ink)' }}><span aria-hidden="true" style={{ color: 'var(--orange-600)', fontWeight: 700 }}>4.</span><span>We do the work, then run the pump through a full cycle so you can see it start, empty the pit and shut off.</span></li>
+            </ol>
+            <p className="text-base leading-relaxed" style={{ color: 'var(--muted)' }}>
+              Water already rising? Call{' '}
+              <PhoneLink className="font-700 hover:underline" style={{ color: 'var(--orange-600)', fontWeight: 700 }}>+1 (204) 399-4413</PhoneLink>
+              {' '}any time. If the floor drain is also backing up, the problem may be the sewer line rather than groundwater; see{' '}
+              <Link href="/basement-floor-drain-cleaning-winnipeg" style={{ color: 'var(--orange-600)' }} className="hover:underline">basement floor drain cleaning in Winnipeg</Link>.
+            </p>
           </div>
         </section>
 

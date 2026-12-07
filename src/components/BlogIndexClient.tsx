@@ -15,7 +15,6 @@ interface BlogPost {
 }
 
 const blogPosts: BlogPost[] = [
-  { slug: 'frozen-drain-winnipeg-how-to-thaw', title: 'How to Thaw a Frozen Drain in Winnipeg: Shower, Sink, Floor Drain and Sewer Line', category: 'Plumbing', readTime: 7, date: '2026-11-13', excerpt: 'A frozen drain is not the same as a frozen water pipe. Here is how to tell which one you have, how to thaw a frozen drain safely, and when to stop and call.' },
   { slug: 'sewer-backup-who-to-call-first-winnipeg', title: 'Sewage Backup in Winnipeg: Who Do You Call First, and Who Pays?', category: 'Emergency', readTime: 8, date: '2026-11-13', excerpt: 'Sewage in the basement is a three-call problem: a plumber to stop it, 311 to report it, and your insurer to start a claim. Here is the order and why.' },
   { slug: 'floor-drain-backing-up-after-heavy-rain-winnipeg', title: 'Water Coming Up Through the Basement Floor Drain After Heavy Rain in Winnipeg', category: 'Emergency', readTime: 7, date: '2026-11-13', excerpt: 'A floor drain that backs up only when it rains is telling you something specific. Here is how to read the signs and what to do about it.' },
   { slug: 'kitchen-drain-clogged-after-holiday-cooking-winnipeg', title: 'Holiday Grease Clogs: Why Winnipeg Kitchen Drains Back Up After Christmas Dinner', category: 'Drain Cleaning', readTime: 6, date: '2026-11-13', excerpt: 'Big holiday meals put more fat, starch and food scraps down the kitchen drain in a day than a normal week. Here is why it clogs and what to do about it.' },
