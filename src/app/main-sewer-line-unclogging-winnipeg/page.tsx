@@ -163,7 +163,7 @@ export default function SewerLineUncloggingPage() {
                 WINNIPEG · SELKIRK · ST. NORBERT · 100 KM AROUND — OPEN 24/7
               </p>
               <h1 id="sewer-hero-h1" className="text-white mb-5" style={{ fontWeight: 800 }}>
-                Main Sewer Line Unclogging in Winnipeg — Roots Cut, Line Cleared, Cause Proven on Camera
+                Sewer Line Cleaning &amp; Main Line Unclogging in Winnipeg — Roots Cut, Line Cleared, Cause Proven on Camera
               </h1>
               <p className="text-xl leading-relaxed mb-8" style={{ color: 'rgba(255,255,255,0.88)' }}>
                 When your toilet, tub and basement floor drain all back up at the same time, the problem isn&apos;t any of those fixtures — it&apos;s the main sewer line. We clear it with full-size machines, hydro jet the wall back to bare pipe, and camera the whole run so you can see exactly what condition your line is in.
@@ -351,10 +351,10 @@ export default function SewerLineUncloggingPage() {
             <h2 className="mb-8" style={{ color: 'var(--navy-900)' }}>Related Services</h2>
                         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-8">
               {[
-                { title: 'Drain Cleaning Winnipeg', desc: 'Kitchen sinks, tubs, showers, toilets, floor drains and laundry lines cleared same-day.', href: '/drain-cleaning-winnipeg' },
+                { title: 'Clogged Drain Cleaning', desc: 'Kitchen sinks, tubs, showers, toilets, floor drains and laundry lines cleared same-day.', href: '/drain-cleaning-winnipeg' },
                 { title: 'Restaurant & Commercial Drains', desc: 'Grease lines, floor drains and kitchen drains cleaned overnight so you open on time.', href: '/restaurant-commercial-drain-cleaning-winnipeg' },
                 { title: 'Plumbing Services Winnipeg', desc: 'Faucets, toilets, leak detection, sump pumps, backwater valves and frozen pipe thawing.', href: '/plumbing-services-winnipeg' },
-                { title: '24/7 Emergency Service', desc: 'Sewage backup, flooding, or a drain that can\'t wait — we answer, dispatch immediately and fix it.', href: '/emergency-drain-plumbing-winnipeg' },
+                { title: 'Emergency Plumber & Drain Cleaning 24/7', desc: 'Sewage backup, flooding, or a drain that can\'t wait — we answer, dispatch immediately and fix it.', href: '/emergency-drain-plumbing-winnipeg' },
                 { title: 'Backwater Valve Inspection & Repair', desc: 'Inspection, testing and repair of backwater valves across Winnipeg and every community within 100km.', href: '/blog/backflow-valve-inspection-repair-winnipeg' },
               ].map((card, i) => (
                 <Link key={i} href={card.href} className="card-base p-6 block hover:shadow-lg transition-shadow">

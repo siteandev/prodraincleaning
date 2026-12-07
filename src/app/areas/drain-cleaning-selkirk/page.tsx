@@ -17,7 +17,7 @@ const PAGE_URL = `${baseUrl}/areas/drain-cleaning-selkirk`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
-  title: 'Drain Cleaning Selkirk MB | Pro Drain Cleaning',
+  title: 'Plumber & Drain Cleaning Selkirk MB | 24/7',
   description: 'Expert drain cleaning & sewer service in Selkirk, MB (R1A). Clogged drains, sewer backups, tree root removal, hydro jetting & camera inspections — 24/7.',
   keywords: [
     'drain cleaning Selkirk MB',
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: 'Drain Cleaning Selkirk MB | Pro Drain Cleaning',
+    title: 'Plumber & Drain Cleaning Selkirk MB | 24/7',
     description: 'Expert drain cleaning & sewer service in Selkirk, MB (R1A). Clogged drains, sewer backups, tree root removal, hydro jetting & camera inspections — 24/7.',
     url: PAGE_URL,
     type: 'website',
@@ -278,7 +278,7 @@ export default function SelkirkLocationPage() {
             <h2 className="mb-6">Why Selkirk Residents &amp; Businesses Call Pro Drain Cleaning</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
               {[
-                { title: 'Old Pipe Expertise', body: 'Clay tile and cast-iron lines in Selkirk\'s downtown core need a different approach than modern PVC. We\'ve cleared hundreds of older lines in Selkirk and know exactly what to expect.' },
+                { title: 'Old Pipe Expertise', body: 'Clay tile and cast-iron lines in Selkirk\'s downtown core need a different approach than modern PVC. We check older lines on camera so we know what we are dealing with before we clear them.' },
                 { title: 'Commercial & Industrial Ready', body: 'From the marine district to Manitoba Avenue restaurants, we service commercial floor drains, grease traps, and industrial drainage — scheduled around your hours.' },
                 { title: 'Red River Flood Experience', body: 'We understand how Selkirk\'s Red River location affects groundwater and drainage. We\'ve handled every flood-related drain scenario this community sees.' },
                 { title: 'Same-Day from Winnipeg', body: 'At 34 km north on Highway 9, Selkirk is a regular service run for us. We dispatch the same day for most calls and prioritize active emergencies.' },

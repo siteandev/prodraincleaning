@@ -17,7 +17,7 @@ const PAGE_URL = `${baseUrl}/areas/drain-cleaning-oak-bluff`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
-  title: 'Drain Cleaning Oak Bluff | Pro Drain Cleaning',
+  title: 'Plumber & Drain Cleaning Oak Bluff MB | 24/7',
   description: 'Expert drain cleaning & sewer service in Oak Bluff, MB (R0G). Clogged drains, sewer backups, tree root removal, hydro jetting & camera inspections — 24/7.',
   keywords: [
     'drain cleaning Oak Bluff',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: 'Drain Cleaning Oak Bluff | Pro Drain Cleaning',
+    title: 'Plumber & Drain Cleaning Oak Bluff MB | 24/7',
     description: 'Expert drain cleaning & sewer service in Oak Bluff, MB (R0G). Clogged drains, sewer backups, tree root removal, hydro jetting & camera inspections — 24/7.',
     url: PAGE_URL,
     type: 'website',
@@ -148,6 +148,20 @@ export default function OakBluffLocationPage() {
           </div>
         </section>
 
+        {/* Answers "plumber oak bluff" searches */}
+        <section id="plumber-oak-bluff" className="section-padding" style={{ backgroundColor: 'var(--white)' }}>
+          <div className="container-wide max-w-3xl">
+            <h2 className="mb-5">Need a Plumber in Oak Bluff?</h2>
+            <div className="prose-body">
+              <p className="mb-4">
+                Yes, we come to Oak Bluff for plumbing as well as drains: leaks, toilets, faucets, sump pumps, backwater valves and frozen pipes, plus 24/7 emergency calls. Call +1 (204) 399-4413, tell us what is going on, and we confirm the price upfront before any work starts.
+              </p>
+              <p>
+                See our <Link href="/plumbing-services-winnipeg" className="underline" style={{ color: 'var(--brand-700)' }}>plumbing services</Link>, <Link href="/sump-pump-repair-winnipeg" className="underline" style={{ color: 'var(--brand-700)' }}>sump pump repair</Link> and <Link href="/emergency-drain-plumbing-winnipeg" className="underline" style={{ color: 'var(--brand-700)' }}>24/7 emergency plumber</Link> pages for the full list.
+              </p>
+            </div>
+          </div>
+        </section>
         <section className="section-padding" style={{ backgroundColor: 'var(--navy-100)' }}>
           <div className="container-wide">
             <h2 className="mb-8 text-center">Services in Oak Bluff</h2>

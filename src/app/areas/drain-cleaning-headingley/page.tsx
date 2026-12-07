@@ -17,7 +17,7 @@ const PAGE_URL = `${baseUrl}/areas/drain-cleaning-headingley`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
-  title: 'Drain Cleaning Headingley MB | Pro Drain Cleaning',
+  title: 'Plumber & Drain Cleaning Headingley MB | 24/7',
   description: 'Drain cleaning & sewer service in Headingley, MB (R4H). Clogged drains, sewer backups, septic lines, tree root removal, hydro jetting & camera inspections.',
   keywords: [
     'drain cleaning Headingley',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: 'Drain Cleaning Headingley MB | Pro Drain Cleaning',
+    title: 'Plumber & Drain Cleaning Headingley MB | 24/7',
     description: 'Drain cleaning & sewer service in Headingley, MB (R4H). Clogged drains, sewer backups, septic lines, tree root removal, hydro jetting & camera inspections.',
     url: PAGE_URL,
     type: 'website',

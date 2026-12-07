@@ -15,13 +15,13 @@ const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://prodraincleaning.ca
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
-  title: 'Emergency Plumber Winnipeg 24/7 | Sewer Backup & Drains',
-  description: '24/7 emergency drain cleaning in Winnipeg: sewer backups, flooded basements and blocked main lines. Real person answers, fast dispatch, upfront pricing.',
+  title: 'Emergency Plumber & Drain Cleaning Winnipeg | 24/7',
+  description: '24/7 emergency plumber and drain cleaning in Winnipeg: sewer backups, flooded basements, burst pipes and blocked main lines. Real person answers. Upfront price.',
   alternates: { canonical: `${baseUrl}/emergency-drain-plumbing-winnipeg` },
   openGraph: {
     title:
-      'Emergency Plumber Winnipeg 24/7 | Sewer Backup & Drains',
-    description: '24/7 emergency drain cleaning in Winnipeg: sewer backups, flooded basements and blocked main lines. Real person answers, fast dispatch, upfront pricing.',
+      'Emergency Plumber & Drain Cleaning Winnipeg | 24/7',
+    description: '24/7 emergency plumber and drain cleaning in Winnipeg: sewer backups, flooded basements, burst pipes and blocked main lines. Real person answers. Upfront price.',
     url: `${baseUrl}/emergency-drain-plumbing-winnipeg`,
     siteName: 'Pro Drain Cleaning',
     images: [
@@ -55,11 +55,22 @@ const serviceSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   serviceType: 'Emergency Drain Cleaning & Plumbing',
+  name: '24/7 Emergency Plumber and Drain Cleaning in Winnipeg',
+  url: `${baseUrl}/emergency-drain-plumbing-winnipeg`,
+  hoursAvailable: { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'], opens: '00:00', closes: '23:59' },
   provider: { '@id': 'https://prodraincleaning.ca/#business' },
   areaServed: [
-    { '@type': 'City', name: 'Winnipeg' },
-    { '@type': 'City', name: 'Selkirk' },
-    { '@type': 'Place', name: 'St. Norbert' },
+    { '@type': 'Place', name: 'Winnipeg, MB' },
+    { '@type': 'Place', name: 'Selkirk, MB' },
+    { '@type': 'Place', name: 'St. Norbert, MB' },
+    { '@type': 'Place', name: 'Headingley, MB' },
+    { '@type': 'Place', name: 'Oak Bluff, MB' },
+    { '@type': 'Place', name: 'Lorette, MB' },
+    { '@type': 'Place', name: 'Niverville, MB' },
+    { '@type': 'Place', name: 'Steinbach, MB' },
+    { '@type': 'Place', name: 'Stonewall, MB' },
+    { '@type': 'Place', name: 'East St. Paul, MB' },
+    { '@type': 'Place', name: 'West St. Paul, MB' },
   ],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
@@ -131,6 +142,21 @@ const faqSchema = {
     },
     {
       '@type': 'Question',
+      name: 'Is a clogged drain an emergency?',
+      acceptedAnswer: { '@type': 'Answer', text: 'It is when water is coming up where it should not: a floor drain backing up, a toilet overflowing, water rising in the tub when you flush, or the only toilet in the house blocked. Those usually mean the main line, and every flush makes it worse. A single slow sink is not an emergency, but we still answer at any hour if you want it cleared.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'Do you send an emergency plumber overnight, or just take a message?',
+      acceptedAnswer: { '@type': 'Answer', text: 'A real person answers at any hour and dispatches. Nights, weekends and statutory holidays are handled the same way as a weekday, with a flat price you approve before work starts.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'What does an emergency visit include?',
+      acceptedAnswer: { '@type': 'Answer', text: 'We find where the blockage or failure is, clear it or stop the leak, and check the line on camera when a main sewer line is involved, so you know what caused it. If more work is needed later, we explain it and price it separately; nothing extra is done without your approval.' },
+    },
+    {
+      '@type': 'Question',
       name: 'Do you answer on statutory holidays?',
       acceptedAnswer: {
         '@type': 'Answer',
@@ -142,12 +168,12 @@ const faqSchema = {
 
 const relatedServices = [
   {
-    title: 'Drain Cleaning Winnipeg',
+    title: 'Clogged Drain Cleaning',
     desc: 'Every drain in your home or business cleared 24/7 — kitchen, bath, floor drains and main sewer lines.',
     href: '/drain-cleaning-winnipeg',
   },
   {
-    title: 'Main Sewer Line Unclogging',
+    title: 'Sewer Line Cleaning & Unclogging',
     desc: 'Roots cut, line cleared and cause proven on camera. 24/7 across Winnipeg and 100 km.',
     href: '/main-sewer-line-unclogging-winnipeg',
   },
@@ -183,6 +209,18 @@ const faqItems = [
   {
     q: 'Will you help with my insurance claim documentation?',
     a: 'Yes. For sewer backups and flood response we camera the line, take photos of the damage, and provide dated footage and a written report — exactly what insurers ask for. We can also coordinate with your restoration contractor.',
+  },
+  {
+    q: 'Is a clogged drain an emergency?',
+    a: 'It is when water is coming up where it should not: a floor drain backing up, a toilet overflowing, water rising in the tub when you flush, or the only toilet in the house blocked. Those usually mean the main line, and every flush makes it worse. A single slow sink is not an emergency, but we still answer at any hour if you want it cleared.',
+  },
+  {
+    q: 'Do you send an emergency plumber overnight, or just take a message?',
+    a: 'A real person answers at any hour and dispatches. Nights, weekends and statutory holidays are handled the same way as a weekday, with a flat price you approve before work starts.',
+  },
+  {
+    q: 'What does an emergency visit include?',
+    a: 'We find where the blockage or failure is, clear it or stop the leak, and check the line on camera when a main sewer line is involved, so you know what caused it. If more work is needed later, we explain it and price it separately; nothing extra is done without your approval.',
   },
   {
     q: 'Do you answer on statutory holidays?',
@@ -300,7 +338,7 @@ export default function EmergencyDrainPlumbingWinnipegPage() {
                 className="text-white mb-5"
                 style={{ fontWeight: 800 }}
               >
-                24/7 Emergency Drain Cleaning &amp; Plumbing in Winnipeg — We Answer, We Come,
+                24/7 Emergency Plumber &amp; Drain Cleaning in Winnipeg — We Answer, We Come,
                 We Fix It
               </h1>
               <p
@@ -364,6 +402,78 @@ export default function EmergencyDrainPlumbingWinnipegPage() {
 
         {/* THE SERVICE ACCORDION — 4 items */}
         <EmergencyAccordion />
+
+
+        {/* What counts as an emergency: commercial-intent hub for "emergency plumber winnipeg", "emergency drain cleaning", "24 hour plumber winnipeg" */}
+        <section className="section-padding" style={{ backgroundColor: 'var(--navy-100)' }}>
+          <div className="container-wide max-w-5xl mx-auto">
+            <h2 className="mb-4" style={{ color: 'var(--navy-900)' }}>
+              Emergency Plumber in Winnipeg: What Counts as an Emergency
+            </h2>
+            <p className="text-lg leading-relaxed mb-8" style={{ color: 'var(--muted)' }}>
+              If water is coming up where it should not, rising instead of draining, or you have no working toilet, it is an emergency. Call{' '}
+              <PhoneLink className="font-700 hover:underline" style={{ color: 'var(--orange-600)', fontWeight: 700 }}>+1 (204) 399-4413</PhoneLink>
+              {' '}any time. These are the calls we get most often, what to do before we arrive, and where to read more.
+            </p>
+            <div className="grid sm:grid-cols-2 gap-5">
+              <div className="card-base p-6">
+                <h3 className="font-700 text-lg mb-2" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>Sewer backup or a floor drain backing up</h3>
+                <p className="text-base leading-relaxed mb-3" style={{ color: 'var(--muted)' }}>Sewage or dirty water coming up through a basement floor drain almost always means the main sewer line is blocked. Stop using every fixture in the house, keep people and pets off the wet floor, and call.</p>
+                <Link href="/main-sewer-line-unclogging-winnipeg" style={{ color: 'var(--orange-600)', fontWeight: 600 }} className="hover:underline">Main sewer line cleaning and unclogging &rarr;</Link>
+              </div>
+              <div className="card-base p-6">
+                <h3 className="font-700 text-lg mb-2" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>Toilet overflowing or water rising in the tub</h3>
+                <p className="text-base leading-relaxed mb-3" style={{ color: 'var(--muted)' }}>Turn the supply valve behind the toilet clockwise to stop it filling. If water comes up in the tub or shower when you flush, the blockage is past the toilet, in the main line.</p>
+                <Link href="/blog/toilet-flush-backs-up-into-bathtub-winnipeg" style={{ color: 'var(--orange-600)', fontWeight: 600 }} className="hover:underline">Why the tub fills when you flush &rarr;</Link>
+              </div>
+              <div className="card-base p-6">
+                <h3 className="font-700 text-lg mb-2" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>Flooded basement or sump pump failure</h3>
+                <p className="text-base leading-relaxed mb-3" style={{ color: 'var(--muted)' }}>If the sump pit is full and the pump is silent, running non-stop or cycling, the pump has failed or cannot keep up. Unplug it only if you can do so without standing in water.</p>
+                <Link href="/sump-pump-repair-winnipeg" style={{ color: 'var(--orange-600)', fontWeight: 600 }} className="hover:underline">Emergency sump pump repair &rarr;</Link>
+              </div>
+              <div className="card-base p-6">
+                <h3 className="font-700 text-lg mb-2" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>Burst or frozen pipe</h3>
+                <p className="text-base leading-relaxed mb-3" style={{ color: 'var(--muted)' }}>Shut off the main water valve first, then open a tap to drain the line. Never thaw a pipe with an open flame.</p>
+                <Link href="/blog/frozen-pipes-winnipeg-how-to-thaw-safely" style={{ color: 'var(--orange-600)', fontWeight: 600 }} className="hover:underline">Frozen pipes and drains: how to thaw safely &rarr;</Link>
+              </div>
+              <div className="card-base p-6">
+                <h3 className="font-700 text-lg mb-2" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>Blocked basement floor drain</h3>
+                <p className="text-base leading-relaxed mb-3" style={{ color: 'var(--muted)' }}>Standing water around a floor drain, or water appearing when the washer drains, needs clearing before the next load or flush pushes more water up.</p>
+                <Link href="/basement-floor-drain-cleaning-winnipeg" style={{ color: 'var(--orange-600)', fontWeight: 600 }} className="hover:underline">Basement floor drain cleaning &rarr;</Link>
+              </div>
+              <div className="card-base p-6">
+                <h3 className="font-700 text-lg mb-2" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>Restaurant or commercial kitchen drain down</h3>
+                <p className="text-base leading-relaxed mb-3" style={{ color: 'var(--muted)' }}>A blocked grease line or floor drain in a kitchen can shut service down. We work overnight and around your hours so you open on time.</p>
+                <Link href="/restaurant-commercial-drain-cleaning-winnipeg" style={{ color: 'var(--orange-600)', fontWeight: 600 }} className="hover:underline">Commercial and restaurant drain cleaning &rarr;</Link>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* 24-hour / after-hours section */}
+        <section className="section-padding" style={{ backgroundColor: 'var(--white)' }}>
+          <div className="container-wide max-w-4xl mx-auto">
+            <h2 className="mb-5" style={{ color: 'var(--navy-900)' }}>
+              24 Hour Plumber and Emergency Drain Cleaning, Nights, Weekends and Holidays
+            </h2>
+            <p className="text-lg leading-relaxed mb-4" style={{ color: 'var(--muted)' }}>
+              Most drain emergencies happen outside office hours: late at night after a full day of laundry and dishes, on long weekends when the house is full, and during the first heavy rain or rapid spring melt. Our phone is answered around the clock, every day of the year, and nights and holidays are priced the same way as any other call: a flat price you approve before we start.
+            </p>
+            <h3 className="font-700 text-lg mb-2" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>What happens when you call</h3>
+            <ol className="flex flex-col gap-3 mb-6 list-decimal pl-6 text-base leading-relaxed" style={{ color: 'var(--ink)' }}>
+              <li>A real person answers and asks what is happening, so we know whether it is the main line, a single fixture, a pump or a pipe.</li>
+              <li>We tell you what to do right now to limit the damage while a technician is on the way.</li>
+              <li>We give you an honest arrival estimate for your address, in Winnipeg or anywhere within about 100 km.</li>
+              <li>On site, we find the cause, give you a flat price, and clear it once you approve. Main line jobs are checked on camera.</li>
+            </ol>
+            <p className="text-base leading-relaxed" style={{ color: 'var(--muted)' }}>
+              Need the step-by-step version for a specific problem? Read the{' '}
+              <Link href="/blog/emergency-drain-cleaning-winnipeg-24-7-complete-guide" style={{ color: 'var(--orange-600)', fontWeight: 600 }} className="hover:underline">emergency drain cleaning guide</Link>
+              {' '}or what to do{' '}
+              <Link href="/blog/sewer-backup-what-to-do" style={{ color: 'var(--orange-600)', fontWeight: 600 }} className="hover:underline">when sewage backs up into your basement</Link>.
+            </p>
+          </div>
+        </section>
 
         <ServiceAreaStrip />
 

@@ -123,7 +123,7 @@ const D = {
       "href": "/main-sewer-line-unclogging-winnipeg"
     },
     {
-      "title": "Drain Cleaning Winnipeg",
+      "title": "Clogged Drain Cleaning",
       "desc": "Kitchen sinks, tubs, showers, toilets, floor drains and laundry lines cleared same-day.",
       "href": "/drain-cleaning-winnipeg"
     },

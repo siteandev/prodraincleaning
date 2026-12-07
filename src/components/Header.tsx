@@ -6,9 +6,9 @@ import AppLogo from '@/components/ui/AppLogo';
 
 const navLinks = [
   { label: 'Home', href: '/' },
-  { label: 'Drain Cleaning', href: '/drain-cleaning-winnipeg' },
-  { label: 'Sewer Line', href: '/main-sewer-line-unclogging-winnipeg' },
-  { label: 'Emergency', href: '/emergency-drain-plumbing-winnipeg' },
+  { label: 'Clogged Drains', href: '/drain-cleaning-winnipeg' },
+  { label: 'Sewer Cleaning', href: '/main-sewer-line-unclogging-winnipeg' },
+  { label: 'Emergency Plumber', href: '/emergency-drain-plumbing-winnipeg' },
   { label: 'Blog', href: '/blog' },
   { label: 'Glossary', href: '/glossary' },
   { label: 'Contact', href: '/contact' },
@@ -19,11 +19,11 @@ const mobileMenuSections = [
   {
     label: 'SERVICES',
     items: [
-      { label: 'Drain Cleaning Winnipeg', href: '/drain-cleaning-winnipeg' },
-      { label: 'Main Sewer Line Unclogging', href: '/main-sewer-line-unclogging-winnipeg' },
+      { label: 'Clogged Drain Cleaning', href: '/drain-cleaning-winnipeg' },
+      { label: 'Sewer Line Cleaning', href: '/main-sewer-line-unclogging-winnipeg' },
       { label: 'Restaurant & Commercial Drain Cleaning', href: '/restaurant-commercial-drain-cleaning-winnipeg' },
       { label: 'Plumbing Services', href: '/plumbing-services-winnipeg' },
-      { label: 'Emergency Drain & Plumbing', href: '/emergency-drain-plumbing-winnipeg' },
+      { label: 'Emergency Plumber 24/7', href: '/emergency-drain-plumbing-winnipeg' },
     ],
   },
   {

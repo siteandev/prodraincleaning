@@ -17,7 +17,7 @@ const PAGE_URL = `${baseUrl}/areas/drain-cleaning-east-west-st-paul`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
-  title: 'Drain Cleaning East & West St. Paul | Pro Drain Cleaning',
+  title: 'Plumber & Drain Cleaning East & West St. Paul | 24/7',
   description: 'Expert drain cleaning & sewer service in East & West St. Paul, MB (R5A). Clogged drains, sewer backups, tree root removal, hydro jetting & camera inspections.',
   keywords: [
     'drain cleaning East St. Paul',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: 'Drain Cleaning East & West St. Paul | Pro Drain Cleaning',
+    title: 'Plumber & Drain Cleaning East & West St. Paul | 24/7',
     description: 'Expert drain cleaning & sewer service in East & West St. Paul, MB (R5A). Clogged drains, sewer backups, tree root removal, hydro jetting & camera inspections.',
     url: PAGE_URL,
     type: 'website',
@@ -153,6 +153,20 @@ export default function EastWestStPaulLocationPage() {
           </div>
         </section>
 
+        {/* Answers "plumber east & west st. paul" searches */}
+        <section id="plumber-east-west-st-paul" className="section-padding" style={{ backgroundColor: 'var(--white)' }}>
+          <div className="container-wide max-w-3xl">
+            <h2 className="mb-5">Need a Plumber in East &amp; West St. Paul?</h2>
+            <div className="prose-body">
+              <p className="mb-4">
+                Yes, we come to East &amp; West St. Paul for plumbing as well as drains: leaks, toilets, faucets, sump pumps, backwater valves and frozen pipes, plus 24/7 emergency calls. Call +1 (204) 399-4413, tell us what is going on, and we confirm the price upfront before any work starts.
+              </p>
+              <p>
+                See our <Link href="/plumbing-services-winnipeg" className="underline" style={{ color: 'var(--brand-700)' }}>plumbing services</Link>, <Link href="/sump-pump-repair-winnipeg" className="underline" style={{ color: 'var(--brand-700)' }}>sump pump repair</Link> and <Link href="/emergency-drain-plumbing-winnipeg" className="underline" style={{ color: 'var(--brand-700)' }}>24/7 emergency plumber</Link> pages for the full list.
+              </p>
+            </div>
+          </div>
+        </section>
         <section className="section-padding" style={{ backgroundColor: 'var(--navy-100)' }}>
           <div className="container-wide">
             <h2 className="mb-8 text-center">Services in East &amp; West St. Paul</h2>

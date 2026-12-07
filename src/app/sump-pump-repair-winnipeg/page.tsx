@@ -136,9 +136,9 @@ const faqSchema = {
 
 const relatedServices = [
   { title: "Plumbing Services Winnipeg", desc: "Leak detection, pipe and water line repair, faucets, toilets, backwater valves and frozen pipes.", href: "/plumbing-services-winnipeg" },
-  { title: "24/7 Emergency Service", desc: "Flooding basement, sewer backup or burst pipe — we answer and dispatch around the clock.", href: "/emergency-drain-plumbing-winnipeg" },
-  { title: "Drain Cleaning Winnipeg", desc: "Floor drains, kitchen, bathroom and laundry drains cleared 24/7.", href: "/drain-cleaning-winnipeg" },
-  { title: "Main Sewer Line Unclogging", desc: "Roots cut, line cleared and the cause proven on camera.", href: "/main-sewer-line-unclogging-winnipeg" },
+  { title: "Emergency Plumber & Drain Cleaning 24/7", desc: "Flooding basement, sewer backup or burst pipe — we answer and dispatch around the clock.", href: "/emergency-drain-plumbing-winnipeg" },
+  { title: "Clogged Drain Cleaning", desc: "Floor drains, kitchen, bathroom and laundry drains cleared 24/7.", href: "/drain-cleaning-winnipeg" },
+  { title: "Sewer Line Cleaning & Unclogging", desc: "Roots cut, line cleared and the cause proven on camera.", href: "/main-sewer-line-unclogging-winnipeg" },
 ];
 
 const faqItems = [

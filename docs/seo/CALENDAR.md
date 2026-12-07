@@ -40,3 +40,19 @@ Deliberately not touched: homepage, all service pages, area pages, the emergency
 - If the 11 not-indexed URLs are thin or duplicate posts, tighten or merge them before writing anything new.
 - If head terms move into the top 20 after links and citations land, shift effort to the core service pages.
 - If calls or WhatsApp taps are not rising as impressions grow, run Prompt 9 on the pages that get traffic.
+
+## Done on 7 Dec 2026 (GSC last 28 days vs previous: clicks 18 → 44, avg position 46.2 → 38.8)
+
+| Change | Why |
+| --- | --- |
+| `/blog/frozen-drain-winnipeg-how-to-thaw` merged into `/blog/frozen-pipes-winnipeg-how-to-thaw-safely` (301, content and 4 FAQs moved, title now pipes and drains) | Cannibalization: the pipes post ranked ~20 for "thaw frozen drain pipes"; after the drain post launched Google swapped to it at ~50 and the pipes post fell from 675 to 6 impressions in peak season |
+| Sump pump page: installation/replacement section, pedestal vs submersible, visit steps, 2 FAQs, areaServed all towns, title includes installation | Sump pump impressions up ~5x (1,805 in 28 days); installation and replacement queries at 25-29 |
+| Sump pump maintenance post: meta, quick answer, service link to the sump page | "sump pump maintenance winnipeg" at 23-28 |
+| Emergency page: title "Emergency Plumber & Drain Cleaning Winnipeg", H1 adds emergency plumber, two new sections (what counts as an emergency, 24 hour/after-hours), 3 FAQs, areaServed, hours in schema | For "emergency drain cleaning" the guide post ranked 21 and the service page 74; for "emergency plumber winnipeg" the service page sat at 36 |
+| Emergency guide post now links to the service page in its first answer | Hand the guide's strength to the money page |
+| Sitewide anchors: header/footer/related cards no longer send "Drain Cleaning Winnipeg" to `/drain-cleaning-winnipeg` (now "Clogged Drain Cleaning"); footer links "Drain Cleaning Winnipeg" to `/`; emergency links say "Emergency Plumber"; sewer links say "Sewer Line Cleaning"; blog service list adds basement floor drain and sump pump | The head term was split between `/` (44) and `/drain-cleaning-winnipeg` (62) while blog posts outranked both |
+| `/drain-cleaning-winnipeg` title now clogged/unclog intent; sewer page H1 leads with "Sewer Line Cleaning"; commercial title adds grease line cleaning | One owner per intent |
+| All 9 area page titles now "Plumber & Drain Cleaning <Town>"; "Need a Plumber in <Town>?" section added to the 7 that lacked it; removed an unverifiable "hundreds of lines" claim on Selkirk | "plumber selkirk/stonewall/headingley" at 17-23 with no "plumber" in the titles |
+| Gurgling and toilet-to-tub posts: new titles and meta | Position 6-8 with CTR under 1% |
+
+Still limited by authority, not on-page: verified Google Business Profile, citations and reviews are the next lever. Re-pull GSC on 21 Dec.

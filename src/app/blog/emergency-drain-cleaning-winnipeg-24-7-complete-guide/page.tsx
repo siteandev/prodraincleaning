@@ -370,10 +370,10 @@ export default function EmergencyDrainPillarPost() {
                 <div id="emergency-drain-cleaning-winnipeg" className="scroll-mt-24 mt-12">
                   <h2 className="mb-4">Do You Offer Emergency Drain Cleaning in Winnipeg, Day and Night?</h2>
                   <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
-                    Yes. Pro Drain Cleaning answers 24/7, including nights, weekends and holidays, and dispatches to Winnipeg and every community within about 100 km; call +1 (204) 399-4413 and a real person picks up. The price is confirmed upfront, before any work starts.
+                    Yes. Pro Drain Cleaning answers 24/7, including nights, weekends and holidays, and dispatches to Winnipeg and every community within about 100 km; call +1 (204) 399-4413 and a real person picks up. The price is confirmed upfront, before any work starts. Everything the{' '}<Link href="/emergency-drain-plumbing-winnipeg" className="underline font-600" style={{ color: 'var(--brand-700)', fontWeight: 600 }}>24/7 emergency plumber and drain cleaning service in Winnipeg</Link>{' '}covers is on its own page.
                   </p>
                   <p className="mb-4 leading-relaxed" style={{ color: 'var(--ink)' }}>
-                    For non-emergency work, see{' '}<Link href="/drain-cleaning-winnipeg" className="underline" style={{ color: 'var(--brand-700)' }}>drain cleaning in Winnipeg</Link> and, if the problem is in the basement,{' '}<Link href="/basement-floor-drain-cleaning-winnipeg" className="underline" style={{ color: 'var(--brand-700)' }}>basement floor drain cleaning in Winnipeg</Link>.
+                    For non-emergency work, see{' '}<Link href="/" className="underline" style={{ color: 'var(--brand-700)' }}>drain cleaning in Winnipeg</Link>,{' '}<Link href="/drain-cleaning-winnipeg" className="underline" style={{ color: 'var(--brand-700)' }}>clogged drain cleaning</Link> and, if the problem is in the basement,{' '}<Link href="/basement-floor-drain-cleaning-winnipeg" className="underline" style={{ color: 'var(--brand-700)' }}>basement floor drain cleaning in Winnipeg</Link>.
                   </p>
                 </div>
 

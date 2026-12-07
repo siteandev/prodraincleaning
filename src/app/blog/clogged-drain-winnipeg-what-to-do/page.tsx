@@ -648,7 +648,7 @@ export default function CloggedDrainWhatToDoPost() {
                   </h2>
                   <ul className="flex flex-col gap-3">
                     {[
-                    { href: '/drain-cleaning-winnipeg', label: 'Drain Cleaning Winnipeg', note: 'our full drain cleaning service page' },
+                    { href: '/drain-cleaning-winnipeg', label: 'Clogged Drain Cleaning', note: 'our full drain cleaning service page' },
                     { href: '/blog/chemical-drain-cleaners-damage-pipes', label: 'Do Chemical Drain Cleaners Damage Your Pipes?', note: null },
                     { href: '/blog/signs-main-sewer-line-clogged', label: '9 Signs Your Main Sewer Line Is Clogged', note: null },
                     { href: '/blog/hydro-jetting-vs-snaking', label: 'Hydro Jetting vs Drain Snaking: Which Does Your Pipe Actually Need?', note: null },

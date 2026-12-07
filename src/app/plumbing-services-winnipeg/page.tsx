@@ -160,12 +160,12 @@ const faqSchema = {
 
 const relatedServices = [
   {
-    title: 'Drain Cleaning Winnipeg',
+    title: 'Clogged Drain Cleaning',
     desc: 'Every drain in your home or business cleared 24/7 — kitchen, bath, floor drains and main sewer lines.',
     href: '/drain-cleaning-winnipeg',
   },
   {
-    title: 'Main Sewer Line Unclogging',
+    title: 'Sewer Line Cleaning & Unclogging',
     desc: 'Roots cut, line cleared and cause proven on camera. 24/7 across Winnipeg and 100 km.',
     href: '/main-sewer-line-unclogging-winnipeg',
   },
@@ -175,7 +175,7 @@ const relatedServices = [
     href: '/restaurant-commercial-drain-cleaning-winnipeg',
   },
   {
-    title: '24/7 Emergency Service',
+    title: 'Emergency Plumber & Drain Cleaning 24/7',
     desc: 'Burst pipe, sewer backup or flooding — we answer, dispatch immediately and fix it on the first visit.',
     href: '/emergency-drain-plumbing-winnipeg',
   },

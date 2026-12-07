@@ -15,11 +15,11 @@ const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://prodraincleaning.ca
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
-  title: 'Clogged Drain Cleaning Services in Winnipeg | Same-Day',
+  title: 'Clogged Drain Cleaning Winnipeg | Unclog Drains 24/7',
   description: 'Clogged kitchen, bathroom, toilet, laundry or basement floor drain in Winnipeg? Cleared same-day, 24/7, flat price approved before we start. +1 (204) 399-4413.',
   alternates: { canonical: `${baseUrl}/drain-cleaning-winnipeg` },
   openGraph: {
-    title: 'Clogged Drain Cleaning Services in Winnipeg | Same-Day',
+    title: 'Clogged Drain Cleaning Winnipeg | Unclog Drains 24/7',
     description: 'Clogged kitchen, bathroom, toilet, laundry or basement floor drain in Winnipeg? Cleared same-day, 24/7, flat price approved before we start. +1 (204) 399-4413.',
     url: `${baseUrl}/drain-cleaning-winnipeg`,
     siteName: 'Pro Drain Cleaning',
@@ -35,7 +35,7 @@ const breadcrumbSchema = {
   '@type': 'BreadcrumbList',
   itemListElement: [
   { '@type': 'ListItem', position: 1, name: 'Home', item: baseUrl },
-  { '@type': 'ListItem', position: 2, name: 'Drain Cleaning Winnipeg', item: `${baseUrl}/drain-cleaning-winnipeg` }]
+  { '@type': 'ListItem', position: 2, name: 'Clogged Drain Cleaning Winnipeg', item: `${baseUrl}/drain-cleaning-winnipeg` }]
 
 };
 
@@ -378,10 +378,10 @@ export default function DrainCleaningWinnipegPage() {
             <h2 className="mb-8" style={{ color: 'var(--navy-900)' }}>Related Services</h2>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-8">
               {[
-              { title: 'Main Sewer Line Unclogging', desc: 'Multiple fixtures backing up? Roots, grease and scale cleared with full-size machines and camera verification.', href: '/main-sewer-line-unclogging-winnipeg' },
+              { title: 'Sewer Line Cleaning & Unclogging', desc: 'Multiple fixtures backing up? Roots, grease and scale cleared with full-size machines and camera verification.', href: '/main-sewer-line-unclogging-winnipeg' },
               { title: 'Restaurant & Commercial Drains', desc: 'Grease lines, floor drains and kitchen drains cleaned overnight so you open on time.', href: '/restaurant-commercial-drain-cleaning-winnipeg' },
               { title: 'Plumbing Services Winnipeg', desc: 'Faucets, toilets, leak detection, sump pumps, backwater valves and frozen pipe thawing.', href: '/plumbing-services-winnipeg' },
-              { title: '24/7 Emergency Service', desc: 'Sewage backup, flooding, or a drain that can\'t wait — we answer, dispatch immediately and fix it.', href: '/emergency-drain-plumbing-winnipeg' }].
+              { title: 'Emergency Plumber & Drain Cleaning 24/7', desc: 'Sewage backup, flooding, or a drain that can\'t wait — we answer, dispatch immediately and fix it.', href: '/emergency-drain-plumbing-winnipeg' }].
               map((card, i) =>
               <Link key={i} href={card.href} className="card-base p-6 block hover:shadow-lg transition-shadow">
                   <h3 className="font-700 text-base mb-2" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>{card.title}</h3>

@@ -4,11 +4,12 @@ import Link from 'next/link';
 import AppLogo from '@/components/ui/AppLogo';
 
 const serviceLinks = [
-  { label: 'Drain Cleaning Winnipeg', href: '/drain-cleaning-winnipeg' },
-  { label: 'Main Sewer Line Unclogging', href: '/main-sewer-line-unclogging-winnipeg' },
+  { label: 'Drain Cleaning Winnipeg', href: '/' },
+  { label: 'Clogged Drain Cleaning', href: '/drain-cleaning-winnipeg' },
+  { label: 'Sewer Line Cleaning', href: '/main-sewer-line-unclogging-winnipeg' },
   { label: 'Commercial Drain Cleaning', href: '/restaurant-commercial-drain-cleaning-winnipeg' },
   { label: 'Plumbing Services', href: '/plumbing-services-winnipeg' },
-  { label: 'Emergency Drain & Plumbing', href: '/emergency-drain-plumbing-winnipeg' },
+  { label: 'Emergency Plumber 24/7', href: '/emergency-drain-plumbing-winnipeg' },
   { label: 'Hydro Jetting', href: '/hydro-jetting-winnipeg' },
   { label: 'Basement Floor Drain Cleaning', href: '/basement-floor-drain-cleaning-winnipeg' },
   { label: 'Sewer Camera Inspection', href: '/sewer-camera-inspection-winnipeg' },

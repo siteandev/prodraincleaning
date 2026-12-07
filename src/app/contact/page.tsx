@@ -232,7 +232,7 @@ export default function ContactPage() {
             <p className="text-sm font-600 mb-4" style={{ color: 'var(--muted)', fontWeight: 600 }}>Our services:</p>
             <div className="flex flex-wrap gap-3">
               {[
-              { label: 'Drain Cleaning Winnipeg', href: '/drain-cleaning-winnipeg' },
+              { label: 'Clogged Drain Cleaning', href: '/drain-cleaning-winnipeg' },
               { label: 'Main Sewer Line Unclogging', href: '/main-sewer-line-unclogging-winnipeg' },
               { label: 'Emergency Drain & Plumbing', href: '/emergency-drain-plumbing-winnipeg' },
               { label: 'Book Online', href: '/book-online' }].

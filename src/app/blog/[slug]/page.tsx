@@ -1650,11 +1650,13 @@ function pageTitle(post: BlogPost): string {
 
 const SERVICE_LINKS = [
   { href: '/', label: 'Drain cleaning in Winnipeg' },
-  { href: '/drain-cleaning-winnipeg', label: 'Clogged sink, toilet & floor drain cleaning' },
-  { href: '/main-sewer-line-unclogging-winnipeg', label: 'Main sewer line unclogging' },
-  { href: '/emergency-drain-plumbing-winnipeg', label: '24/7 emergency drain & plumbing service' },
-  { href: '/restaurant-commercial-drain-cleaning-winnipeg', label: 'Restaurant & commercial drain cleaning' },
-  { href: '/plumbing-services-winnipeg', label: 'Plumbing services in Winnipeg' },
+  { href: '/drain-cleaning-winnipeg', label: 'Clogged drain cleaning: sinks, toilets and tubs' },
+  { href: '/basement-floor-drain-cleaning-winnipeg', label: 'Basement floor drain cleaning' },
+  { href: '/main-sewer-line-unclogging-winnipeg', label: 'Sewer line cleaning and main line unclogging' },
+  { href: '/emergency-drain-plumbing-winnipeg', label: '24/7 emergency plumber and drain cleaning' },
+  { href: '/sump-pump-repair-winnipeg', label: 'Sump pump repair and installation' },
+  { href: '/restaurant-commercial-drain-cleaning-winnipeg', label: 'Commercial and restaurant drain cleaning' },
+  { href: '/plumbing-services-winnipeg', label: 'Plumber in Winnipeg: leaks, pipes and repairs' },
   { href: '/areas', label: 'Every Winnipeg-area community we serve' },
 ];
 
