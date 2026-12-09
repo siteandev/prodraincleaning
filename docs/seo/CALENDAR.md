@@ -56,3 +56,14 @@ Deliberately not touched: homepage, all service pages, area pages, the emergency
 | Gurgling and toilet-to-tub posts: new titles and meta | Position 6-8 with CTR under 1% |
 
 Still limited by authority, not on-page: verified Google Business Profile, citations and reviews are the next lever. Re-pull GSC on 21 Dec.
+
+## Done on 10 Dec 2026
+
+| Change | Why |
+| --- | --- |
+| Netlify-to-Cloudflare check: Cloudflare settings clean (bot fight mode off, no blocking rules), all sitemap URLs 200 with matching canonicals. Same 19-day windows: Netlify (10-28 Sep) 18 clicks / 3.78k impressions / position 45.4 vs Cloudflare (19 Nov-7 Dec) 33 / 12.3k / 40.6. The October dip (position 52-58, 13-25 Oct) followed the 2 Oct trailing-slash switch that changed every URL, not the host | Owner thought the move to Cloudflare caused a ranking drop |
+| 301s for the 2 URLs Search Console lists as 404 and the 4 never-built `/compare/*` URLs from the Netlify-era sitemap; removed `netlify.toml` | Clean up 404s; Cloudflare Pages is the only host |
+| Removed invented dollar figures from sewer-camera-inspection-before-buying-house and restaurant-grease-trap-line-cleaning; sewer camera post now links to `/sewer-camera-inspection-winnipeg` | Site rule: no invented prices; hand the post's strength to the new service page |
+| Meta description + quick answer on laundry-drain-overflowing, chemical-drain-cleaners-damage-pipes, how-often-clean-drains | Positions 6-8 with CTR near zero |
+
+Pages changed 4-8 Dec were deliberately left alone: too soon to judge. Re-pull GSC on 21 Dec as planned.
