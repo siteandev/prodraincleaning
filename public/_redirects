@@ -43,3 +43,13 @@
 
 # 2026-12-07: frozen-drain post merged into the frozen pipes post (GSC: the new URL took over drain queries at position ~50; the old one ranked ~20)
 /blog/frozen-drain-winnipeg-how-to-thaw /blog/frozen-pipes-winnipeg-how-to-thaw-safely 301
+
+# 2026-12-10: URLs Search Console still reports as Not found (404) - old links removed in Nov, send their value to the live equivalents
+/blog/sewer-backup-basement-what-to-do /blog/sewer-backup-what-to-do 301
+/blog/why-grease-traps-overflow /blog/restaurant-grease-trap-line-cleaning 301
+
+# Comparison pages listed in the Netlify-era sitemap that were never built - point them at the compare hub
+/compare/camera-inspection-vs-guessing /compare 301
+/compare/hydro-jetting-vs-rented-drain-machine /compare 301
+/compare/pro-drain-cleaning-vs-diy /compare 301
+/compare/specialist-vs-general-plumber /compare 301
