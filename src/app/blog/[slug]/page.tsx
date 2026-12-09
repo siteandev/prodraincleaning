@@ -564,13 +564,17 @@ If you have had a sewer backup, or if you are in an older Winnipeg neighbourhood
   'sewer-camera-inspection-before-buying-house': {
     title: 'Should You Get a Sewer Camera Inspection Before Buying a Winnipeg Home?',
     metaTitle: 'Sewer Camera Inspection Before Buying a Winnipeg Home',
+    metaDescription:
+      'Buying an older Winnipeg home? A standard home inspection does not look inside the sewer line. What a camera inspection finds and how buyers use it.',
     category: 'Sewer Lines',
     readTime: 6,
     date: '2026-03-20',
-    updatedDate: '2026-08-17',
+    updatedDate: '2026-12-10',
     excerpt: 'A standard home inspection does not look inside your sewer line. Here is why a camera inspection matters on older Winnipeg homes.',
-    serviceLink: '/main-sewer-line-unclogging-winnipeg#sewer-camera-inspections',
-    serviceLinkText: 'sewer camera inspections in Winnipeg',
+    quickAnswer:
+      'Yes, on most older Winnipeg homes. A standard home inspection does not look inside the sewer lateral that runs from the house to the City main. A camera inspection during the conditions period shows roots, sags, offset joints, cracks or a collapse, and gives you recorded footage to take back to the seller before you remove conditions.',
+    serviceLink: '/sewer-camera-inspection-winnipeg',
+    serviceLinkText: 'sewer camera inspection in Winnipeg',
     relatedSlugs: ['tree-roots-sewer-line-winnipeg', 'drain-cleaning-winnipeg-cost-guide', 'hydro-jetting-vs-snaking'],
     faqs: [
       { q: 'How long does a sewer camera inspection take?', a: 'Typically under an hour for a standard residential line. We run the camera from the cleanout to the City connection, walk you through what we see on screen, and send you the recorded footage.' },
@@ -604,17 +608,19 @@ Six distinct conditions are commonly found during camera inspections of older Wi
 
 The negotiating window is the period between accepted offer and removal of conditions. A sewer camera inspection during this period does two things: it tells you what you're buying, and it gives you documented evidence to support a price adjustment if there's a problem.
 
-The dollar figures involved vary with the severity of the finding:
+What a finding means for the deal depends on how serious it is:
 
-**Root infiltration only (no structural damage)** — The pipe can be cleared with hydro jetting and put on a maintenance schedule, or lined to eliminate root entry points. A camera that shows root intrusion with no structural damage typically supports a request for a **$300–$500 cleaning credit** so the buyer can address it post-closing. The seller may counter with a cleaning before closing.
+**Root infiltration only (no structural damage)** — The pipe can usually be cleared with hydro jetting and put on a maintenance schedule, or lined to close the root entry points. Buyers commonly ask for a cleaning before closing or a credit to have it done after.
 
-**Pipe belly** — Excavation and re-bedding the settled section typically costs **$2,500–$6,000** depending on depth and access. A belly in the middle of a landscaped yard or under a concrete driveway pushes toward the higher end. This is real money, and it's an entirely normal negotiating point backed by camera footage.
+**Pipe belly** — Fixing a sag means re-supporting the settled section, which usually means excavation. A belly under a landscaped yard or a concrete driveway is a bigger job than one in open ground. It is a normal negotiating point once it is on camera.
 
-**Offset joints with minor structural damage** — CIPP lining can address this without excavation if the pipe is otherwise intact, at approximately **$3,000–$8,000** for a typical residential lateral. If excavation is necessary, add $2,000–$4,000. Negotiate accordingly.
+**Offset joints with minor structural damage** — If the pipe is otherwise sound, lining can sometimes address this without digging. If excavation is needed, the scope grows.
 
-**Advanced root damage with pipe cracking** — Partial or full lateral replacement is likely. Costs run **$5,000–$15,000** for a standard residential lateral replacement in Winnipeg, depending on depth, soil conditions, access, and whether trenchless methods are applicable.
+**Advanced root damage with pipe cracking** — Partial or full lateral replacement becomes likely. Depth, soil conditions, access and whether trenchless methods apply all change the scope.
 
-**Collapse or near-collapse** — Full lateral replacement, often with complications if the collapse is deep or near the city main connection. Budget **$10,000–$35,000** for replacement in complex scenarios, particularly for deeper lots in River Heights or Wolseley where laterals can be 8–12 feet deep.
+**Collapse or near-collapse** — Full lateral replacement, often with extra complications if the collapse is deep or near the City main connection, which is common on deeper lots in older neighbourhoods.
+
+Repair costs for any of these vary too much with depth, access and method to quote from a blog post. Get a written quote for the specific finding before you remove conditions.
 
 Armed with camera footage and a quote from a licensed plumber, you can ask the seller to repair the issue before closing, provide a credit, or reduce the purchase price accordingly. Sellers who are unaware of the condition often cooperate when shown documentation. Those who are aware often discount the price to reflect the known issue.
 
@@ -630,7 +636,7 @@ The process is straightforward and typically takes 45–90 minutes including set
 
 4. **Footage and report** — You receive the recorded footage and, if requested, a written summary of findings with distance measurements. This is the documentation you take to your realtor for negotiation.
 
-5. **Discussion of findings** — We explain what each finding means, the range of remediation options, and realistic cost ranges so you understand the scope before you make any decisions.
+5. **Discussion of findings** — We explain what each finding means and the remediation options, so you understand the scope before you make any decisions. Any price for work is confirmed upfront, before anything starts.
 
 ## New Builds Are Not Exempt
 
@@ -679,8 +685,10 @@ Call +1 (204) 399-4413 or book online. We'll confirm your appointment time and w
     category: 'Commercial',
     readTime: 8,
     date: '2026-04-05',
-    updatedDate: '2026-08-17',
+    updatedDate: '2026-12-10',
     excerpt: 'Your grease trap gets pumped on schedule, so grease is handled — except pumping empties the trap and does nothing for the line downstream.',
+    metaDescription:
+      'Grease trap pumping does not clean the line after the trap. How often Winnipeg restaurant grease lines need jetting, and the signs yours is overdue.',
     serviceLink: '/restaurant-commercial-drain-cleaning-winnipeg',
     serviceLinkText: 'restaurant and commercial drain cleaning in Winnipeg',
     relatedSlugs: ['hydro-jetting-vs-snaking', 'how-often-clean-drains', 'drain-cleaning-winnipeg-cost-guide'],
@@ -754,9 +762,9 @@ Documented drain-line maintenance — a service record showing regular professio
 
 The direct expense of an emergency drain call is the smallest line item. The real cost breakdown:
 
-**Emergency service premium** — after-hours commercial drain calls run $250–$450 or more depending on scope. Compare that to scheduled preventive jetting at $175–$350.
+**Emergency service premium** — an after-hours emergency call costs more than the same work booked in advance as scheduled preventive jetting. Pricing for either is confirmed upfront, before work starts.
 
-**Lost revenue during downtime** — a two-hour kitchen shutdown during dinner service at a mid-volume restaurant is $800–$2,500 in missed covers, depending on your average ticket and table turns.
+**Lost revenue during downtime** — a kitchen shutdown during dinner service means missed covers; your own average ticket and table turns tell you what an hour of downtime costs you.
 
 **Food waste** — if a backup contaminates prep surfaces or forces a discard of in-progress product, add the food cost.
 
@@ -998,8 +1006,12 @@ If any of the signs above apply, or if your pump is approaching the end of its s
     category: 'Drain Cleaning',
     readTime: 6,
     date: '2026-05-05',
-    updatedDate: '2026-08-17',
+    updatedDate: '2026-12-10',
     excerpt: 'What caustic drain cleaners actually do inside your pipes, why they rarely clear a real blockage, and what to use instead.',
+    metaDescription:
+      'Caustic and acid drain cleaners create heat that softens PVC, degrades seals and speeds corrosion, and rarely clear grease or roots. What to use instead.',
+    quickAnswer:
+      'Yes, they can. Most chemical drain cleaners clear clogs with a heat-producing reaction that can soften PVC, degrade rubber seals and speed up corrosion in older metal pipe. They also rarely clear the blockages that matter most, hardened grease and tree roots. A plunger, a drain snake or professional cleaning is safer. If you have already poured one in, tell your plumber before they open the drain.',
     serviceLink: '/',
     serviceLinkText: 'professional drain cleaning in Winnipeg',
     relatedSlugs: ['kitchen-sink-keeps-clogging', 'drain-cleaning-mistakes-homeowners-make', 'hydro-jetting-vs-snaking', 'basement-drain-gurgling-when-toilet-flushes'],
@@ -1112,8 +1124,13 @@ If the DIY steps above have not cleared it, or if the tub blocks repeatedly, cal
     category: 'Drain Cleaning',
     readTime: 6,
     date: '2026-06-05',
-    updatedDate: '2026-08-17',
+    updatedDate: '2026-12-10',
     excerpt: 'A washing machine pumps out a large volume of water very fast — far faster than a sink or a shower. Here are the four real causes.',
+    metaTitle: 'Laundry Drain Overflowing Every Wash? 4 Causes and Fixes',
+    metaDescription:
+      'Washer standpipe overflowing on every load? The four real causes: lint and scale, standpipe height, a restricted main line or a blocked vent, and the fix.',
+    quickAnswer:
+      'A laundry standpipe that overflows on every wash usually has one of four causes: lint and detergent scale narrowing the line, a standpipe or trap that is the wrong height, a restricted main line (the floor drain backs up too), or a blocked vent (gurgling). Cabling only bores through the lint coating, so a line that keeps overflowing usually needs jetting.',
     serviceLink: '/',
     serviceLinkText: 'professional drain cleaning in Winnipeg',
     relatedSlugs: ['how-often-clean-drains', 'signs-main-sewer-line-clogged'],
@@ -1157,8 +1174,12 @@ If the standpipe overflows every wash, call us. We serve Winnipeg, Selkirk, Stei
     category: 'Drain Cleaning',
     readTime: 7,
     date: '2026-06-12',
-    updatedDate: '2026-08-17',
+    updatedDate: '2026-12-10',
     excerpt: 'Realistic professional drain cleaning intervals for Winnipeg homes, rentals and restaurants — and the factors that change them.',
+    metaDescription:
+      'How often to have drains professionally cleaned: every 3-5 years for newer homes, yearly for older Winnipeg homes with trees, more often for restaurants.',
+    quickAnswer:
+      'It depends on the property. A newer home with no history and few trees: every 3 to 5 years, or when symptoms appear. An older Winnipeg home with clay or cast-iron pipe and mature trees, a rental, or a home with a finished basement: once a year. Restaurants: monthly to quarterly. A previous backup is the strongest sign you need a shorter interval.',
     serviceLink: '/',
     serviceLinkText: 'professional drain cleaning in Winnipeg',
     relatedSlugs: ['restaurant-grease-trap-line-cleaning', 'tree-roots-sewer-line-winnipeg', 'signs-main-sewer-line-clogged'],
