@@ -83,3 +83,14 @@ Keyword Planner: not used. The Pro Drain Ads account is no longer reachable from
 | sitemap lastmod 2026-12-14 on the 14 changed URLs | Freshness |
 
 Left alone on purpose: hydro-jetting page/post (owner does not offer jetting; no new push), emergency, sump pump, commercial, clogged-drain and area titles (changed 7 Dec). Biggest remaining lever is still authority: verified Google Business Profile, citations, reviews. Re-pull GSC on 21-22 Dec.
+
+### 14 Dec 2026 (later): real Google reviews on site
+
+| Change | Why |
+| --- | --- |
+| New `src/lib/googleReviews.ts` + `GoogleReviews` component: 12 real 5-star reviews copied word for word from the Business Profile (/g/11xlz_bkh1), first name + last initial, true rating shown (4.2 from 33), "Read all reviews on Google" link. On home (6) and drain, emergency, sewer, sump pump pages (3 each, matched to the service) | Trust/E-E-A-T and conversion; reviews are the client's real proof |
+| Trust strip: "4+ stars" with 5 star icons replaced by "4.2 on Google · 33 reviews", linked to the profile | 5 stars overstated a 4.2 rating |
+| Schema: Google Maps cid URL added to `sameAs`, now the `hasMap` | Stronger entity link between site and profile |
+| No Review/AggregateRating schema added | Google ignores self-serving review markup on LocalBusiness; site rule |
+
+Profile issues found (owner must fix, they block local ranking more than anything on-site): verification shows "not successful"; profile phone is +1 204-214-0755 and website is winnipegprodraincleaning.services, while the site uses +1 (204) 399-4413 and prodraincleaning.ca. Six 1-star reviews (May-Aug 2026) have no owner reply. When the count or rating changes, update GOOGLE_RATING / GOOGLE_REVIEW_COUNT in `src/lib/googleReviews.ts`.

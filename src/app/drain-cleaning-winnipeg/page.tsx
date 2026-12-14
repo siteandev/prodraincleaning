@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import AnnouncementBar from '@/components/AnnouncementBar';
 import Header from '@/components/Header';
+import GoogleReviews from '@/components/GoogleReviews';
 import TrustStrip from '@/components/TrustStrip';
 import ServiceAreaStrip from '@/components/ServiceAreaStrip';
 import FinalCTABand from '@/components/FinalCTABand';
@@ -426,6 +427,7 @@ export default function DrainCleaningWinnipegPage() {
           </div>
         </section>
 
+        <GoogleReviews set="drain" heading="Clogged Drain Reviews From Winnipeg Customers" />
         <FinalCTABand />
       </main>
 

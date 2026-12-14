@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import AnnouncementBar from '@/components/AnnouncementBar';
 import Header from '@/components/Header';
+import GoogleReviews from '@/components/GoogleReviews';
 import TrustStrip from '@/components/TrustStrip';
 import ServiceAreaStrip from '@/components/ServiceAreaStrip';
 import FinalCTABand from '@/components/FinalCTABand';
@@ -401,6 +402,7 @@ export default function SewerLineUncloggingPage() {
           </div>
         </section>
 
+        <GoogleReviews set="sewer" heading="Sewer Line Cleaning Reviews From Winnipeg Customers" />
         <FinalCTABand />
       </main>
 

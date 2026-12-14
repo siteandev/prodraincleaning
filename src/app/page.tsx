@@ -5,6 +5,7 @@ import dynamic from 'next/dynamic';
 import AppImage from '@/components/ui/AppImage';
 import AnnouncementBar from '@/components/AnnouncementBar';
 import Header from '@/components/Header';
+import GoogleReviews from '@/components/GoogleReviews';
 import TrustStrip from '@/components/TrustStrip';
 import ContactForm from '@/components/ContactForm';
 import { CouponPopup, ScrollAnimator, MobileActionBar } from '@/components/ClientOnlyComponents';
@@ -505,6 +506,8 @@ export default function HomePage() {
             </div>
           </div>
         </section>
+
+        <GoogleReviews set="home" heading="Drain Cleaning Reviews From Winnipeg Customers" />
 
         {/* ===== PROCESS SECTION ===== */}
         <section

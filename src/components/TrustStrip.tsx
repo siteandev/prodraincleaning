@@ -1,4 +1,5 @@
 import React from 'react';
+import { GOOGLE_MAPS_URL, GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/googleReviews';
 
 const trustItems = [
   'Answered 24/7 by a real person',
@@ -38,10 +39,8 @@ export default function TrustStrip() {
         <ul className="flex flex-nowrap overflow-x-auto gap-x-6 gap-y-2 items-center scrollbar-hide">
           {/* Google Reviews badge */}
           <li className="flex items-center gap-2 flex-shrink-0 text-sm font-600" style={{ fontWeight: 600, color: 'var(--navy-900)', fontSize: '0.8125rem' }}>
-            <span className="flex items-center gap-1" role="img" aria-label="Google Reviews rating">
-              <StarIcon /><StarIcon /><StarIcon /><StarIcon /><StarIcon />
-            </span>
-            <span>4+ stars on Google</span>
+            <StarIcon />
+            <a href={GOOGLE_MAPS_URL} target="_blank" rel="noopener" className="hover:underline">{GOOGLE_RATING} on Google · {GOOGLE_REVIEW_COUNT} reviews</a>
           </li>
           {trustItems?.map((item, i) => (
             <li

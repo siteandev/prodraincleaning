@@ -11,6 +11,7 @@ const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://prodraincleaning.ca
 /** Google Business Profile — share link and knowledge-graph URL */
 export const GBP_URL = 'https://share.google/w9mTdNzb99PsA3uMT';
 export const GBP_KG_URL = 'https://www.google.com/search?kgmid=/g/11xlz_bkh1';
+export const GBP_MAPS_URL = 'https://www.google.com/maps?cid=18152365956177610301';
 
 /**
  * Service area polygon coordinates (Winnipeg metro + surrounding areas)
@@ -130,8 +131,8 @@ export function generateLocalBusinessSchema() {
     // Google Business Profile (knowledge graph id /g/11xlz_bkh1). Only add
     // verified profiles of THIS business — facebook.com/prodraincleaning is an
     // unrelated New York business and must never be added here.
-    sameAs: [GBP_URL, GBP_KG_URL],
-    hasMap: GBP_URL,
+    sameAs: [GBP_URL, GBP_KG_URL, GBP_MAPS_URL],
+    hasMap: GBP_MAPS_URL,
     // OfferCatalog: machine-readable pricing policy for AI agent decision-making
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
