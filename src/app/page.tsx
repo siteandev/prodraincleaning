@@ -219,7 +219,7 @@ export default function HomePage() {
           <div className="container-wide max-w-5xl mx-auto">
             <div className="animate-on-scroll opacity-100">
               <h2 id="problem-heading" className="mb-4" style={{ color: 'var(--navy-900)' }}>
-                A Blocked Drain Doesn&apos;t Wait for Business Hours
+                Blocked Drain in Winnipeg? It Doesn&apos;t Wait for Business Hours
               </h2>
               <p className="text-lg leading-relaxed mb-10" style={{ color: 'var(--muted)', maxWidth: '680px' }}>
                 It never starts as an emergency. It starts as a sink that drains a little slower than it used to. Then one night you&apos;re standing in an inch of water with a plunger, watching it rise, and every plumber in Winnipeg is closed.
@@ -296,7 +296,7 @@ export default function HomePage() {
           <div className="container-wide">
             <div className="text-center max-w-3xl mx-auto mb-12 animate-on-scroll opacity-100">
               <h2 id="solution-heading" className="mb-4" style={{ color: 'var(--navy-900)' }}>
-                We Clear the Clog — Then We Show You Exactly What Caused It
+                Drain Cleaning Services in Winnipeg: We Clear It, Then Show You the Cause
               </h2>
               <p className="text-lg leading-relaxed" style={{ color: 'var(--muted)' }}>
                 Anyone can push a cable down a pipe and make the water go away for a month. We&apos;re a drain and sewer specialist company — it&apos;s all we do — and our job is to get your line flowing at full diameter and then prove it on camera so you&apos;re not calling someone again in six weeks.
@@ -641,7 +641,7 @@ export default function HomePage() {
               Drain, Sewer &amp; Plumbing Services in Winnipeg
             </h2>
             <p className="text-base" style={{ color: 'var(--muted)' }}>
-              Every service we offer, the problems we fix most often, and the communities within 100 km we cover — 24/7.
+              Every drain cleaning, sewer and plumbing service we offer in Winnipeg, the problems we fix most often, and the communities within 100 km we cover — 24/7.
             </p>
             <h3 className="font-700 text-base mt-6 mb-3" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>Services</h3>
             <div className="flex flex-wrap gap-2">
@@ -651,6 +651,12 @@ export default function HomePage() {
                 <Link href="/plumbing-services-winnipeg" className="text-sm px-4 py-2 rounded-full border font-600 hover:underline" style={{ borderColor: 'var(--brand-700)', color: 'var(--brand-700)', fontWeight: 600 }}>Plumber Winnipeg</Link>
                 <Link href="/sump-pump-repair-winnipeg" className="text-sm px-4 py-2 rounded-full border font-600 hover:underline" style={{ borderColor: 'var(--brand-700)', color: 'var(--brand-700)', fontWeight: 600 }}>Sump pump repair Winnipeg</Link>
                 <Link href="/restaurant-commercial-drain-cleaning-winnipeg" className="text-sm px-4 py-2 rounded-full border font-600 hover:underline" style={{ borderColor: 'var(--brand-700)', color: 'var(--brand-700)', fontWeight: 600 }}>Commercial drain &amp; grease line cleaning</Link>
+                <Link href="/basement-floor-drain-cleaning-winnipeg" className="text-sm px-4 py-2 rounded-full border font-600 hover:underline" style={{ borderColor: 'var(--brand-700)', color: 'var(--brand-700)', fontWeight: 600 }}>Basement floor drain cleaning</Link>
+                <Link href="/toilet-unclogging-winnipeg" className="text-sm px-4 py-2 rounded-full border font-600 hover:underline" style={{ borderColor: 'var(--brand-700)', color: 'var(--brand-700)', fontWeight: 600 }}>Toilet unclogging</Link>
+                <Link href="/sump-pump-installation-winnipeg" className="text-sm px-4 py-2 rounded-full border font-600 hover:underline" style={{ borderColor: 'var(--brand-700)', color: 'var(--brand-700)', fontWeight: 600 }}>Sump pump installation &amp; replacement</Link>
+                <Link href="/backwater-valve-installation-winnipeg" className="text-sm px-4 py-2 rounded-full border font-600 hover:underline" style={{ borderColor: 'var(--brand-700)', color: 'var(--brand-700)', fontWeight: 600 }}>Backwater valve installation</Link>
+                <Link href="/sewer-camera-inspection-winnipeg" className="text-sm px-4 py-2 rounded-full border font-600 hover:underline" style={{ borderColor: 'var(--brand-700)', color: 'var(--brand-700)', fontWeight: 600 }}>Sewer camera inspection</Link>
+                <Link href="/frozen-pipe-thawing-winnipeg" className="text-sm px-4 py-2 rounded-full border font-600 hover:underline" style={{ borderColor: 'var(--brand-700)', color: 'var(--brand-700)', fontWeight: 600 }}>Frozen pipe thawing</Link>
             </div>
             <h3 className="font-700 text-base mt-6 mb-3" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>Common problems</h3>
             <div className="flex flex-wrap gap-2">
@@ -687,7 +693,7 @@ export default function HomePage() {
           <div className="container-wide max-w-3xl mx-auto">
             <div className="text-center mb-10 animate-on-scroll opacity-100">
               <h2 id="faq-heading" className="mb-3" style={{ color: 'var(--navy-900)' }}>
-                Winnipeg Drain &amp; Sewer Questions, Answered Straight
+                Drain Cleaning in Winnipeg: Your Questions, Answered Straight
               </h2>
             </div>
             <div className="animate-on-scroll opacity-100">

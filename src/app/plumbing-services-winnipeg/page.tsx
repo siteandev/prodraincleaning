@@ -15,12 +15,12 @@ const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://prodraincleaning.ca
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
-  title: 'Plumber Winnipeg | Leaks, Sump Pumps & Pipes 24/7',
-  description: 'Winnipeg plumbing services: sump pump repair, leak detection, pipe and water line repair, toilets, backwater valves and frozen pipe thawing. 24/7.',
+  title: 'Plumber Winnipeg | Plumbing Repair & Services 24/7',
+  description: 'Plumbing repair and plumbing services in Winnipeg: leaks, pipes and water lines, toilets, sump pumps, backwater valves, frozen pipes. 24/7, price first.',
   alternates: { canonical: `${baseUrl}/plumbing-services-winnipeg` },
   openGraph: {
-    title: 'Plumber Winnipeg | Leaks, Sump Pumps & Pipes 24/7',
-    description: 'Winnipeg plumbing services: sump pump repair, leak detection, pipe and water line repair, toilets, backwater valves and frozen pipe thawing. 24/7.',
+    title: 'Plumber Winnipeg | Plumbing Repair & Services 24/7',
+    description: 'Plumbing repair and plumbing services in Winnipeg: leaks, pipes and water lines, toilets, sump pumps, backwater valves, frozen pipes. 24/7, price first.',
     url: `${baseUrl}/plumbing-services-winnipeg`,
     siteName: 'Pro Drain Cleaning',
     images: [

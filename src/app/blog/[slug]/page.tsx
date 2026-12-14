@@ -16,14 +16,14 @@ import { parseBlocks, headingsOf, RenderBlocks } from '@/lib/richText';
 const basePosts: Record<string, BlogPost> = {
   'drain-cleaning-winnipeg-cost-guide': {
     title: 'How Much Does Drain Cleaning Cost in Winnipeg? (2026 Price Guide)',
-    metaTitle: 'Cost of Drain Cleaning in Winnipeg (2026 Guide)',
+    metaTitle: 'Drain Cleaning Cost Winnipeg: Sinks, Mains & Sewers (2026)',
     category: 'Drain Cleaning',
     readTime: 7,
     date: '2026-01-15',
-    updatedDate: '2026-08-17',
+    updatedDate: '2026-12-14',
     excerpt: 'A straight answer on what drain cleaning actually costs in Winnipeg — by service type, pipe size, and urgency level.',
-    metaDescription: 'What drain cleaning costs in Winnipeg depends on the line, the blockage and the machine. See what moves the price and how to get a firm quote.',
-    quickAnswer: 'Drain cleaning in Winnipeg is priced by the job, not a single rate: a single sink drain, a grease-coated kitchen line and a rooted main sewer line need different machines and different time. Call with the symptoms and a realistic range is given on the phone; a firm flat price is confirmed in writing on site, before any work starts.',
+    metaDescription: 'Drain cleaning cost in Winnipeg: unclogging a sink or toilet vs a main drain or sewer line, what moves the price, and how to get a firm quote first.',
+    quickAnswer: 'Drain cleaning in Winnipeg is priced by the job, not a single rate: unclogging one sink or toilet costs the least, a grease-coated kitchen line costs more, and main drain or sewer line cleaning costs the most because it needs a full-size machine, more time and often a camera. Call with the symptoms and a realistic range is given on the phone; a firm flat price is confirmed in writing on site, before any work starts.',
     serviceLink: '/',
     serviceLinkText: 'professional drain cleaning in Winnipeg',
     relatedSlugs: ['tree-roots-sewer-line-winnipeg', 'sewer-camera-inspection-before-buying-house', 'restaurant-grease-trap-line-cleaning'],
@@ -31,6 +31,9 @@ const basePosts: Record<string, BlogPost> = {
       { q: 'What is the average cost of drain cleaning in Winnipeg?', a: 'Drain cleaning costs in Winnipeg vary significantly by service type. A single fixture drain (bathroom sink, shower, tub) typically costs less than a main sewer line clearing. Call +1 (204) 399-4413 for an upfront quote before we start any work.' },
       { q: 'Is emergency drain cleaning more expensive?', a: 'Emergency and after-hours calls may carry a different rate than standard daytime service. We give you the price before we start, even at 3 a.m.' },
       { q: 'Does hydro jetting cost more than snaking?', a: 'Hydro jetting typically costs more than snaking because it requires specialized equipment and takes longer — but it also delivers a more thorough result. For repeat clogs and grease lines, jetting is more cost-effective over time because it actually removes the blockage rather than just punching through it.' },
+      { q: 'How much does sewer line cleaning cost in Winnipeg?', a: 'Sewer line cleaning costs more than a single drain because the main line needs a full-size machine, the right root-cutting head and access through a cleanout. Roots, a missing or buried cleanout and a camera inspection all add to it. You get a range on the phone and a firm flat price on site, before any work starts: call +1 (204) 399-4413.' },
+      { q: 'How much does it cost to unclog a drain?', a: 'Unclogging one fixture drain, such as a bathroom sink, tub or toilet, is the lowest-cost call because the blockage is usually within a few feet of the fixture. If several fixtures are backing up at once, it is a main drain problem and priced as one. We tell you which it sounds like on the phone.' },
+      { q: 'Why is the cost to unclog a kitchen sink higher than a bathroom sink?', a: 'Kitchen lines clog with grease and food that coat the whole pipe wall, not just a single plug of hair. Clearing them properly takes longer and sometimes a different tool, so the price reflects the work. You approve the number before we start.' },
       { q: 'Do you charge for a quote or diagnosis?', a: 'We give you a realistic price range on the phone and a firm flat price in writing on site, before we start. No charge for the quote — you approve the number before any work begins.' },
     ],
     content: `If you have a blocked drain in Winnipeg and you want to know what it is going to cost before you call, this is the guide for you. We are going to explain exactly what drives the price of drain cleaning up or down in Winnipeg, so a quote you receive from anyone actually means something.
@@ -50,6 +53,14 @@ Here is how drain cleaning is typically priced in Winnipeg:
 **[Hydro jetting](/glossary#hydro-jetting)** costs more than snaking because it requires a specialized machine and takes longer — but it delivers a fundamentally different result. Snaking makes a hole through a blockage. Jetting removes the blockage and restores the pipe to its full diameter. For grease lines, restaurant kitchens, and repeat clogs, jetting is more cost-effective over time. Call +1 (204) 399-4413 for a jetting quote.
 
 **[Sewer camera inspections](/blog/sewer-camera-inspection-before-buying-house)** are a separate service that can be combined with cleaning or booked independently. They are the right choice for repeat backups, pre-purchase home inspections, and any situation where you want to know what is actually in the line before deciding what to do. Call us to book a camera inspection.
+
+## How much does sewer line cleaning cost in Winnipeg?
+
+Sewer line cleaning (the main line from your house to the City connection) is the most expensive drain job, and for good reason. It needs a full-size machine, a root-cutting head sized for a 4-inch line, a reachable cleanout, and often a [sewer camera inspection](/sewer-camera-inspection-winnipeg) to prove the line is clear and show why it blocked. A rooted clay line in an older Winnipeg neighbourhood takes longer than a soft blockage in newer PVC. If you are dealing with a backup right now, see [sewer line cleaning in Winnipeg](/main-sewer-line-unclogging-winnipeg) or call +1 (204) 399-4413 and we will tell you on the phone whether it sounds like the main line.
+
+## How much does it cost to unclog a drain?
+
+To unclog a single drain (one sink, tub, shower or [toilet](/toilet-unclogging-winnipeg)) is the lowest-cost call, because the clog is almost always in the trap or the first few feet of pipe. The cost to unclog a kitchen sink is usually higher than a bathroom sink because grease coats the whole pipe wall. A [basement floor drain](/basement-floor-drain-cleaning-winnipeg) sits closest to the main line, so it is often priced like main drain cleaning. The fastest way to know which one you have: if only one fixture is slow, it is that fixture; if several back up together, it is the main.
 
 **What drives the price up:**
 
@@ -78,12 +89,14 @@ In Winnipeg, Selkirk, Steinbach, and across the 100 km service area, we give you
     category: 'Sewer Lines',
     readTime: 6,
     date: '2026-01-22',
-    updatedDate: '2026-08-17',
+    updatedDate: '2026-12-14',
     excerpt: 'Multiple fixtures backing up at once is the big one — but there are 8 other signs your main line is failing.',
+    quickAnswer: 'Your main sewer line is clogged, not just one drain, when several fixtures act up together: the toilet gurgles when the sink drains, water comes up the basement floor drain, or the tub fills when you flush. One slow fixture is a branch-line clog; two or more on the lowest floor almost always means the main.',
     serviceLink: '/main-sewer-line-unclogging-winnipeg',
     serviceLinkText: 'main sewer line unclogging in Winnipeg',
     relatedSlugs: ['tree-roots-sewer-line-winnipeg', 'sewer-backup-what-to-do', 'sewer-camera-inspection-before-buying-house', 'where-is-main-sewer-cleanout-winnipeg-house', 'toilet-flush-backs-up-into-bathtub-winnipeg', 'basement-drain-gurgling-when-toilet-flushes'],
     faqs: [
+      { q: 'Can a clogged main sewer line clear itself?', a: 'No. Water may slowly seep past a partial blockage, which makes it look better for a day, but the roots, grease or wipes stay and the next backup is usually worse. It needs to be cleared and, ideally, checked on camera.' },
       { q: 'How do I know if it is my main sewer line or just one drain?', a: 'The key indicator is multiple fixtures. If one drain is slow, it is probably a branch line problem. If your toilet, tub, and floor drain are all backing up at the same time — especially on the lowest floor — that is almost always the main sewer line.' },
       { q: 'What should I do if my main sewer line is blocked?', a: 'Stop using all water in the building immediately. Every flush and every wash cycle adds volume to a line that has nowhere to send it. Then call +1 (204) 399-4413 — we answer 24/7 and will walk you through what to do while we are on the way.' },
       { q: 'Can a main sewer line blockage cause a sewage backup?', a: 'Yes. When the main line is fully blocked, waste has nowhere to go and comes back through the lowest opening in the building — usually a basement floor drain or laundry tub. This is a health hazard. Stop using water and call immediately.' },
@@ -138,8 +151,9 @@ Signs 1, 2, and 3 are emergencies. Stop using all water in the building and call
     category: 'Sewer Lines',
     readTime: 8,
     date: '2026-02-01',
-    updatedDate: '2026-12-05',
+    updatedDate: '2026-12-14',
     excerpt: "Winnipeg's elm and maple canopy is beautiful. It's also the leading cause of sewer line blockages in the city.",
+    quickAnswer: 'Tree roots get into Winnipeg sewer lines through joints and hairline cracks in older clay and cast iron pipe, then grow into a mat that catches waste. The signs are repeat backups every few months, gurgling and slow drains throughout the house. Roots are cut out with a root-cutting head and the line is checked on camera.',
     serviceLink: '/main-sewer-line-unclogging-winnipeg#tree-root-removal',
     serviceLinkText: 'tree root removal from Winnipeg sewer lines',
     relatedSlugs: ['sewer-camera-inspection-before-buying-house', 'drain-cleaning-winnipeg-cost-guide', 'hydro-jetting-vs-snaking', 'where-is-main-sewer-cleanout-winnipeg-house'],
@@ -685,10 +699,11 @@ Call +1 (204) 399-4413 or book online. We'll confirm your appointment time and w
     category: 'Commercial',
     readTime: 8,
     date: '2026-04-05',
-    updatedDate: '2026-12-10',
+    updatedDate: '2026-12-14',
     excerpt: 'Your grease trap gets pumped on schedule, so grease is handled — except pumping empties the trap and does nothing for the line downstream.',
     metaDescription:
       'Grease trap pumping does not clean the line after the trap. How often Winnipeg restaurant grease lines need jetting, and the signs yours is overdue.',
+    quickAnswer: 'Pumping a grease trap empties the trap but does nothing for the drain line after it, where grease keeps coating the pipe wall. Most busy Winnipeg kitchens need that line cleaned on a schedule set by how fast it builds up, typically checked every few months, rather than waiting for a backup during service.',
     serviceLink: '/restaurant-commercial-drain-cleaning-winnipeg',
     serviceLinkText: 'restaurant and commercial drain cleaning in Winnipeg',
     relatedSlugs: ['hydro-jetting-vs-snaking', 'how-often-clean-drains', 'drain-cleaning-winnipeg-cost-guide'],
@@ -1235,12 +1250,15 @@ To set up a maintenance plan or to book a one-time cleaning, call +1 (204) 399-4
     category: 'Emergency',
     readTime: 8,
     date: '2026-08-17',
-    updatedDate: '2026-08-17',
+    updatedDate: '2026-12-14',
     excerpt: 'What causes basement flooding during Winnipeg\'s spring melt and the checklist that prevents it. Sump pumps, backwater valves, drains.',
+    metaDescription: 'Spring thaw basement flooding in Winnipeg: the four ways melt water gets in, and the sump pump, backwater valve and drain checks that prevent it.',
+    quickAnswer: 'Most spring thaw basement flooding in Winnipeg comes in four ways: sewer backup through the floor drain, a failed or overwhelmed sump pump, foundation seepage, and overland water. Test the sump pump, confirm the backwater valve closes, and clear the main drain before the melt, ideally in February or early March.',
     serviceLink: '/emergency-drain-plumbing-winnipeg',
     serviceLinkText: 'emergency drain and plumbing service in Winnipeg',
     relatedSlugs: ['sump-pump-maintenance-checklist', 'backwater-valve-winnipeg', 'signs-main-sewer-line-clogged', 'floor-drain-backing-up-after-heavy-rain-winnipeg'],
     faqs: [
+      { q: 'When should I test my sump pump before spring?', a: 'In February or early March, before the melt starts. Pour a bucket of water into the pit and check the float lifts, the pump starts and the water discharges away from the house. If anything is off, book sump pump repair while there is still time.' },
       { q: 'My basement has never flooded. Am I fine?', a: 'Never-flooded is a good sign, not a guarantee. Melt severity varies enormously year to year, and pipe condition degrades over time.' },
       { q: 'Is overland flooding covered by insurance?', a: 'Usually a separate optional endorsement in Manitoba, distinct from sewer backup coverage. Check both.' },
       { q: 'Should I book drain cleaning before the melt?', a: 'If you have any root history or previous backups, yes — and book it early, because February and March fill up fast.' },
@@ -1293,12 +1311,15 @@ Pro Drain Cleaning answers 24 hours a day, 7 days a week, across Winnipeg, Selki
     category: 'Drain Cleaning',
     readTime: 7,
     date: '2026-08-17',
-    updatedDate: '2026-08-17',
+    updatedDate: '2026-12-14',
     excerpt: 'The 14 items that cause the most toilet and sewer blockages — including the ones labelled flushable. Winnipeg drain specialists.',
+    metaDescription: 'The 14 things you should never flush, including flushable wipes, and why they block toilets and sewer lines. What to do if one is already stuck.',
+    quickAnswer: 'Only human waste, toilet paper and water belong in a toilet. Wipes (including flushable ones), paper towels, cotton, floss, grease, medication and hygiene products are the items that cause most toilet and sewer blockages, because they do not break down in the line and catch everything behind them.',
     serviceLink: '/',
     serviceLinkText: 'professional drain cleaning in Winnipeg',
     relatedSlugs: ['toilet-wont-flush-troubleshooting', 'drain-cleaning-mistakes-homeowners-make', 'signs-main-sewer-line-clogged'],
     faqs: [
+      { q: 'Are septic-safe or flushable wipes safe to flush?', a: 'No. The label means the wipe will go down the toilet, not that it breaks down in the pipe. Wipes are the item most often pulled out of blocked toilets and sewer lines. Put them in the garbage.' },
       { q: 'Why are wipes sold as flushable if they aren\'t?', a: '"Flushable" only means it will go down the toilet. It doesn\'t mean it disperses in the sewer. Regulators and water utilities have pushed back on this labelling for years.' },
       { q: 'What if my kid flushes a toy?', a: 'Stop flushing immediately, shut the valve, and call. Repeat flushing is what turns it from a retrieval into a toilet removal.' },
       { q: 'Is it a problem if I\'ve flushed wipes for years?', a: 'Very likely there\'s build-up in the line. Worth a camera inspection before it becomes a backup.' },
@@ -1379,12 +1400,15 @@ Pro Drain Cleaning answers 24 hours a day, 7 days a week, across Winnipeg, Selki
     category: 'Areas',
     readTime: 8,
     date: '2026-08-17',
-    updatedDate: '2026-08-17',
+    updatedDate: '2026-12-14',
     excerpt: 'If you\'re on septic near Winnipeg, your drain habits matter far more. What changes, what to avoid, and how to protect the system.',
+    metaDescription: 'On septic near Winnipeg instead of City sewer? What changes for your drains, what never to put down them, and how to tell a clog from a septic problem.',
+    quickAnswer: 'Inside the house, drains work the same on septic and City sewer. The difference is outside: on septic, everything you put down the drain ends up in a tank on your land, so grease, wipes and harsh chemicals do far more damage. One slow fixture is a drain clog; everything slow at once points at the system.',
     serviceLink: '/drain-cleaning-winnipeg',
     serviceLinkText: 'drain cleaning and plumbing services',
     relatedSlugs: ['what-not-to-flush'],
     faqs: [
+      { q: 'Do you pump septic tanks?', a: 'No. We clear the drain line from the house to the tank, cut roots and run a camera on it. Tank pumping and septic field work is done by a licensed septic contractor.' },
       { q: 'Can I use a garbage disposal on septic?', a: 'You can, but it substantially increases solids load and pumping frequency. Most septic professionals recommend against it.' },
       { q: 'Are enzyme drain products septic-safe?', a: 'Generally yes — they\'re bacterial rather than caustic. Never use caustic drain cleaners on septic.' },
       { q: 'How do I know if it\'s a blockage or the septic system?', a: 'One slow fixture is a blockage. Everything slow at once, plus outdoor smells or soggy ground, points at the system. A camera inspection settles it.' },
@@ -1423,7 +1447,7 @@ Pro Drain Cleaning answers 24 hours a day, 7 days a week, across Winnipeg, Selki
     category: 'Commercial',
     readTime: 8,
     date: '2026-08-17',
-    updatedDate: '2026-08-17',
+    updatedDate: '2026-12-14',
     excerpt: 'How Winnipeg landlords and property managers cut emergency drain calls, protect units, and keep documentation that holds up.',
     metaDescription:
       "Winnipeg landlord drain maintenance: how scheduled cleaning cuts emergency calls, protects units and builds records that hold up. For property managers.",
@@ -1433,6 +1457,7 @@ Pro Drain Cleaning answers 24 hours a day, 7 days a week, across Winnipeg, Selki
     serviceLinkText: 'professional drain cleaning for rental properties',
     relatedSlugs: ['how-often-clean-drains', 'restaurant-grease-trap-line-cleaning', 'tree-roots-sewer-line-winnipeg'],
     faqs: [
+      { q: 'How often should rental property drains be cleaned?', a: 'It depends on the building and its history. Lines with roots, grease or repeat backups need a set schedule; others can be checked at tenant turnover. A camera inspection tells you which lines need regular attention, so you are not paying to clean lines that are fine.' },
       { q: 'Who\'s responsible for a blockage — landlord or tenant?', a: 'In Manitoba, maintenance of the plumbing system generally sits with the landlord, though tenant-caused damage can be a different matter. Documentation of what was found in the line is what settles these discussions — which is another argument for camera footage.' },
       { q: 'Can you deal directly with my tenants?', a: 'Yes — we can schedule directly with your tenants, keep you copied on all communications, and send the invoice to you. One less thing on your plate.' },
       { q: 'Do you offer portfolio pricing?', a: 'Yes — landlords and property managers with multiple addresses get preferred rates. Call +1 (204) 399-4413 to discuss your portfolio.' },
@@ -1474,12 +1499,15 @@ Pro Drain Cleaning answers 24 hours a day, 7 days a week, across Winnipeg, Selki
     category: 'Plumbing',
     readTime: 7,
     date: '2026-08-17',
-    updatedDate: '2026-08-17',
+    updatedDate: '2026-12-14',
     excerpt: 'Manitoba\'s hard water leaves mineral scale that narrows drains and fixtures over years. What it does and how to manage it.',
+    metaDescription: 'Hard water in Manitoba leaves mineral scale that narrows drains, slows fixtures and traps hair and grease. What it does and how to manage it.',
+    quickAnswer: 'Hard water in Manitoba, especially on rural wells and in the Interlake, leaves calcium and magnesium scale inside pipes. Scale narrows and roughens the drain so hair, soap and grease stick faster, which shows up as slow drains that keep coming back. A water softener slows it; scaled lines can be cleaned.',
     serviceLink: '/plumbing-services-winnipeg',
     serviceLinkText: 'plumbing services in Winnipeg',
     relatedSlugs: ['bathtub-shower-draining-slowly', 'how-often-clean-drains', 'kitchen-sink-keeps-clogging'],
     faqs: [
+      { q: 'What are the signs of scale in my drains?', a: 'Drains that slow down again soon after clearing, white crust on fixtures and faucet aerators, and spotting on dishes. If several drains are slow and you are on a well or in a hard-water area, scale is a likely part of the cause.' },
       { q: 'Does hard water damage pipes permanently?', a: 'It narrows and roughens them over years. Severely scaled lines can often be restored with jetting; badly deteriorated ones may need replacement.' },
       { q: 'Is a softener worth it?', a: 'On a well or in a hard-water area, it usually pays for itself in fixture life, appliance life and fewer drain problems.' },
       { q: 'Does hard water cause blockages by itself?', a: 'Rarely alone — it creates the rough, narrowed surface that lets hair, soap and grease build up far faster.' },
@@ -1591,12 +1619,15 @@ Pro Drain Cleaning answers 24 hours a day, 7 days a week, across Winnipeg, Selki
     category: 'Drain Cleaning',
     readTime: 7,
     date: '2026-08-17',
-    updatedDate: '2026-08-17',
+    updatedDate: '2026-12-14',
     excerpt: 'The eleven mistakes that turn a routine drain problem into an expensive one — and what to do instead. Winnipeg 24/7.',
+    metaDescription: '11 drain cleaning mistakes Winnipeg homeowners make, from chemical cleaners to running water during a backup, and what to do instead to avoid a bigger bill.',
+    quickAnswer: 'The costliest drain cleaning mistakes are ignoring a slow drain, pouring chemical drain cleaner on a clog, using the wrong plunger, and running water during a main line backup. Plunge and clean the trap first; call a pro when several fixtures are affected, water is rising, or the clog keeps coming back.',
     serviceLink: '/',
     serviceLinkText: 'professional drain cleaning in Winnipeg',
     relatedSlugs: ['chemical-drain-cleaners-damage-pipes', 'signs-main-sewer-line-clogged', 'sewer-backup-what-to-do'],
     faqs: [
+      { q: 'Are chemical drain cleaners bad for pipes?', a: 'They can be. Caustic cleaners rarely clear grease or roots, they can damage older pipe and seals, and they leave a hazard in the trap for whoever works on it next. A plunger or a hand auger is the safer first step.' },
       { q: 'What\'s the single most expensive mistake?', a: 'Continuing to use water during a main line backup. It\'s the difference between a service call and a restoration project.' },
       { q: 'Is DIY drain cleaning ever appropriate?', a: 'Absolutely — plunging, hair removal tools, cleaning a P-trap, and hot water flushes are all reasonable. The line is when it\'s the main sewer line, when multiple fixtures are affected, or when it keeps coming back.' },
       { q: 'How do I know when to stop and call?', a: 'When more than one fixture is affected, when water is rising, when it\'s a repeat, or when you\'d be guessing about what\'s actually in the pipe.' },

@@ -67,3 +67,19 @@ Still limited by authority, not on-page: verified Google Business Profile, citat
 | Meta description + quick answer on laundry-drain-overflowing, chemical-drain-cleaners-damage-pipes, how-often-clean-drains | Positions 6-8 with CTR near zero |
 
 Pages changed 4-8 Dec were deliberately left alone: too soon to judge. Re-pull GSC on 21 Dec as planned.
+
+## Done on 14 Dec 2026 (GSC last 28 days, 15 Nov-12 Dec: 46 clicks, 18.8k impressions, CTR 0.2%, avg position 38.8)
+
+Keyword Planner: not used. The Pro Drain Ads account is no longer reachable from the agency login (manager shows 0 linked accounts), so Search Console impressions were the demand data. Pages changed 7-8 Dec kept their titles (too soon to re-test); this round went after owner pages not touched since then and the audit backlog.
+
+| Change | Why (28-day GSC) |
+| --- | --- |
+| Homepage: H2s now carry the head term ("Blocked Drain in Winnipeg?", "Drain Cleaning Services in Winnipeg...", "Drain Cleaning in Winnipeg: Your Questions..."); service hub now links all 12 service pages (added basement floor drain, toilet unclogging, sump pump installation, backwater valve, sewer camera, frozen pipe thawing) | "drain cleaning winnipeg" 439 impressions at 27.5, "drain cleaning services winnipeg" 76 at 41; 6 newer service pages had no homepage link |
+| Sewer page title "Sewer Line Cleaning Winnipeg \| Sewer & Drain Cleaning 24/7" + new meta + breadcrumb name; dropped "Jetting" from title (not offered per owner) | sewer cleaning winnipeg 205 at 36, sewer drain cleaning winnipeg 101 at 34, sewer line cleaning 191 at 41, sewer and drain cleaning winnipeg 52 at 37 |
+| Plumbing page title "Plumber Winnipeg \| Plumbing Repair & Services 24/7" + meta | plumbing repair 258 at 50, plumbing companies winnipeg |
+| Cost guide: new title/meta/quick answer, 2 new sections (sewer line cleaning cost, cost to unclog a drain incl. kitchen sink), 3 new FAQs, links to sewer, sewer camera, toilet and basement floor drain service pages. No dollar figures | Page 2,073 impressions at 53; drain cleaning cost 171 at 79, sewer line cleaning cost 115 at 78, cost to unclog kitchen sink 70, how much to unclog a drain 68 |
+| Meta description and/or quick answer + 1 FAQ on 9 backlog posts: signs-main-sewer-line-clogged, tree-roots, restaurant-grease-trap-line, spring-thaw-basement-flooding, what-not-to-flush, septic-vs-city-sewer, landlord guide, hard-water, drain-cleaning-mistakes | seo-audit.py backlog; all posts now have 4+ FAQs |
+| Headingley meta: "septic lines" wording and "septic service Headingley" keyword replaced | Septic tank service not offered; it pulls noise queries |
+| sitemap lastmod 2026-12-14 on the 14 changed URLs | Freshness |
+
+Left alone on purpose: hydro-jetting page/post (owner does not offer jetting; no new push), emergency, sump pump, commercial, clogged-drain and area titles (changed 7 Dec). Biggest remaining lever is still authority: verified Google Business Profile, citations, reviews. Re-pull GSC on 21-22 Dec.

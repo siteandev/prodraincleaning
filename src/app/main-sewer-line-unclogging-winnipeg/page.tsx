@@ -15,12 +15,12 @@ const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://prodraincleaning.ca
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
-  title: 'Sewer Line Cleaning Winnipeg | Roots, Jetting & Camera',
-  description: 'Blocked sewer line in Winnipeg? Same-day sewer line cleaning — tree root removal, hydro jetting, camera inspection. 24/7 across Winnipeg, Selkirk & 100 km.',
+  title: 'Sewer Line Cleaning Winnipeg | Sewer & Drain Cleaning 24/7',
+  description: 'Sewer cleaning in Winnipeg: blocked main sewer drains and sewer backups cleared same-day, tree roots cut, line proven on camera. 24/7, upfront price.',
   alternates: { canonical: `${baseUrl}/main-sewer-line-unclogging-winnipeg` },
   openGraph: {
-    title: 'Sewer Line Cleaning Winnipeg | Roots, Jetting & Camera',
-    description: 'Blocked sewer line in Winnipeg? Same-day sewer line cleaning — tree root removal, hydro jetting, camera inspection. 24/7 across Winnipeg, Selkirk & 100 km.',
+    title: 'Sewer Line Cleaning Winnipeg | Sewer & Drain Cleaning 24/7',
+    description: 'Sewer cleaning in Winnipeg: blocked main sewer drains and sewer backups cleared same-day, tree roots cut, line proven on camera. 24/7, upfront price.',
     url: `${baseUrl}/main-sewer-line-unclogging-winnipeg`,
     siteName: 'Pro Drain Cleaning',
     images: [{ url: 'https://prodraincleaning.ca/assets/images/og/og-main-sewer-line.jpg', width: 1200, height: 630 }],
@@ -35,7 +35,7 @@ const breadcrumbSchema = {
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: baseUrl },
-    { '@type': 'ListItem', position: 2, name: 'Main Sewer Line Unclogging Winnipeg', item: `${baseUrl}/main-sewer-line-unclogging-winnipeg` },
+    { '@type': 'ListItem', position: 2, name: 'Sewer Line Cleaning Winnipeg', item: `${baseUrl}/main-sewer-line-unclogging-winnipeg` },
   ],
 };
 

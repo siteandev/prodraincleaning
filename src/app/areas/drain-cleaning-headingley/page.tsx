@@ -18,13 +18,13 @@ const PAGE_URL = `${baseUrl}/areas/drain-cleaning-headingley`;
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: 'Plumber & Drain Cleaning Headingley MB | 24/7',
-  description: 'Drain cleaning & sewer service in Headingley, MB (R4H). Clogged drains, sewer backups, septic lines, tree root removal, hydro jetting & camera inspections.',
+  description: 'Plumber & drain cleaning in Headingley, MB (R4H): clogged drains, sewer backups, house-to-tank drain lines, tree roots, camera inspections. 24/7.',
   keywords: [
     'drain cleaning Headingley',
     'sewer cleaning Headingley Manitoba',
     'plumber Headingley MB',
     'emergency drain Headingley',
-    'septic service Headingley',
+    'plumber Headingley',
     'hydro jetting Headingley',
     'sewer backup Headingley',
     'drain cleaning R4H',
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   alternates: { canonical: PAGE_URL },
   openGraph: {
     title: 'Plumber & Drain Cleaning Headingley MB | 24/7',
-    description: 'Drain cleaning & sewer service in Headingley, MB (R4H). Clogged drains, sewer backups, septic lines, tree root removal, hydro jetting & camera inspections.',
+    description: 'Plumber & drain cleaning in Headingley, MB (R4H): clogged drains, sewer backups, house-to-tank drain lines, tree roots, camera inspections. 24/7.',
     url: PAGE_URL,
     type: 'website',
     images: [{ url: '/assets/images/og/og-default.jpg', width: 1200, height: 630, alt: 'Pro Drain Cleaning — 24/7 drain and sewer service in Winnipeg' }],
