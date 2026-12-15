@@ -94,3 +94,19 @@ Left alone on purpose: hydro-jetting page/post (owner does not offer jetting; no
 | No Review/AggregateRating schema added | Google ignores self-serving review markup on LocalBusiness; site rule |
 
 Profile issues found (owner must fix, they block local ranking more than anything on-site): verification shows "not successful"; profile phone is +1 204-214-0755 and website is winnipegprodraincleaning.services, while the site uses +1 (204) 399-4413 and prodraincleaning.ca. Six 1-star reviews (May-Aug 2026) have no owner reply. When the count or rating changes, update GOOGLE_RATING / GOOGLE_REVIEW_COUNT in `src/lib/googleReviews.ts`.
+
+## Done on 15 Dec 2026: 20 striking-distance queries pushed on the page Google already ranks
+
+Method: GSC last 28 days, top-impression queries at position ~20-67, each filtered to see which URL ranks (Pages tab). Terms worked into that page's title/H1/H2/meta/copy. No new pages.
+
+| Query (impr, pos) | Ranking page (pos) | Change |
+| --- | --- | --- |
+| drain cleaning (621, 57); drain cleaning services (188, 67); sewer line cleaning (194, 40) | /drain-cleaning-winnipeg (60 / 67 / 45) | Title "Drain Cleaning Services Winnipeg \| Clogged Drains 24/7", meta, H2 "Drain Cleaning Services for Every Drain...", "drain and pipe cleaning" + exact-anchor link to sewer line cleaning page |
+| drain cleaning winnipeg (439, 28); sewer cleaning winnipeg (204, 36); sewer drain cleaning winnipeg (101, 34); pipe cleaning winnipeg (97, 36); basement floor drain cleaning winnipeg (190, 23) | / (32-40), cost guide (20-25), emergency guide (17-20) | Homepage hub sentence with exact anchors "basement floor drain cleaning", "sewer cleaning in Winnipeg", "drain and pipe cleaning" |
+| sewer cleaning winnipeg; sewer drain cleaning winnipeg | /main-sewer-line-unclogging-winnipeg (61) | H2s "Sewer Cleaning in Winnipeg: ...", "How Our Sewer Drain Cleaning Works" |
+| emergency drain cleaning (338, 39); emergency plumber winnipeg (125, 28); 24 hour plumber winnipeg (109, 27) | emergency guide post (26 / 17) and /emergency-drain-plumbing-winnipeg (28-74) | Service page H2s "Emergency Drain Cleaning in Winnipeg, 24/7", "24 Hour Plumber in Winnipeg: ..."; guide H2 adds "24 Hour Plumber in Winnipeg" |
+| plumbing repair (266, 49) | /plumbing-services-winnipeg (49) | H1 + H2 lead with "Plumbing Repair"; meta |
+| sump pump repair (657, 47); sump pump repair/replacement/maintenance/installation/winnipeg, emergency sump pump repair winnipeg | /sump-pump-repair-winnipeg (12-45) but /plumbing-services-winnipeg outranked it on repair (19.5 vs 29) and maintenance (26 vs 31) | Cannibalization fix: plumbing page H1, hero and meta no longer target sump pumps; hero links "sump pump repair in Winnipeg" to the sump page. Sump page meta adds replacement + maintenance |
+| commercial drain cleaning (234, 39) | /restaurant-commercial-drain-cleaning-winnipeg (39) | Title restores exact phrase "Commercial Drain Cleaning Winnipeg \| Grease Lines 24/7"; H2 "Commercial Drain Cleaning Services..." |
+
+Skipped: hydro jetting (139, 41) - owner does not offer it. Re-check these 20 queries on ~5 Jan 2027.

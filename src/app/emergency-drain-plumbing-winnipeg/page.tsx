@@ -383,7 +383,7 @@ export default function EmergencyDrainPlumbingWinnipegPage() {
         <section className="section-padding" style={{ backgroundColor: 'var(--white)' }}>
           <div className="container-wide max-w-4xl mx-auto">
             <h2 className="mb-5" style={{ color: 'var(--navy-900)' }}>
-              Genuine 24/7 Emergency Response — Not a Callback Queue
+              Emergency Drain Cleaning in Winnipeg, 24/7 — Not a Callback Queue
             </h2>
             <p className="text-lg leading-relaxed mb-4" style={{ color: 'var(--muted)' }}>
               Emergencies don&apos;t schedule themselves for Tuesday at 10 a.m. They happen at 2
@@ -455,7 +455,7 @@ export default function EmergencyDrainPlumbingWinnipegPage() {
         <section className="section-padding" style={{ backgroundColor: 'var(--white)' }}>
           <div className="container-wide max-w-4xl mx-auto">
             <h2 className="mb-5" style={{ color: 'var(--navy-900)' }}>
-              24 Hour Plumber and Emergency Drain Cleaning, Nights, Weekends and Holidays
+              24 Hour Plumber in Winnipeg: Nights, Weekends and Holidays
             </h2>
             <p className="text-lg leading-relaxed mb-4" style={{ color: 'var(--muted)' }}>
               Most drain emergencies happen outside office hours: late at night after a full day of laundry and dishes, on long weekends when the house is full, and during the first heavy rain or rapid spring melt. Our phone is answered around the clock, every day of the year, and nights and holidays are priced the same way as any other call: a flat price you approve before we start.

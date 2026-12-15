@@ -645,6 +645,7 @@ export default function HomePage() {
             </h2>
             <p className="text-base" style={{ color: 'var(--muted)' }}>
               Every drain cleaning, sewer and plumbing service we offer in Winnipeg, the problems we fix most often, and the communities within 100 km we cover — 24/7.
+              {' '}From kitchen and{' '}<Link href="/basement-floor-drain-cleaning-winnipeg" className="underline" style={{ color: 'var(--brand-700)' }}>basement floor drain cleaning</Link>{' '}to{' '}<Link href="/main-sewer-line-unclogging-winnipeg" className="underline" style={{ color: 'var(--brand-700)' }}>sewer cleaning in Winnipeg</Link>{' '}and full drain and pipe cleaning, one call covers it.
             </p>
             <h3 className="font-700 text-base mt-6 mb-3" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>Services</h3>
             <div className="flex flex-wrap gap-2">

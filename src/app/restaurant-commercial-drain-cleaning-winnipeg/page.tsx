@@ -15,11 +15,11 @@ const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://prodraincleaning.ca
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
-  title: 'Commercial Drain & Grease Line Cleaning Winnipeg | 24/7',
+  title: 'Commercial Drain Cleaning Winnipeg | Grease Lines 24/7',
   description: 'Commercial drain cleaning in Winnipeg for restaurants and businesses: grease lines, floor drains, kitchen & washroom drains. Scheduled or emergency, 24/7.',
   alternates: { canonical: `${baseUrl}/restaurant-commercial-drain-cleaning-winnipeg` },
   openGraph: {
-    title: 'Commercial Drain & Grease Line Cleaning Winnipeg | 24/7',
+    title: 'Commercial Drain Cleaning Winnipeg | Grease Lines 24/7',
     description: 'Commercial drain cleaning in Winnipeg for restaurants and businesses: grease lines, floor drains, kitchen & washroom drains. Scheduled or emergency, 24/7.',
     url: `${baseUrl}/restaurant-commercial-drain-cleaning-winnipeg`,
     siteName: 'Pro Drain Cleaning',
@@ -186,7 +186,7 @@ export default function CommercialDrainCleaningPage() {
         {/* Intro block */}
         <section className="section-padding" style={{ backgroundColor: 'var(--white)' }}>
           <div className="container-wide max-w-4xl mx-auto">
-            <h2 className="mb-5" style={{ color: 'var(--navy-900)' }}>Commercial Drain Service Scheduled Around Your Business</h2>
+            <h2 className="mb-5" style={{ color: 'var(--navy-900)' }}>Commercial Drain Cleaning Services, Scheduled Around Your Business</h2>
             <p className="text-lg leading-relaxed mb-4" style={{ color: 'var(--muted)' }}>
               Pro Drain Cleaning works with Winnipeg restaurants, commercial kitchens, food processors, bars, hotels, care homes, retail and industrial sites to keep grease lines, floor drains, washroom drains and storm drains flowing. We schedule around your service — overnight, early morning, or on your closed day — and we hydro jet rather than just cabling, because in a grease line, cabling is a two-week solution.
             </p>

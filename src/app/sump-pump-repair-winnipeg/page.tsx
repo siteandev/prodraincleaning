@@ -16,11 +16,11 @@ const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://prodraincleaning.ca
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: "Sump Pump Repair Winnipeg | Emergency Service 24/7",
-  description: "Sump pump repair in Winnipeg, 24/7: pump not running, running non-stop or the pit overflowing. Diagnosed on site, fixed or replaced, priced upfront.",
+  description: "Sump pump repair, replacement and maintenance in Winnipeg, 24/7: pump not running, running non-stop or the pit overflowing. Priced upfront.",
   alternates: { canonical: `${baseUrl}/sump-pump-repair-winnipeg` },
   openGraph: {
     title: "Sump Pump Repair Winnipeg | Emergency Service 24/7",
-    description: "Sump pump repair in Winnipeg, 24/7: pump not running, running non-stop or the pit overflowing. Diagnosed on site, fixed or replaced, priced upfront.",
+    description: "Sump pump repair, replacement and maintenance in Winnipeg, 24/7: pump not running, running non-stop or the pit overflowing. Priced upfront.",
     url: `${baseUrl}/sump-pump-repair-winnipeg`,
     siteName: 'Pro Drain Cleaning',
     images: [

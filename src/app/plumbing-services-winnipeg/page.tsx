@@ -16,11 +16,11 @@ const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://prodraincleaning.ca
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: 'Plumber Winnipeg | Plumbing Repair & Services 24/7',
-  description: 'Plumbing repair and plumbing services in Winnipeg: leaks, pipes and water lines, toilets, sump pumps, backwater valves, frozen pipes. 24/7, price first.',
+  description: 'Plumbing repair and plumbing services in Winnipeg: leak detection, pipe and water line repair, toilets, faucets, backwater valves, frozen pipes. 24/7.',
   alternates: { canonical: `${baseUrl}/plumbing-services-winnipeg` },
   openGraph: {
     title: 'Plumber Winnipeg | Plumbing Repair & Services 24/7',
-    description: 'Plumbing repair and plumbing services in Winnipeg: leaks, pipes and water lines, toilets, sump pumps, backwater valves, frozen pipes. 24/7, price first.',
+    description: 'Plumbing repair and plumbing services in Winnipeg: leak detection, pipe and water line repair, toilets, faucets, backwater valves, frozen pipes. 24/7.',
     url: `${baseUrl}/plumbing-services-winnipeg`,
     siteName: 'Pro Drain Cleaning',
     images: [
@@ -306,15 +306,16 @@ export default function PlumbingServicesWinnipegPage() {
                 className="text-white mb-5"
                 style={{ fontWeight: 800 }}
               >
-                Plumber in Winnipeg — Leak Detection, Pipe Repair, Backwater Valves &amp; Sump Pumps, 24/7
+                Plumber in Winnipeg — Plumbing Repair, Leak Detection, Pipe Repair &amp; Backwater Valves, 24/7
               </h1>
               <p
                 className="text-xl leading-relaxed mb-8"
                 style={{ color: 'rgba(255,255,255,0.88)' }}
               >
-                Sump pump repair and installation, leak detection, pipe and water line repair, faucets,
+                Plumbing repair across Winnipeg: leak detection, pipe and water line repair, faucets,
                 toilets, garbage disposals, backwater valves, new drain installation and frozen pipe
-                thawing. Same upfront flat-rate pricing, same 24/7 availability — one of the most
+                thawing. Sump pump problems have their own page:{' '}
+                <Link href="/sump-pump-repair-winnipeg" className="underline" style={{ color: '#FFFFFF' }}>sump pump repair in Winnipeg</Link>. Same upfront flat-rate pricing, same 24/7 availability — one of the most
                 trusted plumbing companies in Winnipeg, Selkirk, St. Norbert and 100 km around.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 mb-5">
@@ -346,7 +347,7 @@ export default function PlumbingServicesWinnipegPage() {
         <section className="section-padding" style={{ backgroundColor: 'var(--white)' }}>
           <div className="container-wide max-w-4xl mx-auto">
             <h2 className="mb-5" style={{ color: 'var(--navy-900)' }}>
-              More Than Drains — The Plumbing That Goes With Them
+              Plumbing Repair in Winnipeg — More Than Drains
             </h2>
             <p className="text-lg leading-relaxed mb-4" style={{ color: 'var(--muted)' }}>
               Clearing drains is what we&apos;re known for, but a blocked line is often a symptom

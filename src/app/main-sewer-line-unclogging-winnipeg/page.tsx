@@ -192,7 +192,7 @@ export default function SewerLineUncloggingPage() {
         {/* Intro block */}
         <section className="section-padding" style={{ backgroundColor: 'var(--white)' }}>
           <div className="container-wide max-w-4xl mx-auto">
-            <h2 className="mb-5" style={{ color: 'var(--navy-900)' }}>When Multiple Fixtures Back Up — It&apos;s the Main Line</h2>
+            <h2 className="mb-5" style={{ color: 'var(--navy-900)' }}>Sewer Cleaning in Winnipeg: When Multiple Fixtures Back Up, It&apos;s the Main Line</h2>
             <p className="text-lg leading-relaxed mb-4" style={{ color: 'var(--muted)' }}>
               In Winnipeg that line is very often clay or cast iron laid decades ago, running under a yard full of mature elms and maples, through soil that shifts every freeze-thaw cycle. Roots enter at the joints and grow into a solid mat. Grease and scale narrow what&apos;s left. Then one ordinary evening it stops completely and everything comes back up the lowest opening in your house.{' '}
               <Link href="/glossary#main-sewer-line" style={{ color: 'var(--brand-700)', fontSize: '0.85em' }}>See also: Main sewer line (Glossary)</Link>
@@ -244,7 +244,7 @@ export default function SewerLineUncloggingPage() {
         {/* Our Process */}
         <section className="section-padding" style={{ backgroundColor: 'var(--navy-100)' }}>
           <div className="container-wide max-w-4xl mx-auto">
-            <h2 className="text-center mb-10" style={{ color: 'var(--navy-900)' }}>How We Clear a Main Sewer Line</h2>
+            <h2 className="text-center mb-10" style={{ color: 'var(--navy-900)' }}>How Our Sewer Drain Cleaning Works</h2>
             <p className="text-center mb-10" style={{ color: 'var(--muted)' }}>Most main line jobs are done in a single visit. Here&apos;s exactly what happens.</p>
             <div className="flex flex-col gap-5">
               {[

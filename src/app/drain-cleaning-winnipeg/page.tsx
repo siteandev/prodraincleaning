@@ -16,12 +16,12 @@ const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://prodraincleaning.ca
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
-  title: 'Clogged Drain Cleaning Winnipeg | Unclog Drains 24/7',
-  description: 'Clogged kitchen, bathroom, toilet, laundry or basement floor drain in Winnipeg? Cleared same-day, 24/7, flat price approved before we start. +1 (204) 399-4413.',
+  title: 'Drain Cleaning Services Winnipeg | Clogged Drains 24/7',
+  description: 'Drain cleaning services in Winnipeg: clogged kitchen, bathroom, toilet, laundry and basement floor drains cleared same-day, 24/7, flat price first.',
   alternates: { canonical: `${baseUrl}/drain-cleaning-winnipeg` },
   openGraph: {
-    title: 'Clogged Drain Cleaning Winnipeg | Unclog Drains 24/7',
-    description: 'Clogged kitchen, bathroom, toilet, laundry or basement floor drain in Winnipeg? Cleared same-day, 24/7, flat price approved before we start. +1 (204) 399-4413.',
+    title: 'Drain Cleaning Services Winnipeg | Clogged Drains 24/7',
+    description: 'Drain cleaning services in Winnipeg: clogged kitchen, bathroom, toilet, laundry and basement floor drains cleared same-day, 24/7, flat price first.',
     url: `${baseUrl}/drain-cleaning-winnipeg`,
     siteName: 'Pro Drain Cleaning',
     images: [{ url: "https://prodraincleaning.ca/assets/images/og/og-drain-cleaning-winnipeg.jpg", width: 1200, height: 630, alt: 'Drain cleaning service in Winnipeg' }],
@@ -186,7 +186,7 @@ export default function DrainCleaningWinnipegPage() {
                 Clogged Drain Cleaning in Winnipeg — Kitchen, Bathroom, Floor &amp; Main Drains Unclogged 24/7
               </h1>
               <p className="text-xl leading-relaxed mb-8" style={{ color: 'rgba(255,255,255,0.88)' }}>
-                If water is standing in your sink, pooling around your feet in the shower, or backing up out of a floor drain, you don&apos;t need a lecture about pipes — you need it gone. Same-day service across Winnipeg, Selkirk, St. Norbert and everywhere within 100 km, at any hour, with a flat price you approve before we start.
+                If water is standing in your sink, pooling around your feet in the shower, or backing up out of a floor drain, you don&apos;t need a lecture about pipes — you need it gone. Same-day drain and pipe cleaning across Winnipeg, Selkirk, St. Norbert and everywhere within 100 km, at any hour, with a flat price you approve before we start.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 mb-5">
                 <PhoneLink className="btn-primary shimmer-btn text-base">
@@ -211,12 +211,12 @@ export default function DrainCleaningWinnipegPage() {
         {/* Intro block */}
         <section className="section-padding" style={{ backgroundColor: 'var(--white)' }}>
           <div className="container-wide max-w-4xl mx-auto">
-            <h2 className="mb-5" style={{ color: 'var(--navy-900)' }}>Every Drain. Every Blockage. One Call.</h2>
+            <h2 className="mb-5" style={{ color: 'var(--navy-900)' }}>Drain Cleaning Services for Every Drain and Every Blockage</h2>
             <p className="text-lg leading-relaxed mb-4" style={{ color: 'var(--muted)' }}>
               Pro Drain Cleaning clears every drain in a Winnipeg property: kitchen sinks, bathroom sinks, bathtubs, showers, toilets, laundry lines, <Link href="/basement-floor-drain-cleaning-winnipeg" style={{ color: 'var(--brand-700)' }}>basement floor drains</Link> and <Link href="/main-sewer-line-unclogging-winnipeg" style={{ color: 'var(--brand-700)' }}>main sewer lines</Link>. We use the right tool for the pipe — a properly sized <Link href="/glossary#auger" style={{ color: 'var(--brand-700)' }}>auger</Link> for a sudden blockage, high-pressure <Link href="/glossary#hydro-jetting" style={{ color: 'var(--brand-700)' }}>hydro jetting</Link> when the pipe wall is coated, and an HD camera when the line keeps failing and nobody has explained why.
             </p>
             <p className="text-lg leading-relaxed" style={{ color: 'var(--muted)' }}>
-              Same-day service across Winnipeg, Selkirk, St. Norbert and everywhere within 100 km, at any hour, with a flat price you approve before we start.
+              Same-day drain and pipe cleaning across Winnipeg, Selkirk, St. Norbert and everywhere within 100 km, at any hour, with a flat price you approve before we start. If several fixtures are backing up at once, that is a main line job: see <Link href="/main-sewer-line-unclogging-winnipeg" className="underline" style={{ color: 'var(--brand-700)' }}>sewer line cleaning in Winnipeg</Link>.
             </p>
             <h3 className="font-700 text-lg mt-8 mb-2" style={{ color: 'var(--navy-900)', fontWeight: 700 }}>Do you offer kitchen drain cleaning services in Winnipeg?</h3>
             <p className="text-base leading-relaxed" style={{ color: 'var(--muted)' }}>
