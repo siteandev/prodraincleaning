@@ -5,6 +5,7 @@ import Link from 'next/link';
 import AnnouncementBar from '@/components/AnnouncementBar';
 import Header from '@/components/Header';
 import FinalCTABand from '@/components/FinalCTABand';
+import GoogleReviews from '@/components/GoogleReviews';
 import Footer from '@/components/Footer';
 import MobileActionBar from '@/components/MobileActionBar';
 
@@ -28,6 +29,8 @@ const basePosts: Record<string, BlogPost> = {
     serviceLinkText: 'professional drain cleaning in Winnipeg',
     relatedSlugs: ['tree-roots-sewer-line-winnipeg', 'sewer-camera-inspection-before-buying-house', 'restaurant-grease-trap-line-cleaning'],
     faqs: [
+      { q: 'Do plumbers in Winnipeg charge by the hour?', a: 'Many plumbers charge an hourly rate plus a call-out fee, so a slow job costs more. We price by the job: a range on the phone and a flat price on site before any work starts.' },
+      { q: 'How much does it typically cost to unclog a drain?', a: 'Unclogging one sink, tub or toilet is the lowest-cost call. A kitchen line full of grease costs more, and a main drain or sewer line costs the most. Call +1 (204) 399-4413 with the symptoms for a range, confirmed as a flat price before we start.' },
       { q: 'What is the average cost of drain cleaning in Winnipeg?', a: 'Drain cleaning costs in Winnipeg vary significantly by service type. A single fixture drain (bathroom sink, shower, tub) typically costs less than a main sewer line clearing. Call +1 (204) 399-4413 for an upfront quote before we start any work.' },
       { q: 'Is emergency drain cleaning more expensive?', a: 'Emergency and after-hours calls may carry a different rate than standard daytime service. We give you the price before we start, even at 3 a.m.' },
       { q: 'Does hydro jetting cost more than snaking?', a: 'Hydro jetting typically costs more than snaking because it requires specialized equipment and takes longer — but it also delivers a more thorough result. For repeat clogs and grease lines, jetting is more cost-effective over time because it actually removes the blockage rather than just punching through it.' },
@@ -1916,6 +1919,10 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                     ))}
                   </ul>
                 </div>
+
+                {slug === 'drain-cleaning-winnipeg-cost-guide' && (
+                  <GoogleReviews set="cost" heading="What Winnipeg Customers Say About Our Pricing" compact />
+                )}
 
                 {/* FAQ */}
                 <div className="mt-12" id="faq">

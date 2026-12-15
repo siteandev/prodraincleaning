@@ -1,5 +1,6 @@
 'use client';
 import React, { useState, useEffect } from 'react';
+import GoogleReviews from '@/components/GoogleReviews';
 import Link from 'next/link';
 import AnnouncementBar from '@/components/AnnouncementBar';
 import Header from '@/components/Header';
@@ -37,6 +38,7 @@ const tocItems = [
 
 
 const faqs = [
+{ q: 'How much does emergency drain unblocking cost?', a: 'It depends on which drain is blocked, the time of day and what is causing it. We tell you the price on the phone and confirm it before any work starts, day or night.' },
 {
   q: 'Is it actually a real person who answers, day or night?',
   a: 'Yes. No answering service, no callback queue — as a true 24 hour plumber, call or WhatsApp +1 (204) 399-4413 and a technician picks up, every hour of every day.'
@@ -882,6 +884,7 @@ export default function EmergencyDrainPillarPost() {
                 </div>
 
                 {/* FAQ Section */}
+                <GoogleReviews set="emergencyGuide" heading="Emergency Call Reviews From Winnipeg Customers" compact />
                 <div id="faq" className="scroll-mt-24 mt-12">
                   <h2 className="mb-6">Frequently Asked Questions</h2>
                   <div className="flex flex-col gap-3">

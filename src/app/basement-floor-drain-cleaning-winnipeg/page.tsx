@@ -5,6 +5,7 @@ import AnnouncementBar from '@/components/AnnouncementBar';
 import Header from '@/components/Header';
 import TrustStrip from '@/components/TrustStrip';
 import ServiceAreaStrip from '@/components/ServiceAreaStrip';
+import GoogleReviews from '@/components/GoogleReviews';
 import FinalCTABand from '@/components/FinalCTABand';
 import Footer from '@/components/Footer';
 import MobileActionBar from '@/components/MobileActionBar';
@@ -95,6 +96,9 @@ const D = {
   ],
   "faqH2": "Basement Floor Drain Questions, Answered",
   "faqs": [
+    {"q": "How often should a basement floor drain be cleaned?", "a": "Only when it shows signs: slow draining, gurgling, a sewer smell or water coming up. Keep water in the trap so it does not dry out, and check it before spring melt. If it backs up more than once, have the line checked on camera."},
+    {"q": "How much does it cost to unclog a basement floor drain?", "a": "Because the floor drain sits close to the main line, it is usually priced like a main drain job rather than a single sink. We give you a range on the phone and a flat price on site before we start."},
+    {"q": "What is the drain in your basement floor called?", "a": "A floor drain. It connects to your home's main sewer line through a trap, and many Winnipeg homes also have a backwater valve on that line to stop sewage flowing back in."},
     {
       "q": "Do I need professional drain cleaning for basement backups?",
       "a": "Usually, yes. If water is coming up through the floor drain, several fixtures are slow, or it smells like sewage, the blockage is typically in the main line past the floor drain, which a plunger or small snake cannot reach."
@@ -398,6 +402,7 @@ export default function Page() {
           </div>
         </section>
 
+        <GoogleReviews set="basement" heading="Drain Cleaning Reviews From Winnipeg Customers" />
         <FinalCTABand />
       </main>
 

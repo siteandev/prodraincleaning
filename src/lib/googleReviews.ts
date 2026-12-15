@@ -90,4 +90,10 @@ export const reviewSets = {
   emergency: ['bryan', 'grace', 'cory'],
   sewer: ['troy', 'phresh', 'curtis'],
   sump: ['caroline', 'laura', 'mario'],
+  plumbing: ['mario', 'avery'],
+  commercial: ['curtis', 'grace'],
+  basement: ['khk', 'troy'],
+  sumpInstall: ['caroline', 'cory'],
+  cost: ['khk', 'nicole'],
+  emergencyGuide: ['bryan', 'grace'],
 } as const;

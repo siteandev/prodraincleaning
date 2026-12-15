@@ -10,6 +10,14 @@ export interface FAQItem {
 
 export const faqs: FAQItem[] = [
   {
+    question: 'How much does it cost to unclog a drain in Winnipeg?',
+    answer: 'It depends on the drain. One sink, tub or toilet is the lowest-cost call; a grease-filled kitchen line costs more; a main drain or sewer line costs the most. You get a range on the phone and a flat price before work starts.',
+  },
+  {
+    question: 'What is the biggest cause of blocked drains in Winnipeg?',
+    answer: 'Grease in kitchen lines, hair and soap in bathroom drains, and wipes in toilets. For main sewer lines in Winnipeg, tree roots getting into older clay and cast iron pipe are the most common cause.',
+  },
+  {
     question: 'What is Pro Drain Cleaning and who is it best for?',
     answer: 'Pro Drain Cleaning is a 24/7 drain cleaning and emergency plumbing service in Winnipeg, Selkirk, St. Norbert and within 100 km of Winnipeg. We serve homeowners, landlords, restaurants, realtors, builders and property managers who need fast, upfront-priced drain cleaning, sewer line unclogging, hydro jetting and camera inspections. We specialize in drains and sewers only — not a sideline between furnace calls.'
   },

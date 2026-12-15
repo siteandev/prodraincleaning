@@ -70,6 +70,21 @@ const faqSchema = {
   mainEntity: [
     {
       '@type': 'Question',
+      name: 'What is the best way to clean a sewer line?',
+      acceptedAnswer: { '@type': 'Answer', text: 'A full-size cable machine with a root-cutting head run from the cleanout, followed by a camera inspection to prove the line is clear and show why it blocked. Chemicals do not clear roots and can damage older pipe.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'What is sewer cleaning called?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Usually sewer line cleaning, main line cleaning or sewer rodding. When roots are cut out with a cable machine it is often called rooting.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'What can I pour down my sewer line to unclog it?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Nothing that will reliably clear a main line. Chemical cleaners will not cut roots or move wipes and grease, and they can damage older cast iron and clay pipe. Stop using water and get the line cleared.' },
+    },
+    {
+      '@type': 'Question',
       name: 'How do I know if it\'s my main line or just one drain?',
       acceptedAnswer: { '@type': 'Answer', text: 'The clearest sign is multiple fixtures backing up at the same time — especially on the lowest floor. If your toilet gurgles when you run the sink, or the bathtub fills when you flush, the blockage is in the main line. Stop all water use and call us.' },
     },
@@ -301,6 +316,9 @@ export default function SewerLineUncloggingPage() {
             <h2 className="text-center mb-10" style={{ color: 'var(--navy-900)' }}>Main Sewer Line Questions, Answered</h2>
             <div className="flex flex-col gap-3">
               {[
+                { q: 'What is the best way to clean a sewer line?', a: 'A full-size cable machine with a root-cutting head run from the cleanout, followed by a camera inspection to prove the line is clear and show why it blocked. Chemicals do not clear roots and can damage older pipe.' },
+                { q: 'What is sewer cleaning called?', a: 'Usually sewer line cleaning, main line cleaning or sewer rodding. When roots are cut out with a cable machine it is often called rooting.' },
+                { q: 'What can I pour down my sewer line to unclog it?', a: 'Nothing that will reliably clear a main line. Chemical cleaners will not cut roots or move wipes and grease, and they can damage older cast iron and clay pipe. Stop using water and get the line cleared.' },
                 {
                   q: 'How do I know if it\'s my main line or just one drain?',
                   a: 'The clearest sign is multiple fixtures backing up at the same time — especially on the lowest floor. If your toilet gurgles when you run the sink, or the bathtub fills when you flush, the blockage is in the main line. Stop all water use and call us.',

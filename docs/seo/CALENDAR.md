@@ -110,3 +110,8 @@ Method: GSC last 28 days, top-impression queries at position ~20-67, each filter
 | commercial drain cleaning (234, 39) | /restaurant-commercial-drain-cleaning-winnipeg (39) | Title restores exact phrase "Commercial Drain Cleaning Winnipeg \| Grease Lines 24/7"; H2 "Commercial Drain Cleaning Services..." |
 
 Skipped: hydro jetting (139, 41) - owner does not offer it. Re-check these 20 queries on ~5 Jan 2027.
+
+## Done on 16 Dec 2026: "People also ask" answers + reviews on every top page
+
+- Pulled Google's "People also ask" questions (google.ca, 16 Dec) for the 20 striking-distance queries and answered 29 of them as FAQs on the page that ranks for each query, in the visible FAQ list and the FAQPage schema: sump pump repair (5), sump pump installation (2), drain cleaning (4), emergency (4), plumbing (3), commercial (3), sewer (3), basement floor drain (3), emergency guide (1), cost guide (2), homepage (2). Answers lead with the direct answer; no dollar figures; no jetting claims. Skipped off-topic PAA (duct cleaning, City sewer charge, "135 rule").
+- Real Google reviews (2 per page) added to plumbing, commercial, basement floor drain, sump pump installation, the emergency guide and the cost guide (compact variant inside posts). Home and the 4 main service pages already had them (14 Dec). Still no Review/AggregateRating schema.

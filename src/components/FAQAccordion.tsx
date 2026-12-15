@@ -56,6 +56,18 @@ export default function FAQAccordion({ items, id = 'faq' }: FAQAccordionProps) {
 
 export const homepageFAQItems: FAQItem[] = [
   {
+    question: 'How much does it cost to unclog a drain in Winnipeg?',
+    answer: (
+      <p>It depends on the drain. One sink, tub or toilet is the lowest-cost call; a grease-filled kitchen line costs more; a main drain or sewer line costs the most. You get a range on the phone and a flat price before we start. See our <Link href="/blog/drain-cleaning-winnipeg-cost-guide" className="underline font-600" style={{ color: 'var(--brand-700)', fontWeight: 600 }}>drain cleaning cost guide for Winnipeg</Link>.</p>
+    ),
+  },
+  {
+    question: 'What is the biggest cause of blocked drains in Winnipeg?',
+    answer: (
+      <p>Grease in kitchen lines, hair and soap in bathroom drains, and wipes in toilets. For main sewer lines in Winnipeg, tree roots getting into older clay and cast iron pipe are the most common cause.</p>
+    ),
+  },
+  {
     question: 'Do you really answer 24/7?',
     answer: (
       <p>Yes. Nights, weekends, statutory holidays and −35°C January mornings. Call or WhatsApp <Link href="tel:+12043994413" className="underline font-600" style={{ color: 'var(--orange-600)', fontWeight: 600 }}>+1 (204) 399-4413</Link> and a technician answers — it isn&apos;t an answering service that takes a message and calls you back in the morning.</p>

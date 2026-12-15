@@ -103,6 +103,26 @@ const faqSchema = {
   mainEntity: [
     {
       '@type': 'Question',
+      name: 'Are blocked drains an emergency?',
+      acceptedAnswer: { '@type': 'Answer', text: 'They are when sewage is coming up a floor drain, tub or toilet, when water is rising and will not stop, or when every drain in the house is backing up. A single slow sink can usually wait for a daytime visit.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'How much does it cost to call an emergency plumber in Winnipeg?',
+      acceptedAnswer: { '@type': 'Answer', text: 'After-hours calls can cost more than a daytime visit. We tell you the price on the phone and confirm it before any work starts, even at 3 a.m.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'How do I unclog a drain right now?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Stop running water to that drain. Try a plunger with a good seal, or pull the trap under a sink if you are comfortable doing it. Do not pour chemicals into standing water. If several drains back up together, it is the main line: stop using water and call.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'What is the normal call-out charge for a plumber?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Call-out and after-hours charges vary by company, so ask before anyone drives out. We tell you on the phone what the visit will cost and confirm the full price on site before any work starts.' },
+    },
+    {
+      '@type': 'Question',
       name: 'Do you charge more for emergency and after-hours calls?',
       acceptedAnswer: {
         '@type': 'Answer',
@@ -191,6 +211,10 @@ const relatedServices = [
 ];
 
 const faqItems = [
+  { q: 'Are blocked drains an emergency?', a: 'They are when sewage is coming up a floor drain, tub or toilet, when water is rising and will not stop, or when every drain in the house is backing up. A single slow sink can usually wait for a daytime visit.' },
+  { q: 'How much does it cost to call an emergency plumber in Winnipeg?', a: 'After-hours calls can cost more than a daytime visit. We tell you the price on the phone and confirm it before any work starts, even at 3 a.m.' },
+  { q: 'How do I unclog a drain right now?', a: 'Stop running water to that drain. Try a plunger with a good seal, or pull the trap under a sink if you are comfortable doing it. Do not pour chemicals into standing water. If several drains back up together, it is the main line: stop using water and call.' },
+  { q: 'What is the normal call-out charge for a plumber?', a: 'Call-out and after-hours charges vary by company, so ask before anyone drives out. We tell you on the phone what the visit will cost and confirm the full price on site before any work starts.' },
   {
     q: 'Do you charge more for emergency and after-hours calls?',
     a: 'We give you a flat price before starting work in all cases, even at 3 a.m. Emergency and after-hours calls are priced upfront — you approve the number before we start.',

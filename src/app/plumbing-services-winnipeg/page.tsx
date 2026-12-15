@@ -5,6 +5,7 @@ import AnnouncementBar from '@/components/AnnouncementBar';
 import Header from '@/components/Header';
 import TrustStrip from '@/components/TrustStrip';
 import ServiceAreaStrip from '@/components/ServiceAreaStrip';
+import GoogleReviews from '@/components/GoogleReviews';
 import FinalCTABand from '@/components/FinalCTABand';
 import Footer from '@/components/Footer';
 import MobileActionBar from '@/components/MobileActionBar';
@@ -91,6 +92,21 @@ const faqSchema = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
   mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'What is the most common plumbing repair?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Clogged drains and toilets top the list, then leaking faucets and pipes and running toilets. In Winnipeg, sump pump failures in spring and frozen pipes in winter are close behind.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'Who fixes pipes and plumbing?',
+      acceptedAnswer: { '@type': 'Answer', text: 'A plumber, or a plumbing and drain company like Pro Drain Cleaning. We handle leak detection, pipe and water line repair, faucets, toilets and backwater valves across Winnipeg, 24/7.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'How much does a plumber charge in Winnipeg?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Many plumbers charge by the hour plus a call-out fee. We give you a price for the job on the phone and confirm it on site before any work starts, so you know the number first.' },
+    },
     {
       '@type': 'Question',
       name: 'Do you do plumbing as well as drains?',
@@ -182,6 +198,9 @@ const relatedServices = [
 ];
 
 const faqItems = [
+  { q: 'What is the most common plumbing repair?', a: 'Clogged drains and toilets top the list, then leaking faucets and pipes and running toilets. In Winnipeg, sump pump failures in spring and frozen pipes in winter are close behind.' },
+  { q: 'Who fixes pipes and plumbing?', a: 'A plumber, or a plumbing and drain company like Pro Drain Cleaning. We handle leak detection, pipe and water line repair, faucets, toilets and backwater valves across Winnipeg, 24/7.' },
+  { q: 'How much does a plumber charge in Winnipeg?', a: 'Many plumbers charge by the hour plus a call-out fee. We give you a price for the job on the phone and confirm it on site before any work starts, so you know the number first.' },
   {
     q: 'Do you do plumbing as well as drains?',
     a: "Yes. Clearing drains is what we're known for, but we also handle the plumbing repairs and installations that go with them: faucets, toilets, garbage disposals, leak detection, pipe and water line repair, sump pumps, backwater valves, new drain installation and frozen pipe thawing.",
@@ -569,6 +588,7 @@ export default function PlumbingServicesWinnipegPage() {
           </div>
         </section>
 
+        <GoogleReviews set="plumbing" heading="Plumbing Repair Reviews From Winnipeg Customers" />
         <FinalCTABand />
       </main>
 

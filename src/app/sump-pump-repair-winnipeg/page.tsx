@@ -89,6 +89,31 @@ const faqSchema = {
   mainEntity: [
     {
       '@type': 'Question',
+      name: 'Can a sump pump be repaired?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Often, yes. A stuck or failed float switch, a bad check valve, a clogged intake screen or a tripped breaker can usually be fixed on the spot. If the motor has burned out, or the pump is over about 10 years old, replacement is normally the better value, and we tell you which on the visit.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'What is the average life expectancy of a sump pump?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Most sump pumps last roughly 7 to 10 years. Pumps that run often, like many in Winnipeg during spring melt, tend to wear out sooner. If yours is near that age, test it before spring.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'Do you call a plumber to fix a sump pump?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Yes. A plumber or a drain and plumbing company like Pro Drain Cleaning repairs and replaces sump pumps. We service sump pumps across Winnipeg 24/7: call +1 (204) 399-4413.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'What should I do if my sump pump fails?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Check the breaker and that the pump is plugged in, then lift the float to see if it starts. If water is rising in the pit, stop running water in the house, move things off the basement floor and call us 24/7 at +1 (204) 399-4413.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'How often should a sump pump be serviced?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Test it every few months, and once a year have the float switch, check valve, discharge line and intake screen checked. In Winnipeg the best time is February or early March, before spring melt.' },
+    },
+    {
+      '@type': 'Question',
       name: "How much does sump pump repair cost in Winnipeg?",
       acceptedAnswer: { '@type': 'Answer', text: "It depends on what failed — a float switch, check valve, impeller or the motor itself. We diagnose the pump first and give you a flat price before any work starts, so you approve the number before we begin. Call +1 (204) 399-4413 for same-day service." },
     },
@@ -138,6 +163,11 @@ const relatedServices = [
 ];
 
 const faqItems = [
+  { q: 'Can a sump pump be repaired?', a: 'Often, yes. A stuck or failed float switch, a bad check valve, a clogged intake screen or a tripped breaker can usually be fixed on the spot. If the motor has burned out, or the pump is over about 10 years old, replacement is normally the better value, and we tell you which on the visit.' },
+  { q: 'What is the average life expectancy of a sump pump?', a: 'Most sump pumps last roughly 7 to 10 years. Pumps that run often, like many in Winnipeg during spring melt, tend to wear out sooner. If yours is near that age, test it before spring.' },
+  { q: 'Do you call a plumber to fix a sump pump?', a: 'Yes. A plumber or a drain and plumbing company like Pro Drain Cleaning repairs and replaces sump pumps. We service sump pumps across Winnipeg 24/7: call +1 (204) 399-4413.' },
+  { q: 'What should I do if my sump pump fails?', a: 'Check the breaker and that the pump is plugged in, then lift the float to see if it starts. If water is rising in the pit, stop running water in the house, move things off the basement floor and call us 24/7 at +1 (204) 399-4413.' },
+  { q: 'How often should a sump pump be serviced?', a: 'Test it every few months, and once a year have the float switch, check valve, discharge line and intake screen checked. In Winnipeg the best time is February or early March, before spring melt.' },
   { q: "How much does sump pump repair cost in Winnipeg?", a: "It depends on what failed — a float switch, check valve, impeller or the motor itself. We diagnose the pump first and give you a flat price before any work starts, so you approve the number before we begin. Call +1 (204) 399-4413 for same-day service." },
   { q: "Should I repair or replace my sump pump?", a: "If the pump is relatively new and the problem is a single part such as the float switch or check valve, repair usually makes sense. If the pump is over 10 years old, failing repeatedly, or undersized for your pit, replacement is normally the better value. We'll tell you which on the visit." },
   { q: "Do you install new sump pumps in Winnipeg?", a: "Yes. We install pedestal and submersible sump pumps, battery backup systems and combination units across Winnipeg, Selkirk, St. Norbert and 100 km around, and can usually assess and install the right pump in one visit." },

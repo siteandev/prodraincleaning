@@ -5,6 +5,7 @@ import AnnouncementBar from '@/components/AnnouncementBar';
 import Header from '@/components/Header';
 import TrustStrip from '@/components/TrustStrip';
 import ServiceAreaStrip from '@/components/ServiceAreaStrip';
+import GoogleReviews from '@/components/GoogleReviews';
 import FinalCTABand from '@/components/FinalCTABand';
 import Footer from '@/components/Footer';
 import MobileActionBar from '@/components/MobileActionBar';
@@ -67,6 +68,21 @@ const faqSchema = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
   mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'How often should commercial drains be cleaned?',
+      acceptedAnswer: { '@type': 'Answer', text: 'It depends on use. Busy restaurant grease lines usually need it every one to three months; floor drains and washroom lines in offices and retail are often fine once or twice a year. We set the schedule from what we find in the line.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'How do professionals clean commercial drains?',
+      acceptedAnswer: { '@type': 'Answer', text: 'With commercial-grade cable machines sized to the line, and a camera check afterwards to confirm it is clear. We schedule the work overnight or before you open so the business keeps running.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'How much does professional commercial drain cleaning cost?',
+      acceptedAnswer: { '@type': 'Answer', text: 'It depends on the line, its length, access and how much build-up there is. We quote a flat price before work starts, and scheduled maintenance usually costs less than an emergency call during service.' },
+    },
     {
       '@type': 'Question',
       name: 'How often should a restaurant jet its grease line?',
@@ -282,6 +298,9 @@ export default function CommercialDrainCleaningPage() {
             <h2 className="text-center mb-10" style={{ color: 'var(--navy-900)' }}>Commercial Drain Questions, Answered</h2>
             <div className="flex flex-col gap-3">
               {[
+                { q: 'How often should commercial drains be cleaned?', a: 'It depends on use. Busy restaurant grease lines usually need it every one to three months; floor drains and washroom lines in offices and retail are often fine once or twice a year. We set the schedule from what we find in the line.' },
+                { q: 'How do professionals clean commercial drains?', a: 'With commercial-grade cable machines sized to the line, and a camera check afterwards to confirm it is clear. We schedule the work overnight or before you open so the business keeps running.' },
+                { q: 'How much does professional commercial drain cleaning cost?', a: 'It depends on the line, its length, access and how much build-up there is. We quote a flat price before work starts, and scheduled maintenance usually costs less than an emergency call during service.' },
                 {
                   q: 'How often should a restaurant jet its grease line?',
                   a: 'For a high-volume kitchen, monthly to quarterly. For a moderate-volume kitchen, quarterly. The right frequency depends on your menu, volume, and grease trap pump-out schedule. We\'ll assess your system and recommend a program that matches your actual usage.',
@@ -374,6 +393,7 @@ export default function CommercialDrainCleaningPage() {
           </div>
         </section>
 
+        <GoogleReviews set="commercial" heading="What Winnipeg Customers Say on Google" />
         <FinalCTABand />
       </main>
 

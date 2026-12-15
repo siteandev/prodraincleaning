@@ -5,6 +5,7 @@ import AnnouncementBar from '@/components/AnnouncementBar';
 import Header from '@/components/Header';
 import TrustStrip from '@/components/TrustStrip';
 import ServiceAreaStrip from '@/components/ServiceAreaStrip';
+import GoogleReviews from '@/components/GoogleReviews';
 import FinalCTABand from '@/components/FinalCTABand';
 import Footer from '@/components/Footer';
 import MobileActionBar from '@/components/MobileActionBar';
@@ -95,6 +96,8 @@ const D = {
   ],
   "faqH2": "Sump Pump Installation Questions, Answered",
   "faqs": [
+    {"q": "How much does it cost to install a sump pump in Winnipeg?", "a": "It depends on whether a pit already exists, the pump type (pedestal or submersible), whether you add a battery backup, and how far the discharge line has to run. We look first and give you a flat price before any work starts."},
+    {"q": "Who is the best person to install a sump pump?", "a": "A plumber or drain specialist who sizes the pump to your pit and inflow, fits a check valve, and runs the discharge line away from the foundation so it will not freeze. That setup, not just the pump, is what keeps a basement dry."},
     {
       "q": "Pedestal or submersible sump pump: which is better?",
       "a": "For most finished basements with a standard pit, a submersible pump is the better fit because it is quieter and sits out of the way. A pedestal pump is easier to service and suits narrow or shallow pits. We look at your pit and your water and recommend one."
@@ -412,6 +415,7 @@ export default function Page() {
           </div>
         </section>
 
+        <GoogleReviews set="sumpInstall" heading="What Winnipeg Customers Say on Google" />
         <FinalCTABand />
       </main>
 

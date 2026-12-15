@@ -79,6 +79,26 @@ const faqSchema = {
   mainEntity: [
   {
     '@type': 'Question',
+    name: 'Why is drain cleaning so expensive?',
+    acceptedAnswer: { '@type': 'Answer', text: 'You are paying for the right machine, a trained technician available 24/7, and getting it done properly once. A cheap clear that only punches a hole through the clog usually means a second call. We give you a flat price before we start, so there are no surprises.' },
+  },
+  {
+    '@type': 'Question',
+    name: 'What is the best way to clean my drains?',
+    acceptedAnswer: { '@type': 'Answer', text: 'For a slow sink or tub, pull the stopper, remove the hair and flush with hot water. Use a plunger for a clog. Skip chemical drain cleaners, which can damage older pipes. If it keeps coming back or more than one drain is slow, it needs a cable machine.' },
+  },
+  {
+    '@type': 'Question',
+    name: 'What is the biggest cause of blocked drains?',
+    acceptedAnswer: { '@type': 'Answer', text: 'Grease and food in kitchen lines, hair and soap in bathroom drains, and wipes in toilets. In Winnipeg main lines, tree roots getting into older clay and cast iron pipe are the most common cause.' },
+  },
+  {
+    '@type': 'Question',
+    name: 'How do professionals clean drains?',
+    acceptedAnswer: { '@type': 'Answer', text: 'With a motorised cable machine (an auger) fitted with a cutting head sized to the pipe, run in through the fixture or a cleanout. For a line that keeps failing, a sewer camera shows what is actually causing it.' },
+  },
+  {
+    '@type': 'Question',
     name: 'How much does drain cleaning cost in Winnipeg?',
     acceptedAnswer: { '@type': 'Answer', text: 'It depends on the drain, the access point, and the blockage type. A bathroom sink clog and a main sewer line with root intrusion are very different jobs. We give you a realistic range on the phone, then a firm flat price in writing on site before we start. You approve it first.' }
   },
@@ -320,6 +340,10 @@ export default function DrainCleaningWinnipegPage() {
             <h2 className="text-center mb-10" style={{ color: 'var(--navy-900)' }}>Drain Cleaning Questions, Answered</h2>
             <div className="flex flex-col gap-3">
               {[
+              { q: 'Why is drain cleaning so expensive?', a: 'You are paying for the right machine, a trained technician available 24/7, and getting it done properly once. A cheap clear that only punches a hole through the clog usually means a second call. We give you a flat price before we start, so there are no surprises.' },
+              { q: 'What is the best way to clean my drains?', a: 'For a slow sink or tub, pull the stopper, remove the hair and flush with hot water. Use a plunger for a clog. Skip chemical drain cleaners, which can damage older pipes. If it keeps coming back or more than one drain is slow, it needs a cable machine.' },
+              { q: 'What is the biggest cause of blocked drains?', a: 'Grease and food in kitchen lines, hair and soap in bathroom drains, and wipes in toilets. In Winnipeg main lines, tree roots getting into older clay and cast iron pipe are the most common cause.' },
+              { q: 'How do professionals clean drains?', a: 'With a motorised cable machine (an auger) fitted with a cutting head sized to the pipe, run in through the fixture or a cleanout. For a line that keeps failing, a sewer camera shows what is actually causing it.' },
               {
                 q: 'How much does drain cleaning cost in Winnipeg?',
                 a: 'It depends on the drain, the access point, and the blockage type. A bathroom sink clog and a main sewer line with root intrusion are very different jobs. We give you a realistic range on the phone, then a firm flat price in writing on site before we start. You approve it first.'
