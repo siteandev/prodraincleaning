@@ -11,7 +11,7 @@
  */
 
 /** Apps Script web app that appends one row per tap to the "Taps" sheet. Empty = logging off. */
-export const TAPS_ENDPOINT = '';
+export const TAPS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbz9qTFpQcwAa614329vshNskiimYMen8xRDCBpNMJ1Ra-OpdBgU1jChYkJfK7JTlMqSPQ/exec';
 
 export type VisitSource = 'google_ads' | 'google_search' | 'other_site' | 'direct';
 
