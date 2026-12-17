@@ -2,7 +2,7 @@
  * Lead-source tracking with no paid tools.
  *
  * 1. WhatsApp: every wa.me link gets a first line that says where the visitor
- *    came from ("Hi, I found you on Google." / "Hi, I saw your ad on Google."),
+ *    came from ("Hi, I found your website on Google." / "Hi, I saw your ad on Google."),
  *    so the owner can see SEO vs ads leads straight in his WhatsApp chats.
  * 2. Taps: every call or WhatsApp tap is logged as one row in a Google Sheet
  *    (separate Apps Script web app, NOT the lead-form endpoint, so the owner
@@ -44,7 +44,7 @@ export function captureVisitSource(): VisitSource {
 }
 
 const OPENERS: Record<VisitSource, string> = {
-  google_search: 'Hi, I found you on Google.',
+  google_search: 'Hi, I found your website on Google.',
   google_ads: 'Hi, I saw your ad on Google.',
   other_site: 'Hi, I found your website.',
   direct: 'Hi, I found your website.',
@@ -54,13 +54,11 @@ const OPENERS: Record<VisitSource, string> = {
 export function whatsappHrefWithSource(href: string, source: VisitSource): string {
   try {
     const url = new URL(href, window.location.origin);
-    const original = (url.searchParams.get('text') || '').trim();
-    if (original.startsWith('Hi, I found you') || original.startsWith('Hi, I saw your ad') || original.startsWith('Hi, I found your website')) {
-      return href; // already tagged (e.g. second tap)
-    }
-    const rest = original.replace(/^hi[,!.]?\s*/i, '').trim() || 'I need help with a drain.';
-    const restCap = rest.charAt(0).toUpperCase() + rest.slice(1);
-    url.searchParams.set('text', `${OPENERS[source]} ${restCap}`);
+    const opener = OPENERS[source];
+    const current = (url.searchParams.get('text') || '').trim();
+    if (Object.values(OPENERS).includes(current.replace(/\s+$/, ''))) return href; // already tagged
+    // Source line only: the visitor types their own problem (drain, plumbing, sump pump...)
+    url.searchParams.set('text', `${opener} `);
     return url.toString();
   } catch {
     return href;
