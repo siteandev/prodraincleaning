@@ -1,6 +1,7 @@
 'use client';
 import { useEffect } from 'react';
 import { usePathname } from 'next/navigation';
+import { captureVisitSource, whatsappHrefWithSource, logTap } from '@/lib/leadSource';
 
 declare global {
   interface Window {
@@ -130,6 +131,8 @@ export default function Analytics() {
     document.addEventListener('focusin', handleFocusin);
 
     // ── Link clicks: call / WhatsApp / email / service-area CTAs ───────────
+    captureVisitSource();
+
     const handleClick = (e: MouseEvent) => {
       const target = e.target as HTMLElement;
       const link = target.closest('a');
@@ -139,6 +142,9 @@ export default function Analytics() {
 
       // Phone call
       if (href.startsWith('tel:')) {
+        logTap('call', captureVisitSource(), {
+          location: link.closest('[data-ga-location]')?.getAttribute('data-ga-location') || 'page',
+        });
         pushEvent('click_call', {
           phone: href.replace('tel:', ''),
           page_path: pathname,
@@ -151,6 +157,12 @@ export default function Analytics() {
 
       // WhatsApp
       if (href.includes('wa.me')) {
+        const visitSource = captureVisitSource();
+        // Pre-filled message opens with where they found us ("Hi, I found you on Google.")
+        link.setAttribute('href', whatsappHrefWithSource(href, visitSource));
+        logTap('whatsapp', visitSource, {
+          location: link.closest('[data-ga-location]')?.getAttribute('data-ga-location') || 'page',
+        });
         pushEvent('click_whatsapp', {
           page_path: pathname,
           page_type: pageType,
