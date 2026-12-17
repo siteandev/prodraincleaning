@@ -58,8 +58,8 @@ export function whatsappHrefWithSource(href: string, source: VisitSource): strin
     const current = (url.searchParams.get('text') || '').trim();
     if (Object.values(OPENERS).includes(current.replace(/\s+$/, ''))) return href; // already tagged
     // Source line only: the visitor types their own problem (drain, plumbing, sump pump...)
-    url.searchParams.set('text', `${opener} `);
-    return url.toString();
+    // Build the query by hand: URLSearchParams writes spaces as "+", which some WhatsApp apps show literally
+    return `${url.origin}${url.pathname}?text=${encodeURIComponent(`${opener} `)}`;
   } catch {
     return href;
   }
