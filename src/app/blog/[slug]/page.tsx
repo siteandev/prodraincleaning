@@ -27,7 +27,7 @@ const basePosts: Record<string, BlogPost> = {
     quickAnswer: 'Drain cleaning in Winnipeg is priced by the job, not a single rate: unclogging one sink or toilet costs the least, a grease-coated kitchen line costs more, and main drain or sewer line cleaning costs the most because it needs a full-size machine, more time and often a camera. Call with the symptoms and a realistic range is given on the phone; a firm flat price is confirmed in writing on site, before any work starts.',
     serviceLink: '/',
     serviceLinkText: 'professional drain cleaning in Winnipeg',
-    relatedSlugs: ['tree-roots-sewer-line-winnipeg', 'sewer-camera-inspection-before-buying-house', 'restaurant-grease-trap-line-cleaning'],
+    relatedSlugs: ['tree-roots-sewer-line-winnipeg', 'sewer-camera-inspection-before-buying-house', 'restaurant-grease-trap-line-cleaning', 'how-to-choose-a-sewer-cleaning-company-winnipeg'],
     faqs: [
       { q: 'Do plumbers in Winnipeg charge by the hour?', a: 'Many plumbers charge an hourly rate plus a call-out fee, so a slow job costs more. We price by the job: a range on the phone and a flat price on site before any work starts.' },
       { q: 'How much does it typically cost to unclog a drain?', a: 'Unclogging one sink, tub or toilet is the lowest-cost call. A kitchen line full of grease costs more, and a main drain or sewer line costs the most. Call +1 (204) 399-4413 with the symptoms for a range, confirmed as a flat price before we start.' },
@@ -83,7 +83,9 @@ To unclog a single drain (one sink, tub, shower or [toilet](/toilet-unclogging-w
 
 If you have tried a plunger and the drain is still blocked, it is time to call. If multiple fixtures are backing up at once, stop using all water in the building and call immediately — that is a main sewer line problem, and every flush adds volume to a line that has nowhere to send it.
 
-In Winnipeg, Selkirk, Steinbach, and across the 100 km service area, we give you a realistic price range on the phone and a firm flat price in writing on site, before we start. Call +1 (204) 399-4413 any time — 24/7.`,
+In Winnipeg, Selkirk, Steinbach, and across the 100 km service area, we give you a realistic price range on the phone and a firm flat price in writing on site, before we start. Call +1 (204) 399-4413 any time — 24/7.
+
+Before you hire, run through [how to choose a sewer cleaning company in Winnipeg](/blog/how-to-choose-a-sewer-cleaning-company-winnipeg), and see [what changes the price of a sewer camera inspection](/blog/sewer-camera-inspection-cost-winnipeg-what-affects-price).`,
   },
   'signs-main-sewer-line-clogged': {
     title: '9 Signs Your Main Sewer Line Is Clogged (Not Just One Drain)',
@@ -97,7 +99,7 @@ In Winnipeg, Selkirk, Steinbach, and across the 100 km service area, we give you
     quickAnswer: 'Your main sewer line is clogged, not just one drain, when several fixtures act up together: the toilet gurgles when the sink drains, water comes up the basement floor drain, or the tub fills when you flush. One slow fixture is a branch-line clog; two or more on the lowest floor almost always means the main.',
     serviceLink: '/main-sewer-line-unclogging-winnipeg',
     serviceLinkText: 'main sewer line unclogging in Winnipeg',
-    relatedSlugs: ['tree-roots-sewer-line-winnipeg', 'sewer-backup-what-to-do', 'sewer-camera-inspection-before-buying-house', 'where-is-main-sewer-cleanout-winnipeg-house', 'toilet-flush-backs-up-into-bathtub-winnipeg', 'basement-drain-gurgling-when-toilet-flushes'],
+    relatedSlugs: ['tree-roots-sewer-line-winnipeg', 'sewer-backup-what-to-do', 'sewer-camera-inspection-before-buying-house', 'where-is-main-sewer-cleanout-winnipeg-house', 'toilet-flush-backs-up-into-bathtub-winnipeg', 'basement-drain-gurgling-when-toilet-flushes', 'drain-cleaning-specialist-vs-plumber-main-sewer-blockage-winnipeg'],
     faqs: [
       { q: 'Can a clogged main sewer line clear itself?', a: 'No. Water may slowly seep past a partial blockage, which makes it look better for a day, but the roots, grease or wipes stay and the next backup is usually worse. It needs to be cleared and, ideally, checked on camera.' },
       { q: 'How do I know if it is my main sewer line or just one drain?', a: 'The key indicator is multiple fixtures. If one drain is slow, it is probably a branch line problem. If your toilet, tub, and floor drain are all backing up at the same time — especially on the lowest floor — that is almost always the main sewer line.' },
@@ -145,7 +147,9 @@ This is not a symptom — it is a risk factor. Mature elms and maples in Winnipe
 
 **When to call a pro**
 
-Signs 1, 2, and 3 are emergencies. Stop using all water in the building and call +1 (204) 399-4413 immediately. Signs 4 through 9 are warnings — book a camera inspection before they become an emergency. We serve Winnipeg, Selkirk, Steinbach, and everywhere within 100 km, 24/7.`,
+Signs 1, 2, and 3 are emergencies. Stop using all water in the building and call +1 (204) 399-4413 immediately. Signs 4 through 9 are warnings — book a camera inspection before they become an emergency. We serve Winnipeg, Selkirk, Steinbach, and everywhere within 100 km, 24/7.
+
+Not sure who to call for a main line problem? See [drain cleaning specialist or plumber for a main sewer blockage](/blog/drain-cleaning-specialist-vs-plumber-main-sewer-blockage-winnipeg).`,
   },
   'tree-roots-sewer-line-winnipeg': {
     title: "Tree Roots in Your Sewer Line: A Common Winnipeg Drain Problem",
@@ -276,7 +280,7 @@ We serve Winnipeg, Selkirk, Steinbach, and surrounding communities 24/7. Emergen
     excerpt: 'Snaking makes a hole through the blockage. Jetting removes the blockage and cleans the pipe wall. Here is when each is the right call.',
     serviceLink: '/drain-cleaning-winnipeg#hydro-jet-drain-cleaning',
     serviceLinkText: 'hydro jet drain cleaning in Winnipeg',
-    relatedSlugs: ['drain-cleaning-winnipeg-cost-guide', 'kitchen-sink-keeps-clogging', 'restaurant-grease-trap-line-cleaning'],
+    relatedSlugs: ['drain-cleaning-winnipeg-cost-guide', 'kitchen-sink-keeps-clogging', 'restaurant-grease-trap-line-cleaning', 'is-hydro-jetting-safe-for-old-clay-cast-iron-sewer-pipes-winnipeg'],
     faqs: [
       { q: 'What is the difference between hydro jetting and snaking?', a: 'Snaking sends a rotating steel cable through the line to break through or pull out a blockage. Hydro jetting sends water at up to 4,000 PSI through a rotating nozzle that scours the pipe wall in every direction, removing the blockage and the build-up that caused it. Snaking makes a hole; jetting cleans the pipe.' },
       { q: 'When should I choose hydro jetting over snaking?', a: 'Choose jetting when the same drain has clogged more than once in the past year, when you have a kitchen or restaurant grease line, when there is root hair after cutting, or when you want the line genuinely restored rather than just opened. For a sudden single-fixture clog with no history, snaking is usually the right first call.' },
@@ -321,7 +325,9 @@ In Selkirk, Steinbach, and across the 100 km service area, the same principle ap
 
 **When to call a pro**
 
-If your drain has clogged more than once in the past year, or if you have a kitchen line that has never been properly cleaned, call us. We will tell you honestly whether snaking or jetting is the right call for your specific pipe. Call +1 (204) 399-4413 — 24/7 across Winnipeg and 100 km around.`,
+If your drain has clogged more than once in the past year, or if you have a kitchen line that has never been properly cleaned, call us. We will tell you honestly whether snaking or jetting is the right call for your specific pipe. Call +1 (204) 399-4413 — 24/7 across Winnipeg and 100 km around.
+
+Have an older home with clay tile or cast iron pipe? Read [whether hydro jetting is safe for old sewer pipes](/blog/is-hydro-jetting-safe-for-old-clay-cast-iron-sewer-pipes-winnipeg) before you decide.`,
   },
   'kitchen-sink-keeps-clogging': {
     title: 'Why Your Kitchen Sink Keeps Clogging (And How to Stop It for Good)',
@@ -592,7 +598,7 @@ If you have had a sewer backup, or if you are in an older Winnipeg neighbourhood
       'Yes, on most older Winnipeg homes. A standard home inspection does not look inside the sewer lateral that runs from the house to the City main. A camera inspection during the conditions period shows roots, sags, offset joints, cracks or a collapse, and gives you recorded footage to take back to the seller before you remove conditions.',
     serviceLink: '/sewer-camera-inspection-winnipeg',
     serviceLinkText: 'sewer camera inspection in Winnipeg',
-    relatedSlugs: ['tree-roots-sewer-line-winnipeg', 'drain-cleaning-winnipeg-cost-guide', 'hydro-jetting-vs-snaking'],
+    relatedSlugs: ['tree-roots-sewer-line-winnipeg', 'drain-cleaning-winnipeg-cost-guide', 'hydro-jetting-vs-snaking', 'sewer-camera-inspection-cost-winnipeg-what-affects-price'],
     faqs: [
       { q: 'How long does a sewer camera inspection take?', a: 'Typically under an hour for a standard residential line. We run the camera from the cleanout to the City connection, walk you through what we see on screen, and send you the recorded footage.' },
       { q: 'Do I need the seller\'s permission for a sewer camera inspection?', a: 'Yes — it is arranged like any other condition inspection, through your agent. It is a standard part of due diligence on older properties.' },
@@ -694,7 +700,9 @@ Pro Drain Cleaning provides sewer camera inspections for real estate transaction
 
 We send you the footage the same day. [Camera inspection costs](/blog/drain-cleaning-winnipeg-cost-guide) are straightforward, and we're happy to talk through what we found and what it means in plain language.
 
-Call +1 (204) 399-4413 or book online. We'll confirm your appointment time and work around your conditions timeline.`,
+Call +1 (204) 399-4413 or book online. We'll confirm your appointment time and work around your conditions timeline.
+
+Wondering what the inspection itself costs? See [what affects sewer camera inspection cost in Winnipeg](/blog/sewer-camera-inspection-cost-winnipeg-what-affects-price).`,
   },
   'restaurant-grease-trap-line-cleaning': {
     title: 'Restaurant Grease Line Cleaning: How Often Winnipeg Kitchens Really Need It',

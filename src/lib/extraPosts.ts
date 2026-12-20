@@ -570,4 +570,377 @@ A kitchen that gets heavy use is worth professional maintenance. Our guide on [h
 
 If the drain will not clear, or the problem is bigger than the sink, call Pro Drain Cleaning on +1 (204) 399-4413. We answer 24/7, including holidays, across Winnipeg and the surrounding 100 km. Learn more about [drain cleaning in Winnipeg](/).`,
   },
+
+  'is-hydro-jetting-safe-for-old-clay-cast-iron-sewer-pipes-winnipeg': {
+    title: 'Is Hydro Jetting Safe for Old Clay or Cast Iron Sewer Pipes?',
+    metaTitle: 'Is Hydro Jetting Safe for Old Sewer Pipes? Winnipeg',
+    metaDescription:
+      'Is hydro jetting safe for old clay tile or cast iron sewer pipes? When it is, when a camera should go first, and what to ask before a crew jets your line.',
+    category: 'Hydro Jetting',
+    readTime: 7,
+    date: '2026-12-21',
+    updatedDate: '2026-12-21',
+    excerpt:
+      'Hydro jetting is usually fine on sound pipe, but old clay tile and cast iron can hide cracks, offsets and thin walls. Here is how to tell, and what to ask first.',
+    quickAnswer:
+      'Hydro jetting is usually safe on old clay or cast iron sewer pipe that is structurally sound, when the crew matches pressure and nozzle to the pipe. The risk is pipe that is already cracked, offset or badly corroded. In an older Winnipeg home, a camera look before jetting is the safe order.',
+    serviceLink: '/hydro-jetting-winnipeg',
+    serviceLinkText: 'hydro jetting in Winnipeg',
+    relatedSlugs: ['hydro-jetting-vs-snaking', 'sewer-camera-inspection-before-buying-house', 'tree-roots-sewer-line-winnipeg', 'sewer-line-repair-vs-replacement'],
+    faqs: [
+      {
+        q: 'Can hydro jetting damage old sewer pipes?',
+        a: 'It can if the pipe is already weak. Water pressure does not usually harm sound clay tile or cast iron, but a cracked, offset or heavily corroded section can fail under it. That is why a camera look first is sensible for an older line you have no history on.',
+      },
+      {
+        q: 'Is hydro jetting safe for clay tile sewer pipes?',
+        a: 'Clay tile is made in short lengths with a joint every few feet, and roots often enter those joints. Jetting is commonly used to clear it, but the nozzle and pressure have to suit the pipe, and a joint that has shifted or cracked is the weak point. See [cast iron and clay pipes in older Winnipeg homes](/blog/cast-iron-clay-pipes-older-winnipeg-homes).',
+      },
+      {
+        q: 'Why would jetting a cast iron pipe reveal a leak?',
+        a: 'Old cast iron builds up rough scale inside, and in places that scale can be plugging a pinhole or thin spot. Cleaning the scale off can expose it. The leak was already there; the scale was hiding it. A camera shows the pipe wall before and after.',
+      },
+      {
+        q: 'Is snaking safer than jetting for fragile pipe?',
+        a: 'Not automatically. A cable with a cutting head can also catch a cracked or offset joint. Neither method is risk free on a failing pipe, which is why knowing the condition of the line matters more than which tool is used. See [hydro jetting versus snaking](/blog/hydro-jetting-vs-snaking).',
+      },
+      {
+        q: 'Will hydro jetting fix a collapsed or broken sewer pipe?',
+        a: 'No. Jetting cleans the inside of a pipe; it does not repair a break, a collapse or a shifted joint. If the camera shows structural damage, the next step is a repair decision. See [sewer line repair versus replacement](/blog/sewer-line-repair-vs-replacement).',
+      },
+      {
+        q: 'How do I find out what shape my sewer line is in?',
+        a: 'A sewer camera inspection shows the pipe wall, joints, roots and any sag or break, and the footage is recorded. Call +1 (204) 399-4413, tell the technician the age of the house and the symptoms, and talk through whether a camera should come before any jetting.',
+      },
+    ],
+    content: `If your house is older, the sewer line under it may be clay tile or cast iron, and a crew has told you the fix is hydro jetting. It is fair to ask whether high-pressure water is safe for a pipe that old. The honest answer is: usually yes on sound pipe, and the exceptions are worth knowing about before you agree.
+
+## What hydro jetting does to a pipe
+
+A hydro jetter pushes a hose with a nozzle through the line and sprays pressurised water to scour the pipe wall. It clears grease, scale, sludge and soft root growth, and it takes the pipe back toward its full diameter. It does not cut hard material the way a cable head does, and it does not repair anything. For the full comparison, read [hydro jetting versus snaking](/blog/hydro-jetting-vs-snaking).
+
+## Why old pipe is the concern
+
+Pipe age matters because of what has happened to the pipe, not the date on it.
+
+- **Clay tile** comes in short lengths with a joint every few feet. Winnipeg's clay soil shifts, and joints can open or step out of line. Roots find those gaps first. See [how Winnipeg clay soil affects sewer lines](/blog/winnipeg-clay-soil-sewer-line-effects).
+- **Cast iron** corrodes from the inside. It builds up rough scale, and the wall underneath can be thin in places.
+- **Anything with a prior repair** has a transition point that is a natural weak spot.
+
+Sound pipe in any of these materials usually handles properly set jetting. A pipe that is already cracked, offset or thinned is where pressure becomes a risk.
+
+## The cast iron surprise
+
+On old cast iron, the scale on the inside can be doing a job nobody planned: sitting in a pinhole or thin spot and keeping it from weeping. Strip the scale and the spot can show itself. The problem was there already, but it looks like the cleaning caused it. This is one reason to look at the pipe wall before and after, so you know what you are dealing with.
+
+## When a camera should go first
+
+A camera look before jetting is the better order if any of these apply:
+
+- The house is old and you have no history on the sewer line.
+- Backups keep coming back after cleaning.
+- The line has had roots before. See [tree roots in Winnipeg sewer lines](/blog/tree-roots-sewer-line-winnipeg).
+- You are buying the house and the line is part of the decision. See [sewer camera inspection before buying a house](/blog/sewer-camera-inspection-before-buying-house).
+- A previous company said the pipe might be damaged and you want to see it yourself.
+
+Our [sewer camera inspection service](/sewer-camera-inspection-winnipeg) records the footage, so you can keep it and show it to anyone you are getting a repair quote from.
+
+## What jetting cannot fix
+
+Water pressure cannot repair a break, straighten an offset joint or rebuild a collapsed section. If the footage shows structural damage, you have moved from a cleaning question to a repair question. [Sewer line repair versus replacement](/blog/sewer-line-repair-vs-replacement) explains how that decision is usually made.
+
+## Five questions to ask before anyone jets your line
+
+1. Have you looked at the pipe, or will you before you start?
+2. How do you decide on nozzle and pressure for an older line?
+3. What will you do if the camera shows a cracked or offset section?
+4. Is the price a flat price, and does it include the camera?
+5. Will I get the footage?
+
+Any crew that is comfortable with its work will answer these plainly.
+
+## What to do next
+
+If you are not sure what is in your line, start with the information rather than the machine. Call +1 (204) 399-4413, a real technician answers 24/7, and describe the house, its age and the symptoms. For a line that needs clearing, see our [hydro jetting service](/hydro-jetting-winnipeg) and [main sewer line unclogging](/main-sewer-line-unclogging-winnipeg). We confirm a flat price in writing before work starts.`,
+  },
+
+  'drain-cleaning-specialist-vs-plumber-main-sewer-blockage-winnipeg': {
+    title: 'Drain Cleaning Specialist or Plumber for a Main Sewer Blockage?',
+    metaTitle: 'Drain Specialist or Plumber for a Sewer Blockage?',
+    metaDescription:
+      'Main sewer blocked in Winnipeg: call a drain cleaning specialist or a plumber? What each one does, who fits which problem, and how to avoid paying twice.',
+    category: 'Sewer Line',
+    readTime: 6,
+    date: '2026-12-21',
+    updatedDate: '2026-12-21',
+    excerpt:
+      'A blocked main line and a failed pipe are different jobs. Here is who handles which, and what to ask so you only pay for the work you need.',
+    quickAnswer:
+      'For a blocked main sewer line, a drain and sewer specialist is usually the better first call: they carry the machines and cameras made for clearing and diagnosing the line. A plumber is the right call for fixtures, repairs and replacement. Some companies do both, which saves a second visit.',
+    serviceLink: '/main-sewer-line-unclogging-winnipeg',
+    serviceLinkText: 'main sewer line unclogging in Winnipeg',
+    relatedSlugs: ['signs-main-sewer-line-clogged', 'sewer-camera-inspection-before-buying-house', 'drain-cleaning-winnipeg-cost-guide', 'sewer-line-repair-vs-replacement'],
+    faqs: [
+      {
+        q: 'Should I call a plumber or a drain cleaning company for a sewer backup?',
+        a: 'If the problem is a blockage, start with a drain and sewer specialist, because clearing a main line takes a full-size cable machine or jetter and often a camera. If the line is broken or a fixture has failed, that is plumbing repair. When you are not sure which it is, ask the company on the phone which they think it sounds like.',
+      },
+      {
+        q: 'Is a drain cleaner the same as a plumber?',
+        a: 'No. Drain cleaning is a specialised part of plumbing work, focused on clearing and inspecting lines. Plumbing covers a wider range: fixtures, water lines, repairs and installation. Some businesses do both. Pro Drain Cleaning is a drain and sewer specialist that also does selected [plumbing services](/plumbing-services-winnipeg).',
+      },
+      {
+        q: 'Can a general plumber clear a main sewer line?',
+        a: 'Many can clear simple blockages. A rooted or heavily packed main line usually needs a larger machine, the right cutting head and a camera to see what is happening. Ask what equipment will be on the truck before you book.',
+      },
+      {
+        q: 'Do I need a plumber after the sewer line is cleared?',
+        a: 'Only if the line has a defect. If a camera shows a crack, an offset joint or a collapse, the next step is a repair quote. If it shows roots or buildup and a sound pipe, cleaning and a maintenance plan may be all that is needed.',
+      },
+      {
+        q: 'How can I avoid paying for two companies?',
+        a: 'Ask up front whether the same company can clear the line, show you the camera footage and quote the repair if one is needed. Get the footage either way, so any repair quote is based on what is actually in the pipe.',
+      },
+      {
+        q: 'What does it cost to clear a main sewer line in Winnipeg?',
+        a: 'It depends on the blockage, roots and access to a cleanout. We give a range on the phone and confirm a flat price in writing before work starts. See [what drain cleaning costs in Winnipeg](/blog/drain-cleaning-winnipeg-cost-guide).',
+      },
+    ],
+    content: `When the main sewer line backs up, the first decision is who to call. The answer depends on whether you have a blockage or a broken pipe, and the symptoms alone do not always say which. Here is how to think about it.
+
+## Two different jobs
+
+**Clearing and diagnosing** is what a drain and sewer specialist does all day: cable machines, hydro jetters, root cutters and a camera to see the line. The goal is to restore flow and find out why it stopped.
+
+**Repairing and replacing** is plumbing and excavation work: fixing a broken section, replacing a pipe, installing a valve, changing fixtures.
+
+The two overlap. A blockage is often the first sign of a pipe problem, and the camera is what connects them.
+
+## Which one fits your problem
+
+| Your situation | Usually the right first call |
+| --- | --- |
+| Several drains slow or backing up at once | Drain and sewer specialist |
+| Basement floor drain overflowing | Drain and sewer specialist |
+| Toilet flush bubbles up in the tub | Drain and sewer specialist |
+| Repeat blockage after repeated snaking | Specialist with a camera |
+| Camera shows a crack, collapse or offset | Repair contractor or plumber |
+| Leaking fixture or water line | Plumber |
+| Sump pump or backwater valve work | Plumber or a company that does both |
+
+Not sure which row you are in? See the [signs your main sewer line is clogged](/blog/signs-main-sewer-line-clogged).
+
+## Why the equipment matters
+
+A hand-held auger is fine for a sink. A main line in an older Winnipeg home can be clay tile with roots in the joints, and clearing it properly takes a full-size machine, the right cutter and often a camera. [Hydro jetting versus snaking](/blog/hydro-jetting-vs-snaking) explains when each tool is the right one.
+
+## The cost of getting the order wrong
+
+The expensive version of this is paying a company to clear the line, then paying another to tell you the pipe is damaged, then paying a third for the repair. You can usually avoid it by asking for the camera footage up front. Footage shows what is in the pipe and makes any repair quote specific. See [sewer camera inspection before buying a house](/blog/sewer-camera-inspection-before-buying-house) for what the footage can show.
+
+## When a company that does both helps
+
+Because blockages and pipe defects are linked, a company that can clear the line, show you the footage and quote selected plumbing work means fewer visits and one person who knows your line. Pro Drain Cleaning is a drain and sewer specialist that also does selected [plumbing services](/plumbing-services-winnipeg). If the footage points to a repair, [sewer line repair versus replacement](/blog/sewer-line-repair-vs-replacement) explains how that is usually decided.
+
+## Questions to ask before you book
+
+1. What equipment will you bring for a main line?
+2. Will you use a camera, and will I get the footage?
+3. Is the price a flat price, confirmed in writing before you start?
+4. If the line turns out to be damaged, what happens next?
+
+## Call
+
+For a blocked main line, call +1 (204) 399-4413. A real technician answers 24/7 and will tell you what it sounds like. Details are on our [main sewer line unclogging page](/main-sewer-line-unclogging-winnipeg).`,
+  },
+
+  'how-to-choose-a-sewer-cleaning-company-winnipeg': {
+    title: 'How to Choose a Sewer Cleaning Company in Winnipeg: 10 Checks Before You Hire',
+    metaTitle: 'How to Choose a Sewer Cleaning Company in Winnipeg',
+    metaDescription:
+      'Ten checks before hiring a sewer cleaning company in Winnipeg: written price, camera footage, insurance, permits, and how to spot an unneeded replacement.',
+    category: 'Hiring',
+    readTime: 8,
+    date: '2026-12-21',
+    updatedDate: '2026-12-21',
+    excerpt:
+      'A sewer backup makes people hire fast. These ten checks take a few minutes on the phone and protect you from open-ended bills and pipe replacements you did not need.',
+    quickAnswer:
+      'Before hiring a sewer cleaning company in Winnipeg, get a written flat price before work starts, ask whether a camera and the footage are included, confirm insurance and workers compensation coverage, and ask how they decide a pipe needs replacing. If replacement is recommended, ask to see the footage first.',
+    serviceLink: '/main-sewer-line-unclogging-winnipeg',
+    serviceLinkText: 'main sewer line unclogging in Winnipeg',
+    relatedSlugs: ['drain-cleaning-winnipeg-cost-guide', 'sewer-camera-inspection-before-buying-house', 'sewer-line-repair-vs-replacement', 'sewer-backup-who-to-call-first-winnipeg'],
+    faqs: [
+      {
+        q: 'What should I ask a sewer cleaning company before hiring them?',
+        a: 'Ask for a written flat price before work starts, what equipment they will bring, whether a camera inspection and the footage are included, whether they carry liability insurance and workers compensation coverage, and what they do if the pipe turns out to be damaged.',
+      },
+      {
+        q: 'How do I know a company is not recommending an unnecessary pipe replacement?',
+        a: 'Ask to see the camera footage of the problem, get it in writing, and get a second quote on the repair using the same footage. A genuine need for replacement shows up on camera as a collapse, a serious offset or a section that keeps failing.',
+      },
+      {
+        q: 'Should I pay by the hour or a flat price for sewer cleaning?',
+        a: 'A flat price confirmed before work starts is easier to compare and protects you from a slow job costing more. Hourly pricing is not automatically wrong, but you should know the rate, any call-out fee and a likely total before you agree.',
+      },
+      {
+        q: 'Does a sewer cleaning company need a permit?',
+        a: 'Cleaning a line usually does not, but work that changes the plumbing, such as a backwater valve, typically needs a permit and City inspection. Ask any company whether the job they are quoting needs one and who arranges it.',
+      },
+      {
+        q: 'Can I trust online reviews when choosing a sewer cleaner?',
+        a: 'They are a useful signal if you read them for detail: the type of problem, how fast someone came, whether the price matched the quote. A run of vague five-star comments tells you less than a few specific ones. Check how the company responds to a complaint too.',
+      },
+      {
+        q: 'What is a red flag when hiring a drain company?',
+        a: 'No price until the work is done, pressure to approve a pipe replacement before anyone has shown you footage, no company name on the vehicle or invoice, and no way to reach the same person later.',
+      },
+    ],
+    content: `A sewer backup pushes people to hire the first company that answers. That is understandable, and it is also when you are most likely to agree to something you would question on a calm day. These ten checks take a few minutes on the phone.
+
+## 1. Ask for a price before work starts
+
+A real flat price, in writing, is the single most useful protection. Ask what it covers and what could change it. If a company will only say "we will see when we get there", ask for the call-out fee and the hourly rate so you can work out a likely total. For what typical jobs cost, see [what drain cleaning costs in Winnipeg](/blog/drain-cleaning-winnipeg-cost-guide).
+
+## 2. Find out who answers the phone
+
+During an emergency you want a person who can tell you what it sounds like and how soon someone can come, not a voicemail box. A direct answer at 2 a.m. says something about how the business runs.
+
+## 3. Ask what equipment they bring
+
+A main line in an older home needs a full-size machine and the right cutting head. A single small auger on the truck is a sign the job may not be done properly. See [hydro jetting versus snaking](/blog/hydro-jetting-vs-snaking).
+
+## 4. Ask whether a camera is part of the job
+
+A camera shows the cause instead of guessing at it. Ask whether it is included, extra, or optional, and whether you get the recording. Footage is your evidence if you need a repair quote later.
+
+## 5. Check insurance and workers compensation
+
+Ask whether the company carries liability insurance and workers compensation coverage, and whether they can provide proof. Sewer work is messy and sometimes damaging, and you do not want to be the one carrying the risk.
+
+## 6. Ask about licences and permits for the specific job
+
+What applies depends on the work. Clearing a line is different from installing a valve or repairing a pipe, which can need a permit and City inspection. Ask the company which rules apply to the job they are quoting, and who arranges a permit if one is needed.
+
+## 7. Ask how they decide a pipe needs replacing
+
+This is the check that saves the most money. Replacement is sometimes needed, but it should show up on camera as a collapse, a serious offset or a section that keeps failing. Ask them to show you the footage and explain it. Then compare with [sewer line repair versus replacement](/blog/sewer-line-repair-vs-replacement).
+
+## 8. Read reviews for detail
+
+Look for reviews that name the problem, the timing and whether the final bill matched the quote. A handful of specific reviews is more reliable than many vague ones. Look at how the business replies when someone is unhappy.
+
+## 9. Ask about cleanup and floor protection
+
+Sewage work can track mess through a finished basement. Ask what they do to protect floors and how they clean up. It is a small question that shows how careful the crew is.
+
+## 10. Plan the paperwork for your insurer
+
+If sewage has come into the house, your insurer will want documentation. Ask for an invoice that describes the problem and what was done, and read [who to call first and who pays after a sewer backup](/blog/sewer-backup-who-to-call-first-winnipeg).
+
+## Warning signs
+
+- No price until the job is finished
+- Pressure to approve a replacement before anyone has shown you a camera image
+- No company name on the vehicle, quote or invoice
+- Cash only, with no paperwork
+- No way to reach the same person afterwards
+
+## How we handle these
+
+Pro Drain Cleaning gives a range on the phone and confirms a flat price in writing before work starts, a real technician answers the phone 24/7, and a camera inspection with recorded footage is available for any line. Call +1 (204) 399-4413 to talk through what you are seeing, or see our [main sewer line unclogging service](/main-sewer-line-unclogging-winnipeg) and [sewer camera inspections](/sewer-camera-inspection-winnipeg).`,
+  },
+
+  'sewer-camera-inspection-cost-winnipeg-what-affects-price': {
+    title: 'Sewer Camera Inspection Cost in Winnipeg: What Changes the Price',
+    metaTitle: 'Sewer Camera Inspection Cost in Winnipeg: What to Expect',
+    metaDescription:
+      'What affects sewer camera inspection cost in Winnipeg, what you should receive with it, and how to get the price and recorded footage in writing first.',
+    category: 'Sewer Camera',
+    readTime: 6,
+    date: '2026-12-21',
+    updatedDate: '2026-12-21',
+    excerpt:
+      'A camera inspection is priced by the job, not by a single rate. Here is what moves the price, what a good inspection should give you, and what to ask first.',
+    quickAnswer:
+      'Sewer camera inspection cost in Winnipeg depends on access to a cleanout, the length and condition of the line, whether it needs cleaning first, and whether you need the line located. Ask for a written price, what is included, and a recording of the footage you can keep.',
+    serviceLink: '/sewer-camera-inspection-winnipeg',
+    serviceLinkText: 'sewer camera inspection in Winnipeg',
+    relatedSlugs: ['sewer-camera-inspection-before-buying-house', 'where-is-main-sewer-cleanout-winnipeg-house', 'drain-cleaning-winnipeg-cost-guide', 'sewer-line-repair-vs-replacement'],
+    faqs: [
+      {
+        q: 'How much does a sewer camera inspection cost in Winnipeg?',
+        a: 'There is no single rate. The price depends on access, the length and condition of the line, whether cleaning is needed first, and any locating. Call +1 (204) 399-4413 for a range, and get a flat price confirmed in writing before the camera goes in.',
+      },
+      {
+        q: 'Do I get a recording of the sewer camera inspection?',
+        a: 'You should. Ask before booking whether the footage is recorded and whether you can keep it. It is your evidence if you need a repair quote, a second opinion or an insurance record.',
+      },
+      {
+        q: 'Is cleaning included in a sewer camera inspection?',
+        a: 'Not always. A camera can be booked on its own or combined with cleaning. If the line is full of sludge or roots, it may need clearing before the camera can see anything, so ask whether that is covered in the price.',
+      },
+      {
+        q: 'What can a sewer camera inspection show?',
+        a: 'Roots, grease and scale buildup, cracks, offset or separated joints, a sag where water pools, a collapse, and the material of the pipe. It also shows whether the blockage is in your line or beyond it.',
+      },
+      {
+        q: 'Do I need a camera inspection before buying an older house?',
+        a: 'It is worth considering, because a failing sewer line can be expensive and is invisible during a normal viewing. See [sewer camera inspection before buying a house](/blog/sewer-camera-inspection-before-buying-house).',
+      },
+      {
+        q: 'Where does the camera go into the sewer line?',
+        a: 'Usually through the main cleanout. If there is no accessible cleanout, access can take more time and may affect the price. See [where the main sewer cleanout is in a Winnipeg house](/blog/where-is-main-sewer-cleanout-winnipeg-house).',
+      },
+    ],
+    content: `If you are searching for what a sewer camera inspection costs in Winnipeg, you will find that almost nobody gives one number, and for a good reason: the price depends on the line. What helps you is knowing what moves the price and what you should get for it.
+
+## What affects the price
+
+- **Access.** A clear, reachable main cleanout makes the job faster. A buried or missing cleanout means more time getting the camera into the line. See [where the main sewer cleanout is in a Winnipeg house](/blog/where-is-main-sewer-cleanout-winnipeg-house).
+- **Length and condition of the line.** A longer run, or one with bends, roots or buildup, takes longer to inspect.
+- **Cleaning first.** If the line is packed with grease, sludge or roots, the camera cannot see until it is cleared. Clearing is a separate piece of work.
+- **Locating.** If you also need to know where the pipe runs or where a problem sits underground, that adds work.
+- **Reason for the inspection.** A pre-purchase check on a house, a repeat backup and a one-off curiosity are different scopes.
+
+## What you should get
+
+A good inspection gives you more than a verbal summary.
+
+- A recording of the footage that you can keep
+- A plain description of what was seen and where along the line
+- A recommendation that matches the footage, such as cleaning, monitoring, repair or replacement
+
+If someone tells you the pipe needs replacing, you should be able to see why. See [sewer line repair versus replacement](/blog/sewer-line-repair-vs-replacement).
+
+## What the camera can show
+
+- Roots entering at joints
+- Grease, scale or sludge buildup
+- Cracks, separated or offset joints
+- A sag or low spot where water sits
+- A collapsed section
+- The pipe material, which matters in older homes
+
+## Questions to ask before you book
+
+1. What does the price include: access, cleaning, the camera and the footage?
+2. Is it a flat price, confirmed in writing before you start?
+3. Will I get the recording?
+4. If the line needs clearing first, how is that priced?
+5. What happens if the camera shows damage?
+
+## When it is worth doing
+
+- Repeat backups after cleaning
+- Buying an older home
+- A previous company mentioned the pipe might be damaged
+- Large trees near the line
+
+The same questions come up in [how to choose a sewer cleaning company in Winnipeg](/blog/how-to-choose-a-sewer-cleaning-company-winnipeg).
+
+## Pricing at Pro Drain Cleaning
+
+We do not publish a fixed price because the line decides the work. Call +1 (204) 399-4413, describe the house and the problem, and you will get a realistic range on the phone. The flat price is confirmed in writing before we start. See our [sewer camera inspection service](/sewer-camera-inspection-winnipeg), and the wider [drain cleaning cost guide](/blog/drain-cleaning-winnipeg-cost-guide).`,
+  },
 };
