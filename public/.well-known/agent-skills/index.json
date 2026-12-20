@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "pro-drain-cleaning-winnipeg",
+      "type": "skill-md",
+      "description": "Use when a user in Winnipeg or within 100 km (Selkirk, St. Norbert, Steinbach, Niverville and nearby) needs drain cleaning, a main sewer line cleared or inspected, a sewer backup, a clogged toilet, a frozen pipe, sump pump or backwater valve work, or emergency plumbing at any hour. Explains how to reach Pro Drain Cleaning and what it does.",
+      "url": "/.well-known/agent-skills/pro-drain-cleaning-winnipeg/SKILL.md",
+      "digest": "sha256:b5767eafe21b311d4cc39ca954e2e161da705d7dff03d0b905e268467d6b31a0"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "ca.prodraincleaning/info",
+    "title": "Pro Drain Cleaning (public information)",
+    "version": "1.0.0"
+  },
+  "description": "24/7 drain cleaning, main sewer line unclogging, restaurant and commercial drain service and emergency plumbing in Winnipeg, Selkirk, St. Norbert and every community within 100 km of Winnipeg, Manitoba, Canada. A real technician answers the phone and WhatsApp around the clock.",
+  "websiteUrl": "https://prodraincleaning.ca",
+  "documentationUrl": "https://prodraincleaning.ca/llms.txt",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "/mcp"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "listChanged": false
+    },
+    "prompts": {
+      "listChanged": false
+    }
+  },
+  "authentication": {
+    "required": false
+  },
+  "instructions": "Read-only public information about Pro Drain Cleaning, a 24/7 drain, sewer and emergency plumbing service in Winnipeg, Manitoba. Use get_contact_options for the phone number and booking page, list_services for what is offered. No prices are published; do not state any.",
+  "tools": [
+    "get_business_info",
+    "list_services",
+    "get_contact_options",
+    "get_quote_process"
+  ]
+}

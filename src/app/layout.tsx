@@ -6,6 +6,7 @@ import dynamic from 'next/dynamic';
 import '../styles/tailwind.css';
 import LocalServicesSchemaMarkup from '@/components/LocalServicesSchemaMarkup';
 import FloatingCallButton from '@/components/FloatingCallButton';
+import WebMCP from '@/components/WebMCP';
 
 // Dynamically import Analytics — code-splits it out of the initial JS bundle
 const Analytics = dynamic(() => import('@/components/Analytics'));
@@ -78,6 +79,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         {/* apple-touch-icon as a plain link — avoids Next.js auto-inserting
             fetchPriority="high" preload that competes with the LCP hero image */}
         <link rel="apple-touch-icon" href="/assets/images/app_logo-192.png" sizes="192x192" type="image/png" />
+        <link rel="ard" href="/.well-known/ard.json" />
+        <link rel="ai-catalog" href="/.well-known/ai-catalog.json" />
+        <link rel="describedby" href="/llms.txt" type="text/plain" />
 
         {/* Critical CSS inline — eliminates render-blocking for above-the-fold paint */}
         <style dangerouslySetInnerHTML={{ __html: criticalCSS }} />
@@ -142,6 +146,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Analytics />
         <FloatingCallButton />
         {children}
+        <WebMCP />
 
         {/* Google Ads: phone click conversion tracking — deferred until after load */}
         <Script id="gads-phone-click" strategy="lazyOnload">

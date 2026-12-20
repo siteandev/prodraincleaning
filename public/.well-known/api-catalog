@@ -1,0 +1,25 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://prodraincleaning.ca/mcp",
+      "service-desc": [
+        {
+          "href": "https://prodraincleaning.ca/.well-known/mcp/server-card.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://prodraincleaning.ca/llms.txt",
+          "type": "text/plain"
+        }
+      ],
+      "item": [
+        {
+          "href": "https://prodraincleaning.ca/.well-known/agent-card.json",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}
